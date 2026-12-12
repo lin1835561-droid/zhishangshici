@@ -1,0 +1,34 @@
+{
+  "id": "cailianqu",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "title": "采莲曲",
+  "author": "王昌龄",
+  "seal": "王",
+  "assets": {
+    "base": "./poems/cailianqu/assets/base.webp",
+    "mid": "./poems/cailianqu/assets/mid.webp",
+    "boat": "./poems/cailianqu/assets/boat.webp",
+    "oar": "./poems/cailianqu/assets/oar.webp",
+    "leaf": "./poems/cailianqu/assets/leaf.webp",
+    "leaf_alt": "./poems/cailianqu/assets/leaf_alt.webp",
+    "stem": "./poems/cailianqu/assets/stem.webp",
+    "petal": "./poems/cailianqu/assets/petal.webp",
+    "heart": "./poems/cailianqu/assets/heart.webp"
+  },
+  "voices": {
+    "采莲曲。王昌龄。": "./poems/cailianqu/voice/title.mp3",
+    "荷叶罗裙一色裁": "./poems/cailianqu/voice/line1.mp3",
+    "芙蓉向脸两边开": "./poems/cailianqu/voice/line2.mp3",
+    "乱入池中看不见": "./poems/cailianqu/voice/line3.mp3",
+    "闻歌始觉有人来": "./poems/cailianqu/voice/line4.mp3",
+    "荷叶罗裙一色裁。采莲姑娘划船来了，绿裙子和荷叶一样绿。": "./poems/cailianqu/voice/act1.mp3",
+    "芙蓉向脸两边开。两朵粉荷花开在她的脸旁，花和笑脸一样红。": "./poems/cailianqu/voice/act2.mp3",
+    "乱入池中看不见。小船划进荷叶深处，姑娘藏得看不见啦。": "./poems/cailianqu/voice/act3.mp3",
+    "闻歌始觉有人来。听到荷花丛里传出歌声，才知道有人来了。": "./poems/cailianqu/voice/act4.mp3",
+    "看小船上的姑娘。她划着桨，绿裙子像旁边那几片荷叶。": "./poems/cailianqu/voice/tour1.mp3",
+    "粉红荷花从左右两边张开，照着姑娘红扑扑的笑脸。": "./poems/cailianqu/voice/tour2.mp3",
+    "小船划进高高的荷叶里，先看不见裙子，接着连头都藏起来了。": "./poems/cailianqu/voice/tour3.mp3",
+    "荷叶轻轻动了。歌声从荷花丛里飘出来，原来姑娘在那里呀。": "./poems/cailianqu/voice/tour4.mp3"
+  }
+}

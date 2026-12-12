@@ -1,0 +1,29 @@
+{
+  "id": "yijiangnan",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "忆江南",
+  "author": "白居易",
+  "seal": "白",
+  "assets": {
+    "base": "./poems/yijiangnan/assets/base.webp",
+    "village": "./poems/yijiangnan/assets/village.webp",
+    "bloom": "./poems/yijiangnan/assets/bloom.webp"
+  },
+  "voices": {
+    "忆江南。白居易。": "./poems/yijiangnan/voice/title.mp3",
+    "江南好": "./poems/yijiangnan/voice/line1.mp3",
+    "风景旧曾谙": "./poems/yijiangnan/voice/line2.mp3",
+    "日出江花红胜火": "./poems/yijiangnan/voice/line3.mp3",
+    "春来江水绿如蓝": "./poems/yijiangnan/voice/line4.mp3",
+    "能不忆江南？": "./poems/yijiangnan/voice/line5.mp3",
+    "江南好，风景旧曾谙。小桥、白墙、柳树，是我熟悉的江南。": "./poems/yijiangnan/voice/act1.mp3",
+    "日出江花红胜火。太阳一出来，江边的花儿红得像火。": "./poems/yijiangnan/voice/act2.mp3",
+    "春来江水绿如蓝。风一吹，江水一层层泛起碧绿的波。": "./poems/yijiangnan/voice/act3.mp3",
+    "能不忆江南？这么美的江南，怎能不想念呢？": "./poems/yijiangnan/voice/act4.mp3",
+    "小桥、白墙和垂柳，一层层站起来啦。": "./poems/yijiangnan/voice/tour1.mp3",
+    "太阳红红的，一照到江边，红花就像小火苗一样亮。": "./poems/yijiangnan/voice/tour2.mp3",
+    "春天的江水像蓝草一样碧绿。风一吹，碧绿的水波一层层荡开。": "./poems/yijiangnan/voice/tour3.mp3",
+    "再远远看一眼，红花和绿水都在。离开了也会想起这里。": "./poems/yijiangnan/voice/tour4.mp3"
+  }
+}

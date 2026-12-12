@@ -1,0 +1,32 @@
+{
+  "id": "qingming",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "清明",
+  "author": "杜牧",
+  "seal": "杜",
+  "assets": {
+    "base": "./poems/qingming/assets/base.webp",
+    "mid": "./poems/qingming/assets/mid.webp",
+    "flag": "./poems/qingming/assets/flag.webp",
+    "traveler_rest": "./poems/qingming/assets/traveler_rest.webp",
+    "traveler_act": "./poems/qingming/assets/traveler_act.webp",
+    "buffalo_rest": "./poems/qingming/assets/buffalo_rest.webp",
+    "buffalo_act": "./poems/qingming/assets/buffalo_act.webp"
+  },
+  "voices": {
+    "清明。杜牧。": "./poems/qingming/voice/title.mp3",
+    "清明时节雨纷纷": "./poems/qingming/voice/line1.mp3",
+    "路上行人欲断魂": "./poems/qingming/voice/line2.mp3",
+    "借问酒家何处有？": "./poems/qingming/voice/line3.mp3",
+    "牧童遥指杏花村": "./poems/qingming/voice/line4.mp3",
+    "清明时节雨纷纷。细雨斜斜地落下来，石路湿了。": "./poems/qingming/voice/act1.mp3",
+    "路上行人欲断魂。有人撑着伞，一个人低头慢慢走。": "./poems/qingming/voice/act2.mp3",
+    "借问酒家何处有？他停下来问：哪里有酒家？": "./poems/qingming/voice/act3.mp3",
+    "牧童遥指杏花村。牧童朝杏花深处一指，那里有面酒旗。": "./poems/qingming/voice/act4.mp3",
+    "细细的春雨落到石路上，远远的山也雾蒙蒙的。": "./poems/qingming/voice/tour1.mp3",
+    "行人低着头踩过水洼，身边一个同伴也没有。": "./poems/qingming/voice/tour2.mp3",
+    "他向骑牛的孩子招招手，想问酒家在哪儿。": "./poems/qingming/voice/tour3.mp3",
+    "顺着牧童的手往远处看，杏花里有一面写着酒的小旗。": "./poems/qingming/voice/tour4.mp3"
+  }
+}

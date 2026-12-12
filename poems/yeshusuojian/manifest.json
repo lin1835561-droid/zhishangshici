@@ -1,0 +1,34 @@
+{
+  "id": "yeshusuojian",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "title": "夜书所见",
+  "author": "叶绍翁",
+  "seal": "叶",
+  "assets": {
+    "base": "./poems/yeshusuojian/assets/base.webp",
+    "mid": "./poems/yeshusuojian/assets/mid.webp",
+    "yard": "./poems/yeshusuojian/assets/yard.webp",
+    "traveler": "./poems/yeshusuojian/assets/traveler.webp",
+    "kid_left": "./poems/yeshusuojian/assets/kid_left.webp",
+    "kid_right": "./poems/yeshusuojian/assets/kid_right.webp",
+    "kid_arm": "./poems/yeshusuojian/assets/kid_arm.webp",
+    "cricket": "./poems/yeshusuojian/assets/cricket.webp",
+    "leaf": "./poems/yeshusuojian/assets/leaf.webp"
+  },
+  "voices": {
+    "夜书所见。叶绍翁。": "./poems/yeshusuojian/voice/title.mp3",
+    "萧萧梧叶送寒声": "./poems/yeshusuojian/voice/line1.mp3",
+    "江上秋风动客情": "./poems/yeshusuojian/voice/line2.mp3",
+    "知有儿童挑促织": "./poems/yeshusuojian/voice/line3.mp3",
+    "夜深篱落一灯明": "./poems/yeshusuojian/voice/line4.mp3",
+    "萧萧梧叶送寒声。冷风吹过，枯黄的梧桐叶打着转落下来。": "./poems/yeshusuojian/voice/act1.mp3",
+    "江上秋风动客情。江边的人裹紧衣服，望着远方想起了家。": "./poems/yeshusuojian/voice/act2.mp3",
+    "知有儿童挑促织。两个小朋友拨了拨草，一只蟋蟀跳出来。": "./poems/yeshusuojian/voice/act3.mp3",
+    "夜深篱落一灯明。夜深了，篱笆旁的一盏小灯还亮着。": "./poems/yeshusuojian/voice/act4.mp3",
+    "看梧桐叶从高处转着圈儿落下来。冷风吹来了。": "./poems/yeshusuojian/voice/tour1.mp3",
+    "秋风吹过江面。他把衣服裹紧，望着远处，想起了家。": "./poems/yeshusuojian/voice/tour2.mp3",
+    "小朋友蹲在篱笆边，用草棍轻轻拨草。一只蟋蟀跳出来了！": "./poems/yeshusuojian/voice/tour3.mp3",
+    "夜很深了。暖黄的小灯照亮了竹篱笆，也照亮了草丛。": "./poems/yeshusuojian/voice/tour4.mp3"
+  }
+}

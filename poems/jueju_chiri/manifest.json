@@ -1,0 +1,38 @@
+{
+  "id": "jueju_chiri",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "绝句（迟日江山丽）",
+  "author": "杜甫",
+  "seal": "杜",
+  "assets": {
+    "base": "./poems/jueju_chiri/assets/base.webp",
+    "mid": "./poems/jueju_chiri/assets/mid.webp",
+    "flowers": "./poems/jueju_chiri/assets/flowers.webp",
+    "swallow_body": "./poems/jueju_chiri/assets/swallow_body.webp",
+    "swallow_wing": "./poems/jueju_chiri/assets/swallow_wing.webp",
+    "swallow_tail": "./poems/jueju_chiri/assets/swallow_tail.webp",
+    "drake_body": "./poems/jueju_chiri/assets/drake_body.webp",
+    "drake_head": "./poems/jueju_chiri/assets/drake_head.webp",
+    "drake_tail": "./poems/jueju_chiri/assets/drake_tail.webp",
+    "hen_body": "./poems/jueju_chiri/assets/hen_body.webp",
+    "hen_head": "./poems/jueju_chiri/assets/hen_head.webp",
+    "hen_tail": "./poems/jueju_chiri/assets/hen_tail.webp",
+    "sand": "./poems/jueju_chiri/assets/sand.webp"
+  },
+  "voices": {
+    "绝句，迟日江山丽。杜甫。": "./poems/jueju_chiri/voice/title.mp3",
+    "迟日江山丽": "./poems/jueju_chiri/voice/line1.mp3",
+    "春风花草香": "./poems/jueju_chiri/voice/line2.mp3",
+    "泥融飞燕子": "./poems/jueju_chiri/voice/line3.mp3",
+    "沙暖睡鸳鸯": "./poems/jueju_chiri/voice/line4.mp3",
+    "迟日江山丽。暖暖的春阳升起来，照亮青山和江水。": "./poems/jueju_chiri/voice/act1.mp3",
+    "春风花草香。春风吹过，花草摇一摇，香气飘来啦。": "./poems/jueju_chiri/voice/act2.mp3",
+    "泥融飞燕子。泥巴变软了。小燕子飞下来，衔起一口泥。": "./poems/jueju_chiri/voice/act3.mp3",
+    "沙暖睡鸳鸯。沙滩晒暖了。鸳鸯挨在一起睡着啦。": "./poems/jueju_chiri/voice/act4.mp3",
+    "太阳越升越高，山和江水都亮了。": "./poems/jueju_chiri/voice/tour1.mp3",
+    "看花草朝同一个方向轻摇，花瓣也被吹起来了。": "./poems/jueju_chiri/voice/tour2.mp3",
+    "燕子贴着岸飞，低头衔一口软泥，飞上去筑窝。": "./poems/jueju_chiri/voice/tour3.mp3",
+    "两只鸳鸯在暖暖的沙滩上挨着，闭眼打盹。": "./poems/jueju_chiri/voice/tour4.mp3"
+  }
+}

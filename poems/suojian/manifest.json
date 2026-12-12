@@ -1,0 +1,42 @@
+{
+  "id": "suojian",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "title": "所见",
+  "author": "袁枚",
+  "seal": "袁",
+  "assets": {
+    "base": "./poems/suojian/assets/base.webp",
+    "canopy": "./poems/suojian/assets/canopy.webp",
+    "cow": "./poems/suojian/assets/cow.webp",
+    "tail": "./poems/suojian/assets/tail.webp",
+    "leg_far_hind": "./poems/suojian/assets/leg_far_hind.webp",
+    "leg_near_hind": "./poems/suojian/assets/leg_near_hind.webp",
+    "leg_far_front": "./poems/suojian/assets/leg_far_front.webp",
+    "leg_near_front": "./poems/suojian/assets/leg_near_front.webp",
+    "cicada": "./poems/suojian/assets/cicada.webp",
+    "wing_left": "./poems/suojian/assets/wing_left.webp",
+    "wing_right": "./poems/suojian/assets/wing_right.webp",
+    "herdboy_riding": "./poems/suojian/assets/herdboy_riding.webp",
+    "herdboy_bracing": "./poems/suojian/assets/herdboy_bracing.webp",
+    "herdboy_sliding": "./poems/suojian/assets/herdboy_sliding.webp",
+    "herdboy_landing": "./poems/suojian/assets/herdboy_landing.webp",
+    "herdboy_still": "./poems/suojian/assets/herdboy_still.webp",
+    "herdboy_reach": "./poems/suojian/assets/herdboy_reach.webp"
+  },
+  "voices": {
+    "所见。袁枚。": "./poems/suojian/voice/title.mp3",
+    "牧童骑黄牛": "./poems/suojian/voice/line1.mp3",
+    "歌声振林樾": "./poems/suojian/voice/line2.mp3",
+    "意欲捕鸣蝉": "./poems/suojian/voice/line3.mp3",
+    "忽然闭口立": "./poems/suojian/voice/line4.mp3",
+    "牧童骑黄牛。小牧童骑着黄牛，晃悠悠走进树林。": "./poems/suojian/voice/act1.mp3",
+    "歌声振林樾。他仰起头唱歌，响亮的歌声传遍了树林。": "./poems/suojian/voice/act2.mp3",
+    "意欲捕鸣蝉。树上有只知了在叫，他滑下牛背，踮起脚往上看。": "./poems/suojian/voice/act3.mp3",
+    "忽然闭口立。他一下子闭上嘴，站住不动，怕把知了吓跑。": "./poems/suojian/voice/act4.mp3",
+    "数数牛脚，前脚后脚轮着往前走。小牧童坐在牛背上，跟着轻轻晃。": "./poems/suojian/voice/tour1.mp3",
+    "他抬头张大嘴唱歌，歌声飘到树叶间。": "./poems/suojian/voice/tour2.mp3",
+    "树干上的知了在抖翅膀。牧童从牛背滑下来，踮起脚仔细瞧。": "./poems/suojian/voice/tour3.mp3",
+    "他的嘴闭上了，脚也停住了。他想离知了近一点，又怕惊动它。": "./poems/suojian/voice/tour4.mp3"
+  }
+}

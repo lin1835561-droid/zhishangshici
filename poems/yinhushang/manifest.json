@@ -1,0 +1,35 @@
+{
+  "id": "yinhushang",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "title": "饮湖上初晴后雨",
+  "author": "苏轼",
+  "seal": "苏",
+  "assets": {
+    "base": "./poems/yinhushang/assets/base.webp",
+    "mid": "./poems/yinhushang/assets/mid.webp",
+    "rain": "./poems/yinhushang/assets/rain.webp",
+    "mirror": "./poems/yinhushang/assets/mirror.webp",
+    "round_scene": "./poems/yinhushang/assets/round_scene.webp",
+    "round_back": "./poems/yinhushang/assets/round_back.webp",
+    "xishi_light": "./poems/yinhushang/assets/xishi_light.webp",
+    "xishi_rich": "./poems/yinhushang/assets/xishi_rich.webp",
+    "lake_rain_arch": "./poems/yinhushang/assets/lake_rain_arch.webp",
+    "lake_sun_arch": "./poems/yinhushang/assets/lake_sun_arch.webp"
+  },
+  "voices": {
+    "饮湖上初晴后雨。苏轼。": "./poems/yinhushang/voice/title.mp3",
+    "水光潋滟晴方好": "./poems/yinhushang/voice/line1.mp3",
+    "山色空蒙雨亦奇": "./poems/yinhushang/voice/line2.mp3",
+    "欲把西湖比西子": "./poems/yinhushang/voice/line3.mp3",
+    "淡妆浓抹总相宜": "./poems/yinhushang/voice/line4.mp3",
+    "水光潋滟晴方好。晴天的西湖亮晶晶，一层一层闪着金光。": "./poems/yinhushang/voice/act1.mp3",
+    "山色空蒙雨亦奇。下雨了，远处青山像躲进了薄薄的纱里。": "./poems/yinhushang/voice/act2.mp3",
+    "欲把西湖比西子。瞧，西湖像西施一样美。": "./poems/yinhushang/voice/act3.mp3",
+    "淡妆浓抹总相宜。雨湖像淡妆，晴湖像浓妆，都美！": "./poems/yinhushang/voice/act4.mp3",
+    "看湖面。太阳一照，水波一闪一闪。": "./poems/yinhushang/voice/tour1.mp3",
+    "细雨落下来，云雾把远山遮得朦朦胧胧。": "./poems/yinhushang/voice/tour2.mp3",
+    "左边是西湖，右边是西施。苏轼看着这么美的西湖，就想起了这位美人。": "./poems/yinhushang/voice/tour3.mp3",
+    "细雨让西湖像西施画了淡妆。太阳让西湖像西施涂了红红的胭脂。还是同一个西湖，晴天雨天都好看。": "./poems/yinhushang/voice/tour4.mp3"
+  }
+}

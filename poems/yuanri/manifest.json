@@ -1,0 +1,31 @@
+{
+  "id": "yuanri",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "元日",
+  "author": "王安石",
+  "seal": "王",
+  "assets": {
+    "base": "./poems/yuanri/assets/base.webp",
+    "mid": "./poems/yuanri/assets/mid.webp",
+    "fireworks": "./poems/yuanri/assets/fireworks.webp",
+    "plaque_new": "./poems/yuanri/assets/plaque_new.webp",
+    "tusu_family": "./poems/yuanri/assets/tusu_family.webp",
+    "plaque_family": "./poems/yuanri/assets/plaque_family.webp"
+  },
+  "voices": {
+    "元日。王安石。": "./poems/yuanri/voice/title.mp3",
+    "爆竹声中一岁除": "./poems/yuanri/voice/line1.mp3",
+    "春风送暖入屠苏": "./poems/yuanri/voice/line2.mp3",
+    "千门万户曈曈日": "./poems/yuanri/voice/line3.mp3",
+    "总把新桃换旧符": "./poems/yuanri/voice/line4.mp3",
+    "爆竹声中一岁除。红爆竹一响，旧的一年过去啦。": "./poems/yuanri/voice/act1.mp3",
+    "春风送暖入屠苏。春风吹暖了屋子，一家人举杯过新年。": "./poems/yuanri/voice/act2.mp3",
+    "千门万户曈曈日。新年的太阳，把家家户户都照亮了。": "./poems/yuanri/voice/act3.mp3",
+    "总把新桃换旧符。取下旧桃符，换上红亮的新桃符。": "./poems/yuanri/voice/act4.mp3",
+    "红纸爆竹一节一节炸开，院子里热闹起来了。": "./poems/yuanri/voice/tour1.mp3",
+    "暖风吹进屋里，一家人把杯子举起来，轻轻碰一下。": "./poems/yuanri/voice/tour2.mp3",
+    "金红的太阳升起来。你看，家家户户的红灯笼都亮了。": "./poems/yuanri/voice/tour3.mp3",
+    "先把旧的木牌揭下来，再把两块新桃符贴到门的两边。": "./poems/yuanri/voice/tour4.mp3"
+  }
+}

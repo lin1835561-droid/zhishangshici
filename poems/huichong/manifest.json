@@ -1,0 +1,39 @@
+{
+  "id": "huichong",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "惠崇春江晚景",
+  "author": "苏轼",
+  "seal": "苏",
+  "assets": {
+    "base": "./poems/huichong/assets/base.webp",
+    "mid": "./poems/huichong/assets/mid.webp",
+    "peach_branch": "./poems/huichong/assets/peach_branch.webp",
+    "peach_blossom": "./poems/huichong/assets/peach_blossom.webp",
+    "seedling": "./poems/huichong/assets/seedling.webp",
+    "duck_body": "./poems/huichong/assets/duck_body.webp",
+    "duck_head": "./poems/huichong/assets/duck_head.webp",
+    "duck_wing": "./poems/huichong/assets/duck_wing.webp",
+    "puffer_body": "./poems/huichong/assets/puffer_body.webp",
+    "puffer_tail": "./poems/huichong/assets/puffer_tail.webp",
+    "peach_blossom_b": "./poems/huichong/assets/peach_blossom_b.webp",
+    "peach_blossom_c": "./poems/huichong/assets/peach_blossom_c.webp",
+    "duck_foot_l": "./poems/huichong/assets/duck_foot_l.webp",
+    "duck_foot_r": "./poems/huichong/assets/duck_foot_r.webp"
+  },
+  "voices": {
+    "惠崇春江晚景。苏轼。": "./poems/huichong/voice/title.mp3",
+    "竹外桃花三两枝": "./poems/huichong/voice/line1.mp3",
+    "春江水暖鸭先知": "./poems/huichong/voice/line2.mp3",
+    "蒌蒿满地芦芽短": "./poems/huichong/voice/line3.mp3",
+    "正是河豚欲上时": "./poems/huichong/voice/line4.mp3",
+    "竹外桃花三两枝。绿竹外头，粉红的桃花一朵朵开了。": "./poems/huichong/voice/act1.mp3",
+    "春江水暖鸭先知。春水暖了，小鸭跳下水，脚蹼划呀划。": "./poems/huichong/voice/act2.mp3",
+    "蒌蒿满地芦芽短。地上满是蒌蒿，短短的芦芽冒出来。": "./poems/huichong/voice/act3.mp3",
+    "正是河豚欲上时。圆圆的河豚摇着尾巴，往上游去了。": "./poems/huichong/voice/act4.mp3",
+    "从竹林边探出来的是桃枝。看，花苞一朵朵打开啦。": "./poems/huichong/voice/tour1.mp3",
+    "小鸭跳进暖暖的水里，蹬着两只脚蹼游走了。": "./poems/huichong/voice/tour2.mp3",
+    "一大片低低的蒌蒿中，冒出几根尖尖的嫩芦芽。": "./poems/huichong/voice/tour3.mp3",
+    "顺着纹路看，水往下游流。圆滚滚的河豚摆着尾巴，往相反的方向游。": "./poems/huichong/voice/tour4.mp3"
+  }
+}

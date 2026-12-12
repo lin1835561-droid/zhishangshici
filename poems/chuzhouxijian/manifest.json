@@ -1,0 +1,32 @@
+{
+  "id": "chuzhouxijian",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "滁州西涧",
+  "author": "韦应物",
+  "seal": "韦",
+  "assets": {
+    "base": "./poems/chuzhouxijian/assets/base.webp",
+    "mid": "./poems/chuzhouxijian/assets/mid.webp",
+    "grass": "./poems/chuzhouxijian/assets/grass.webp",
+    "boat": "./poems/chuzhouxijian/assets/boat.webp",
+    "oriole_body": "./poems/chuzhouxijian/assets/oriole_body.webp",
+    "oriole_head": "./poems/chuzhouxijian/assets/oriole_head.webp",
+    "oriole_wing": "./poems/chuzhouxijian/assets/oriole_wing.webp"
+  },
+  "voices": {
+    "滁州西涧。韦应物。": "./poems/chuzhouxijian/voice/title.mp3",
+    "独怜幽草涧边生": "./poems/chuzhouxijian/voice/line1.mp3",
+    "上有黄鹂深树鸣": "./poems/chuzhouxijian/voice/line2.mp3",
+    "春潮带雨晚来急": "./poems/chuzhouxijian/voice/line3.mp3",
+    "野渡无人舟自横": "./poems/chuzhouxijian/voice/line4.mp3",
+    "独怜幽草涧边生。溪边的小草一丛丛钻出地面。": "./poems/chuzhouxijian/voice/act1.mp3",
+    "上有黄鹂深树鸣。树叶里探出一只黄鹂，唱起歌来。": "./poems/chuzhouxijian/voice/act2.mp3",
+    "春潮带雨晚来急。傍晚下起雨，溪水一下子冲得好快。": "./poems/chuzhouxijian/voice/act3.mp3",
+    "野渡无人舟自横。没有人划船，空船被水推得横过来。": "./poems/chuzhouxijian/voice/act4.mp3",
+    "看湿石头旁边，一丛丛小草探出嫩绿的尖。": "./poems/chuzhouxijian/voice/tour1.mp3",
+    "树叶后头露出黄黄的小脑袋，听，小鸟叫了。": "./poems/chuzhouxijian/voice/tour2.mp3",
+    "雨点越落越密，溪水也越涨越高，浪头急急地往前冲。": "./poems/chuzhouxijian/voice/tour3.mp3",
+    "渡口一个人也没有。水推着空船转过来，横在溪水上轻轻晃。": "./poems/chuzhouxijian/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "sanqu",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "三衢道中",
+  "author": "曾几",
+  "seal": "曾",
+  "assets": {
+    "base": "./poems/sanqu/assets/base.webp",
+    "mid": "./poems/sanqu/assets/mid.webp",
+    "plum": "./poems/sanqu/assets/plum.webp",
+    "skiff": "./poems/sanqu/assets/skiff.webp",
+    "rowing_body": "./poems/sanqu/assets/rowing_body.webp",
+    "rowing_paddle": "./poems/sanqu/assets/rowing_paddle.webp",
+    "walker_body": "./poems/sanqu/assets/walker_body.webp",
+    "walker_arm": "./poems/sanqu/assets/walker_arm.webp",
+    "walker_legs": "./poems/sanqu/assets/walker_legs.webp",
+    "oriole_body": "./poems/sanqu/assets/oriole_body.webp",
+    "oriole_head": "./poems/sanqu/assets/oriole_head.webp",
+    "oriole_wing": "./poems/sanqu/assets/oriole_wing.webp",
+    "walker_leg_back": "./poems/sanqu/assets/walker_leg_back.webp"
+  },
+  "voices": {
+    "三衢道中。曾几。": "./poems/sanqu/voice/title.mp3",
+    "梅子黄时日日晴": "./poems/sanqu/voice/line1.mp3",
+    "小溪泛尽却山行": "./poems/sanqu/voice/line2.mp3",
+    "绿阴不减来时路": "./poems/sanqu/voice/line3.mp3",
+    "添得黄鹂四五声": "./poems/sanqu/voice/line4.mp3",
+    "梅子黄时日日晴。梅子黄了。每天都是好晴天。": "./poems/sanqu/voice/act1.mp3",
+    "小溪泛尽却山行。船到溪头靠岸，诗人下船走山路。": "./poems/sanqu/voice/act2.mp3",
+    "绿阴不减来时路。走在路上，树荫还是一样浓。": "./poems/sanqu/voice/act3.mp3",
+    "添得黄鹂四五声。几只黄鹂探出头，唱了四五声。": "./poems/sanqu/voice/act4.mp3",
+    "天气晴朗，这枝上的梅子已经黄了。": "./poems/sanqu/voice/tour1.mp3",
+    "沿小溪划到头，上岸以后，顺着弯弯的山路接着走。": "./poems/sanqu/voice/tour2.mp3",
+    "树枝伸过了山路。走到哪儿，哪儿都有凉凉的树荫。": "./poems/sanqu/voice/tour3.mp3",
+    "黄鹂从绿叶里探出头，一声接着一声地唱。": "./poems/sanqu/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "baidicheng",
+  "title": "早发白帝城",
+  "author": "李白",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "assets": {
+    "TEX_CITY": "./poems/baidicheng/assets/tex_city.webp",
+    "TEX_CLOUD": "./poems/baidicheng/assets/tex_cloud.webp",
+    "TEX_APE_CRY": "./poems/baidicheng/assets/tex_ape_cry.webp",
+    "TEX_APE": "./poems/baidicheng/assets/tex_ape.webp",
+    "TEX_POET": "./poems/baidicheng/assets/tex_poet.webp",
+    "TEX_BOAT": "./poems/baidicheng/assets/tex_boat.webp"
+  },
+  "voices": {
+    "朝辞白帝彩云间": "./poems/baidicheng/voice/v01.mp3",
+    "千里江陵一日还": "./poems/baidicheng/voice/v02.mp3",
+    "两岸猿声啼不住": "./poems/baidicheng/voice/v03.mp3",
+    "轻舟已过万重山": "./poems/baidicheng/voice/v04.mp3",
+    "朝辞白帝彩云间云不是飘在天上是一层层堆在城的脚下身后城就在云中间": "./poems/baidicheng/voice/v05.mp3",
+    "千里江陵一日还千里是说路很远这么远的路一天就回来了不是路短是船快": "./poems/baidicheng/voice/v06.mp3",
+    "两岸猿声啼不住船从两边的山中间穿过去山上的猿一直在叫船走远了叫声还没停": "./poems/baidicheng/voice/v07.mp3",
+    "轻舟已过万重山小船轻快飞驰转眼穿过层层叠叠的无数座高山": "./poems/baidicheng/voice/v08.mp3"
+  }
+}

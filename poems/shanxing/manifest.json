@@ -1,0 +1,27 @@
+{
+  "id": "shanxing",
+  "title": "山行",
+  "author": "杜牧",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "assets": {
+    "TEX_SX_BASE": "./poems/shanxing/assets/tex_sx_base.webp",
+    "TEX_SX_FRONTL": "./poems/shanxing/assets/tex_sx_frontl.webp",
+    "TEX_SX_FRONTR": "./poems/shanxing/assets/tex_sx_frontr.webp",
+    "TEX_SX_MAPLE": "./poems/shanxing/assets/tex_sx_maple.webp",
+    "TEX_SX_MAPLE_B": "./poems/shanxing/assets/tex_sx_maple_b.webp",
+    "TEX_SX_MAPLE_C": "./poems/shanxing/assets/tex_sx_maple_c.webp",
+    "TEX_SX_MAPLE_D": "./poems/shanxing/assets/tex_sx_maple_d.webp",
+    "TEX_SX_WALKER": "./poems/shanxing/assets/tex_sx_walker.webp"
+  },
+  "voices": {
+    "远上寒山石径斜": "./poems/shanxing/voice/v01.mp3",
+    "白云生处有人家": "./poems/shanxing/voice/v02.mp3",
+    "停车坐爱枫林晚": "./poems/shanxing/voice/v03.mp3",
+    "霜叶红于二月花": "./poems/shanxing/voice/v04.mp3",
+    "远上寒山石径斜深秋的山上一条石头小路弯弯曲曲往远处伸上去看不到头": "./poems/shanxing/voice/v05.mp3",
+    "白云生处有人家云不是飘来的是从山里长出来的云上头露出几个屋顶那里住着人家": "./poems/shanxing/voice/v06.mp3",
+    "停车坐爱枫林晚他停下车来是因为太爱这片枫林一直看到天晚": "./poems/shanxing/voice/v07.mp3",
+    "霜叶红于二月花被霜打过的叶子比二月的花还要红": "./poems/shanxing/voice/v08.mp3"
+  }
+}

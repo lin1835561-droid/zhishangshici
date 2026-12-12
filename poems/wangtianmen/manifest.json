@@ -1,0 +1,25 @@
+{
+  "id": "wangtianmen",
+  "title": "望天门山",
+  "author": "李白",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "assets": {
+    "TEX_TM_BASE": "./poems/wangtianmen/assets/tex_tm_base.webp",
+    "TEX_TM_CLIFFL": "./poems/wangtianmen/assets/tex_tm_cliffl.webp",
+    "TEX_TM_CLIFFR": "./poems/wangtianmen/assets/tex_tm_cliffr.webp",
+    "TEX_TM_WAVE": "./poems/wangtianmen/assets/tex_tm_wave.webp",
+    "TEX_TM_SAIL": "./poems/wangtianmen/assets/tex_tm_sail.webp"
+  },
+  "voices": {
+    "天门中断楚江开。长江冲到两座山中间，把山撞开一道口子，水就从这道口子里奔出来。": "./poems/wangtianmen/voice/v01.mp3",
+    "碧水东流至此回。绿色的江水一直往东流，到了东梁山脚下被挡住，只好折个弯，往北拐过去。": "./poems/wangtianmen/voice/v02.mp3",
+    "两岸青山相对出。船一直往前开，两边的青山就一座接一座迎面站出来，越来越大。": "./poems/wangtianmen/voice/v03.mp3",
+    "孤帆一片日边来。太阳那边，一片白帆正顺着江往这边来。": "./poems/wangtianmen/voice/v04.mp3",
+    "天门中断楚江开": "./poems/wangtianmen/voice/line1.mp3",
+  "碧水东流至此回": "./poems/wangtianmen/voice/line2.mp3",
+  "两岸青山相对出": "./poems/wangtianmen/voice/line3.mp3",
+  "孤帆一片日边来": "./poems/wangtianmen/voice/line4.mp3",
+  "望天门山。唐代，李白。": "./poems/wangtianmen/voice/v05.mp3"
+  }
+}

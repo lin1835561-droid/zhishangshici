@@ -1,0 +1,29 @@
+{
+  "id": "wangdongting",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "title": "望洞庭",
+  "author": "刘禹锡",
+  "seal": "刘",
+  "assets": {
+    "base": "./poems/wangdongting/assets/base.webp",
+    "mid": "./poems/wangdongting/assets/mid.webp",
+    "island": "./poems/wangdongting/assets/island.webp",
+    "matte_mirror": "./poems/wangdongting/assets/matte_mirror.webp"
+  },
+  "voices": {
+    "望洞庭。刘禹锡。": "./poems/wangdongting/voice/title.mp3",
+    "湖光秋月两相和": "./poems/wangdongting/voice/line1.mp3",
+    "潭面无风镜未磨": "./poems/wangdongting/voice/line2.mp3",
+    "遥望洞庭山水翠": "./poems/wangdongting/voice/line3.mp3",
+    "白银盘里一青螺": "./poems/wangdongting/voice/line4.mp3",
+    "湖光秋月两相和。秋月升上来，天上的月亮和湖里的月影照着彼此。": "./poems/wangdongting/voice/act1.mp3",
+    "潭面无风镜未磨。湖上没有风，静静的湖面像一面还没磨亮的铜镜。": "./poems/wangdongting/voice/act2.mp3",
+    "遥望洞庭山水翠。望向远处，青绿的君山立在宽宽的洞庭湖里。": "./poems/wangdongting/voice/act3.mp3",
+    "白银盘里一青螺。银白的湖像一只银盘，青绿的君山像盘里的一颗青螺。": "./poems/wangdongting/voice/act4.mp3",
+    "秋天夜里，圆月慢慢升上去，湖里也映出一个圆圆的月亮。": "./poems/wangdongting/voice/tour1.mp3",
+    "风停了，湖面平平的，有一点柔柔的银光。": "./poems/wangdongting/voice/tour2.mp3",
+    "往远处看，宽宽的洞庭湖中间，有一座青绿的小君山。": "./poems/wangdongting/voice/tour3.mp3",
+    "白亮的湖像银盘，小君山像一颗青螺，正好托在盘子的中间。": "./poems/wangdongting/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "jiuyuejiuri",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "九月九日忆山东兄弟",
+  "author": "王维",
+  "seal": "王",
+  "assets": {
+    "base": "./poems/jiuyuejiuri/assets/base.webp",
+    "mid": "./poems/jiuyuejiuri/assets/mid.webp",
+    "mountain": "./poems/jiuyuejiuri/assets/mountain.webp",
+    "poet": "./poems/jiuyuejiuri/assets/poet.webp",
+    "climber": "./poems/jiuyuejiuri/assets/climber.webp",
+    "brother_a": "./poems/jiuyuejiuri/assets/brother_a.webp",
+    "brother_b": "./poems/jiuyuejiuri/assets/brother_b.webp",
+    "lantern": "./poems/jiuyuejiuri/assets/lantern.webp",
+    "summit": "./poems/jiuyuejiuri/assets/summit.webp",
+    "poet_holding": "./poems/jiuyuejiuri/assets/poet_holding.webp",
+    "festival_pair": "./poems/jiuyuejiuri/assets/festival_pair.webp",
+    "family_memory": "./poems/jiuyuejiuri/assets/family_memory.webp"
+  },
+  "voices": {
+    "九月九日忆山东兄弟。王维。": "./poems/jiuyuejiuri/voice/title.mp3",
+    "独在异乡为异客": "./poems/jiuyuejiuri/voice/line1.mp3",
+    "每逢佳节倍思亲": "./poems/jiuyuejiuri/voice/line2.mp3",
+    "遥知兄弟登高处": "./poems/jiuyuejiuri/voice/line3.mp3",
+    "遍插茱萸少一人": "./poems/jiuyuejiuri/voice/line4.mp3",
+    "独在异乡为异客。在陌生的地方，只有诗人一个人。": "./poems/jiuyuejiuri/voice/act1.mp3",
+    "每逢佳节倍思亲。别人牵着手回家，他也好想和家人在一起。": "./poems/jiuyuejiuri/voice/act2.mp3",
+    "遥知兄弟登高处。他想，兄弟们正在排队往山上走。": "./poems/jiuyuejiuri/voice/act3.mp3",
+    "遍插茱萸少一人。大家戴着茱萸站在一起，就差他一个。": "./poems/jiuyuejiuri/voice/act4.mp3",
+    "陌生院子里只有他一个人，远处也没有他的家人。": "./poems/jiuyuejiuri/voice/tour1.mp3",
+    "过节了，街坊牵着家人的手回家。诗人把布袋贴在胸前，想起一家人围着桌子吃饭。": "./poems/jiuyuejiuri/voice/tour2.mp3",
+    "看思念的云朵里：家里的兄弟排成一队，一步步上山。": "./poems/jiuyuejiuri/voice/tour3.mp3",
+    "大家的头上都戴着红红的茱萸，手牵手站成排。这个空位就是留给远方的他。": "./poems/jiuyuejiuri/voice/tour4.mp3"
+  }
+}

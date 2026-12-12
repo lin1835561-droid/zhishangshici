@@ -1,0 +1,35 @@
+{
+  "id": "zengliujingwen",
+  "grade": "三年级上",
+  "gradeNum": 3,
+  "title": "赠刘景文",
+  "author": "苏轼",
+  "seal": "苏",
+  "assets": {
+    "base": "./poems/zengliujingwen/assets/base.webp",
+    "bank": "./poems/zengliujingwen/assets/bank.webp",
+    "orchard": "./poems/zengliujingwen/assets/orchard.webp",
+    "orchard_canopy": "./poems/zengliujingwen/assets/orchard_canopy.webp",
+    "lotus": "./poems/zengliujingwen/assets/lotus.webp",
+    "leaf_stem": "./poems/zengliujingwen/assets/leaf_stem.webp",
+    "mum": "./poems/zengliujingwen/assets/mum.webp",
+    "orange": "./poems/zengliujingwen/assets/orange.webp",
+    "mandarin": "./poems/zengliujingwen/assets/mandarin.webp",
+    "petal": "./poems/zengliujingwen/assets/petal.webp"
+  },
+  "voices": {
+    "赠刘景文。苏轼。": "./poems/zengliujingwen/voice/title.mp3",
+    "荷尽已无擎雨盖": "./poems/zengliujingwen/voice/line1.mp3",
+    "菊残犹有傲霜枝": "./poems/zengliujingwen/voice/line2.mp3",
+    "一年好景君须记": "./poems/zengliujingwen/voice/line3.mp3",
+    "最是橙黄橘绿时": "./poems/zengliujingwen/voice/line4.mp3",
+    "荷尽已无擎雨盖。从前像小伞的荷叶枯了，慢慢垂进池水。": "./poems/zengliujingwen/voice/act1.mp3",
+    "菊残犹有傲霜枝。菊花瓣落了，枝条顶着白霜还站得直直的。": "./poems/zengliujingwen/voice/act2.mp3",
+    "一年好景君须记。看看山坡那边，初冬的阳光照亮了整片果园。": "./poems/zengliujingwen/voice/act3.mp3",
+    "最是橙黄橘绿时。枝头挂满金黄的橙子和青绿的橘子，这景色真好。": "./poems/zengliujingwen/voice/act4.mp3",
+    "夏天的荷叶像一把把小伞。现在叶子黄了，连叶梗都慢慢弯下去。": "./poems/zengliujingwen/voice/tour1.mp3",
+    "看菊花，花瓣一片片落了。风吹过，结了白霜的枝条还挺立着。": "./poems/zengliujingwen/voice/tour2.mp3",
+    "往远处看，冷冷的池塘过去了，山坡上的果园被暖暖的阳光照亮。": "./poems/zengliujingwen/voice/tour3.mp3",
+    "看枝头，橙子圆圆的、黄澄澄的，青橘饱满又鲜绿。它们沉甸甸地垂着。": "./poems/zengliujingwen/voice/tour4.mp3"
+  }
+}

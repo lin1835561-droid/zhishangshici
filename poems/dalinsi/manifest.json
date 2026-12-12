@@ -1,0 +1,30 @@
+{
+  "id": "dalinsi",
+  "grade": "三年级下",
+  "gradeNum": 3,
+  "title": "大林寺桃花",
+  "author": "白居易",
+  "seal": "白",
+  "assets": {
+    "base": "./poems/dalinsi/assets/base.webp",
+    "mid": "./poems/dalinsi/assets/mid.webp",
+    "seeker": "./poems/dalinsi/assets/seeker.webp",
+    "surprised": "./poems/dalinsi/assets/surprised.webp",
+    "foothill": "./poems/dalinsi/assets/foothill.webp"
+  },
+  "voices": {
+    "大林寺桃花。白居易。": "./poems/dalinsi/voice/title.mp3",
+    "人间四月芳菲尽": "./poems/dalinsi/voice/line1.mp3",
+    "山寺桃花始盛开": "./poems/dalinsi/voice/line2.mp3",
+    "长恨春归无觅处": "./poems/dalinsi/voice/line3.mp3",
+    "不知转入此中来": "./poems/dalinsi/voice/line4.mp3",
+    "人间四月芳菲尽。山下的花谢了，树上只剩绿叶。": "./poems/dalinsi/voice/act1.mp3",
+    "山寺桃花始盛开。到了高高的山寺，桃花才刚刚开。": "./poems/dalinsi/voice/act2.mp3",
+    "长恨春归无觅处。诗人左右找，春天去哪儿了呢？": "./poems/dalinsi/voice/act3.mp3",
+    "不知转入此中来。啊，春天走到山上，藏在桃花里啦。": "./poems/dalinsi/voice/act4.mp3",
+    "山下已经暖了好一阵，枝头的花瓣一片片落光，只留下绿叶。": "./poems/dalinsi/voice/tour1.mp3",
+    "沿石阶往上看，高处的寺门边，这些桃花才刚打开。": "./poems/dalinsi/voice/tour2.mp3",
+    "诗人站在山路上左看右看，怎么找不到春天呢？": "./poems/dalinsi/voice/tour3.mp3",
+    "山寺墙边花瓣围着桃枝飞。诗人发现桃花，惊喜地张开两只手。": "./poems/dalinsi/voice/tour4.mp3"
+  }
+}
