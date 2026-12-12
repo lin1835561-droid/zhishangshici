@@ -1,0 +1,30 @@
+{
+  "id": "chan",
+  "title": "蝉",
+  "author": "虞世南",
+  "seal": "虞",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/chan/assets/base.webp",
+    "mid": "./poems/chan/assets/mid.webp",
+    "cicada": "./poems/chan/assets/cicada.webp",
+    "leaf": "./poems/chan/assets/leaf.webp",
+    "dew": "./poems/chan/assets/dew.webp"
+  },
+  "voices": {
+    "蝉。虞世南。": "./poems/chan/voice/title.mp3",
+    "垂緌饮清露": "./poems/chan/voice/line1.mp3",
+    "流响出疏桐": "./poems/chan/voice/line2.mp3",
+    "居高声自远": "./poems/chan/voice/line3.mp3",
+    "非是藉秋风": "./poems/chan/voice/line4.mp3",
+    "垂緌饮清露。蝉头上垂下的细须，像古人官帽的帽带。诗人让它饮清露，借它写高洁的品格。": "./poems/chan/voice/act1.mp3",
+    "流响出疏桐。蝉的叫声越过稀疏的桐叶，传了出去。": "./poems/chan/voice/act2.mp3",
+    "居高声自远。蝉停在高高的枝头，声音自己响到了远处。": "./poems/chan/voice/act3.mp3",
+    "非是藉秋风。秋风吹斜了叶子，蝉的声音自己传远，不靠秋风送。": "./poems/chan/voice/act4.mp3",
+    "垂緌是垂下来的官帽帽带。蝉头上的细须像这条帽带，饮的是清露。虞世南借这只蝉写不随俗的高洁品格。": "./poems/chan/voice/tour1.mp3",
+    "疏桐是枝叶稀疏的梧桐。循着蝉鸣从枝头望出去，树叶挡不住这一声接一声的长鸣。": "./poems/chan/voice/tour2.mp3",
+    "诗人借蝉讲品格。人有高尚的品格，自然会得到敬重。": "./poems/chan/voice/tour3.mp3",
+    "有风时树叶斜向一边，蝉鸣仍向远处传。这也在说，品格高洁的人凭自己的品行赢得敬重。": "./poems/chan/voice/tour4.mp3"
+  }
+}

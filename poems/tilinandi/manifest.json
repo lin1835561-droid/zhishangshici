@@ -1,0 +1,32 @@
+{
+  "id": "tilinandi",
+  "title": "题临安邸",
+  "author": "林升",
+  "seal": "林",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/tilinandi/assets/base.webp",
+    "mid": "./poems/tilinandi/assets/mid.webp",
+    "dancers": "./poems/tilinandi/assets/dancers.webp",
+    "sleeve": "./poems/tilinandi/assets/sleeve.webp",
+    "guest": "./poems/tilinandi/assets/guest.webp",
+    "oldcity": "./poems/tilinandi/assets/oldcity.webp",
+    "fan": "./poems/tilinandi/assets/fan.webp"
+  },
+  "voices": {
+    "题临安邸。林升。": "./poems/tilinandi/voice/title.mp3",
+    "山外青山楼外楼": "./poems/tilinandi/voice/line1.mp3",
+    "西湖歌舞几时休？": "./poems/tilinandi/voice/line2.mp3",
+    "暖风熏得游人醉": "./poems/tilinandi/voice/line3.mp3",
+    "直把杭州作汴州": "./poems/tilinandi/voice/line4.mp3",
+    "山外青山楼外楼。临安的青山一层又一层，西湖边的楼台一座又一座。": "./poems/tilinandi/voice/act1.mp3",
+    "西湖歌舞几时休？西湖边一直有人歌舞，诗人问，到什么时候才停呢？": "./poems/tilinandi/voice/act2.mp3",
+    "暖风熏得游人醉。暖风既是西湖的和暖春风，也暗指南宋权贵沉迷歌舞酒宴的风气。他们只顾享乐，忘了北方失去的国土。": "./poems/tilinandi/voice/act3.mp3",
+    "直把杭州作汴州。他们竟把杭州当成了汴州，在这里享乐，把故都忘在一旁。": "./poems/tilinandi/voice/act4.mp3",
+    "临安就是今天的杭州。诗先写山水楼台，看起来很繁华。": "./poems/tilinandi/voice/tour1.mp3",
+    "几时休是一句责问。故都还没有收复，权贵们却整日沉迷歌舞。": "./poems/tilinandi/voice/tour2.mp3",
+    "杯斜、人倚着栏杆，是酒意。诗里的醉还说他们陶醉在眼前的享乐里。": "./poems/tilinandi/voice/tour3.mp3",
+    "汴州是北宋旧都，今开封。诗人用热闹的临安和冷清的故都作对照，讽刺只顾偏安享乐的权贵。": "./poems/tilinandi/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "shanjuqiuming",
+  "title": "山居秋暝",
+  "author": "王维",
+  "seal": "王",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/shanjuqiuming/assets/base.webp",
+    "mid": "./poems/shanjuqiuming/assets/mid.webp",
+    "moon": "./poems/shanjuqiuming/assets/moon.webp",
+    "washer": "./poems/shanjuqiuming/assets/washer.webp",
+    "boat": "./poems/shanjuqiuming/assets/boat.webp",
+    "lotus": "./poems/shanjuqiuming/assets/lotus.webp",
+    "sage": "./poems/shanjuqiuming/assets/sage.webp"
+  },
+  "voices": {
+    "山居秋暝。王维。": "./poems/shanjuqiuming/voice/title.mp3",
+    "空山新雨后": "./poems/shanjuqiuming/voice/line1.mp3",
+    "天气晚来秋": "./poems/shanjuqiuming/voice/line2.mp3",
+    "明月松间照": "./poems/shanjuqiuming/voice/line3.mp3",
+    "清泉石上流": "./poems/shanjuqiuming/voice/line4.mp3",
+    "竹喧归浣女": "./poems/shanjuqiuming/voice/line5.mp3",
+    "莲动下渔舟": "./poems/shanjuqiuming/voice/line6.mp3",
+    "随意春芳歇": "./poems/shanjuqiuming/voice/line7.mp3",
+    "王孙自可留": "./poems/shanjuqiuming/voice/line8.mp3",
+    "空山新雨后。山里刚下过一场雨，石头和地面还湿亮着。": "./poems/shanjuqiuming/voice/act1.mp3",
+    "天气晚来秋。天慢慢晚了，雨后的秋山更凉、更静。": "./poems/shanjuqiuming/voice/act2.mp3",
+    "明月松间照。明亮的月光从松枝间照下来。": "./poems/shanjuqiuming/voice/act3.mp3",
+    "清泉石上流。一股清泉贴着石头轻轻流过去。": "./poems/shanjuqiuming/voice/act4.mp3",
+    "竹喧归浣女，莲动下渔舟。竹林响，洗衣女子回来了。荷叶一动，渔舟滑了过去。这点动静让秋夜显得更安静了。": "./poems/shanjuqiuming/voice/act5.mp3",
+    "随意春芳歇，王孙自可留。任凭春花早已谢去，这片秋山仍然美，诗人愿意留下。": "./poems/shanjuqiuming/voice/act6.mp3",
+    "空山写的是清幽少人的山谷。看石头上的湿光，雨才停。": "./poems/shanjuqiuming/voice/tour1.mp3",
+    "暝是傍晚。晚来秋写傍晚时格外能感到秋意。": "./poems/shanjuqiuming/voice/tour2.mp3",
+    "看月亮从针叶间显出，几缕月光落在湿石上。这里还是户外的山谷。": "./poems/shanjuqiuming/voice/tour3.mp3",
+    "泉水细而清，从岩石间绕过去。诗人把安静山中的小小动静写得很清楚。": "./poems/shanjuqiuming/voice/tour4.mp3",
+    "浣女是洗衣的女子。竹林一响，才知道她们回来了。荷叶一动，才发现船过去了。用这几处动静衬出山里的安静，叫以动衬静。": "./poems/shanjuqiuming/voice/tour5.mp3",
+    "春芳歇是春花已谢，王孙是诗人指自己。这里化用古典，意思是秋山同样值得留住。": "./poems/shanjuqiuming/voice/tour6.mp3"
+  }
+}

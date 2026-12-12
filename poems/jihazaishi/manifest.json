@@ -1,0 +1,34 @@
+{
+  "id": "jihazaishi",
+  "title": "己亥杂诗",
+  "author": "龚自珍",
+  "seal": "龚",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/jihazaishi/assets/base.webp",
+    "mid": "./poems/jihazaishi/assets/mid.webp",
+    "horses": "./poems/jihazaishi/assets/horses.webp",
+    "heaven": "./poems/jihazaishi/assets/heaven.webp",
+    "scholar": "./poems/jihazaishi/assets/scholar.webp",
+    "artisan": "./poems/jihazaishi/assets/artisan.webp",
+    "attendant": "./poems/jihazaishi/assets/attendant.webp",
+    "cloud": "./poems/jihazaishi/assets/cloud.webp",
+    "nine_provinces": "./poems/jihazaishi/assets/nine_provinces.webp"
+  },
+  "voices": {
+    "己亥杂诗。龚自珍。": "./poems/jihazaishi/voice/title.mp3",
+    "九州生气恃风雷": "./poems/jihazaishi/voice/line1.mp3",
+    "万马齐喑究可哀": "./poems/jihazaishi/voice/line2.mp3",
+    "我劝天公重抖擞": "./poems/jihazaishi/voice/line3.mp3",
+    "不拘一格降人材": "./poems/jihazaishi/voice/line4.mp3",
+    "九州生气恃风雷。要让天下恢复生气，需要像风雷一样有力的变革。": "./poems/jihazaishi/voice/act1.mp3",
+    "万马齐喑究可哀。万马都一声不吭，好比有本领有想法的人都受压抑，叫人痛心。": "./poems/jihazaishi/voice/act2.mp3",
+    "我劝天公重抖擞。诗人盼老天重新振作起来，打开沉闷的局面。": "./poems/jihazaishi/voice/act3.mp3",
+    "不拘一格降人材。愿不同出身、不同本领的人都能有机会施展才干。": "./poems/jihazaishi/voice/act4.mp3",
+    "恃是依靠。风雷是比喻，指能够打破沉闷局面的变革。": "./poems/jihazaishi/voice/tour1.mp3",
+    "喑是不出声。诗人借万马不鸣，说当时有本领的人难以说话、难以施展。": "./poems/jihazaishi/voice/tour2.mp3",
+    "“重”读“重新”的“重”。抖擞就是振作起来。诗人向天公说出自己的愿望，希望大家重新振作。": "./poems/jihazaishi/voice/tour3.mp3",
+    "人材是教材里的写法。不拘一格，就是别拿同一种标准把有本领的人都挡在外面。": "./poems/jihazaishi/voice/tour4.mp3"
+  }
+}

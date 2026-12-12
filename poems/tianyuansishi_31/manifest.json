@@ -1,0 +1,34 @@
+{
+  "id": "tianyuansishi_31",
+  "title": "四时田园杂兴（其三十一）",
+  "author": "范成大",
+  "seal": "范",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "mulberry_plot": "./poems/tianyuansishi_31/assets/mulberry_plot.webp",
+    "house_night": "./poems/tianyuansishi_31/assets/house_night.webp",
+    "base": "./poems/tianyuansishi_31/assets/base.webp",
+    "mid": "./poems/tianyuansishi_31/assets/mid.webp",
+    "weeder": "./poems/tianyuansishi_31/assets/weeder.webp",
+    "spinner": "./poems/tianyuansishi_31/assets/spinner.webp",
+    "child": "./poems/tianyuansishi_31/assets/child.webp"
+  },
+  "voices": {
+    "四时田园杂兴（其三十一）。范成大。": "./poems/tianyuansishi_31/voice/title.mp3",
+    "昼出耘田夜绩麻": "./poems/tianyuansishi_31/voice/line1.mp3",
+    "村庄儿女各当家": "./poems/tianyuansishi_31/voice/line2.mp3",
+    "童孙未解供耕织": "./poems/tianyuansishi_31/voice/line3.mp3",
+    "也傍桑阴学种瓜": "./poems/tianyuansishi_31/voice/line4.mp3",
+    "昼出耘田。白天，大人弯下腰，把稻苗旁的杂草一把一把拔掉。": "./poems/tianyuansishi_31/voice/act1.mp3",
+    "夜绩麻。夜里回到同一个村子，灯下又用双手把麻搓成线。": "./poems/tianyuansishi_31/voice/act2.mp3",
+    "村庄儿女各当家。村里的男男女女都能独当一面，各有自己的农活。": "./poems/tianyuansishi_31/voice/act3.mp3",
+    "童孙未解供耕织。供，在这里就是从事。孩子们年纪小，还不会下田耕种，也不会织布。": "./poems/tianyuansishi_31/voice/act4.mp3",
+    "也傍桑阴学种瓜。孩子们也学大人，在桑树荫下挖开泥土，把小瓜苗种下去。": "./poems/tianyuansishi_31/voice/act5.mp3",
+    "看大人握住稻苗旁的杂草，连根拔起来。拔掉杂草，禾苗才有更多地方长。": "./poems/tianyuansishi_31/voice/tour1.mp3",
+    "一缕缕麻纤维搓成线。白天忙田里，天黑了还有活要做。": "./poems/tianyuansishi_31/voice/tour2.mp3",
+    "白天在田里除草，夜里进屋搓麻。村里的人各有一门农活，人人都能独当一面。": "./poems/tianyuansishi_31/voice/tour3.mp3",
+    "供，在这里就是从事。耕是耕种，织是织布，孩子们还没学会大人的活。": "./poems/tianyuansishi_31/voice/tour4.mp3",
+    "看小手把苗放下，再拍一拍松土。孩子也想帮忙，可他们还在学呢。": "./poems/tianyuansishi_31/voice/tour5.mp3"
+  }
+}

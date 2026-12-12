@@ -1,0 +1,34 @@
+{
+  "id": "xiangcunsiyue",
+  "title": "乡村四月",
+  "author": "翁卷",
+  "seal": "翁",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/xiangcunsiyue/assets/base.webp",
+    "mid": "./poems/xiangcunsiyue/assets/mid.webp",
+    "cuckoo": "./poems/xiangcunsiyue/assets/cuckoo.webp",
+    "silkworm": "./poems/xiangcunsiyue/assets/silkworm.webp",
+    "planter": "./poems/xiangcunsiyue/assets/planter.webp",
+    "worker": "./poems/xiangcunsiyue/assets/worker.webp",
+    "seedling": "./poems/xiangcunsiyue/assets/seedling.webp",
+    "mist": "./poems/xiangcunsiyue/assets/mist.webp",
+    "cuckoo_wing": "./poems/xiangcunsiyue/assets/cuckoo_wing.webp"
+  },
+  "voices": {
+    "乡村四月。翁卷。": "./poems/xiangcunsiyue/voice/title.mp3",
+    "绿遍山原白满川": "./poems/xiangcunsiyue/voice/line1.mp3",
+    "子规声里雨如烟": "./poems/xiangcunsiyue/voice/line2.mp3",
+    "乡村四月闲人少": "./poems/xiangcunsiyue/voice/line3.mp3",
+    "才了蚕桑又插田": "./poems/xiangcunsiyue/voice/line4.mp3",
+    "绿遍山原白满川。初夏，山坡和原野都绿了，灌满水的水田映着亮白的天空。": "./poems/xiangcunsiyue/voice/act1.mp3",
+    "子规声里雨如烟。细雨像薄烟轻轻飘，树上时不时传来杜鹃的叫声。": "./poems/xiangcunsiyue/voice/act2.mp3",
+    "乡村四月闲人少。村里的路上几乎没有闲逛的人，田里却有人弯腰忙活。": "./poems/xiangcunsiyue/voice/act3.mp3",
+    "才了蚕桑又插田。刚忙完养蚕的活，放下桑篮，又赶去田里插秧了。": "./poems/xiangcunsiyue/voice/act4.mp3",
+    "顺着绿山看下来。白亮的是水面反光。": "./poems/xiangcunsiyue/voice/tour1.mp3",
+    "先看淡淡的细雨，再找树间的鸟。子规就是杜鹃。": "./poems/xiangcunsiyue/voice/tour2.mp3",
+    "看看空出来的小路，再看田里。忙的是初夏农活。": "./poems/xiangcunsiyue/voice/tour3.mp3",
+    "从桑叶上的蚕看到一株株插下去的秧苗，农活一件紧跟一件。": "./poems/xiangcunsiyue/voice/tour4.mp3"
+  }
+}

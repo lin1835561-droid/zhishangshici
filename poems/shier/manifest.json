@@ -1,0 +1,35 @@
+{
+  "id": "shier",
+  "title": "示儿",
+  "author": "陆游",
+  "seal": "陆",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/shier/assets/base.webp",
+    "mid": "./poems/shier/assets/mid.webp",
+    "elder": "./poems/shier/assets/elder.webp",
+    "pointing": "./poems/shier/assets/pointing.webp",
+    "banners": "./poems/shier/assets/banners.webp",
+    "tornland": "./poems/shier/assets/tornland.webp",
+    "altar": "./poems/shier/assets/altar.webp",
+    "son": "./poems/shier/assets/son.webp",
+    "land_a": "./poems/shier/assets/land_a.webp",
+    "land_b": "./poems/shier/assets/land_b.webp"
+  },
+  "voices": {
+    "示儿。陆游。": "./poems/shier/voice/title.mp3",
+    "死去元知万事空": "./poems/shier/voice/line1.mp3",
+    "但悲不见九州同": "./poems/shier/voice/line2.mp3",
+    "王师北定中原日": "./poems/shier/voice/line3.mp3",
+    "家祭无忘告乃翁": "./poems/shier/voice/line4.mp3",
+    "死去元知万事空。陆游病重时说，他本来知道，人死以后世上的事就顾不上了。": "./poems/shier/voice/act1.mp3",
+    "但悲不见九州同。他唯独难过一件事，没能亲眼看到失地收复、国家统一。": "./poems/shier/voice/act2.mp3",
+    "王师北定中原日。他盼着朝廷的军队有一天收复北方的中原失地。": "./poems/shier/voice/act3.mp3",
+    "家祭无忘告乃翁。他嘱咐儿子，到那一天家祭时，记得把这个消息告诉父亲。": "./poems/shier/voice/act4.mp3",
+    "老人一手轻轻落下。元知，就是本来知道。这里是陆游临终写给儿子的嘱托。": "./poems/shier/voice/tour1.mp3",
+    "山河图上的缺口表示国家还没有统一。九州同，说的是盼望山河重归一统。": "./poems/shier/voice/tour2.mp3",
+    "旗队北进是陆游的盼望。诗中说的是等到将来的那一天。": "./poems/shier/voice/tour3.mp3",
+    "乃翁就是你们的父亲，是陆游自称。儿子在家祭时禀告父亲，画面说的是陆游的嘱托。": "./poems/shier/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "qiuyejiangxiao",
+  "title": "秋夜将晓出篱门迎凉有感",
+  "author": "陆游",
+  "seal": "陆",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/qiuyejiangxiao/assets/base.webp",
+    "mid": "./poems/qiuyejiangxiao/assets/mid.webp",
+    "luyou": "./poems/qiuyejiangxiao/assets/luyou.webp",
+    "peak": "./poems/qiuyejiangxiao/assets/peak.webp",
+    "villagers": "./poems/qiuyejiangxiao/assets/villagers.webp",
+    "cloud": "./poems/qiuyejiangxiao/assets/cloud.webp",
+    "sun": "./poems/qiuyejiangxiao/assets/sun.webp"
+  },
+  "voices": {
+    "秋夜将晓出篱门迎凉有感。陆游。": "./poems/qiuyejiangxiao/voice/title.mp3",
+    "三万里河东入海": "./poems/qiuyejiangxiao/voice/line1.mp3",
+    "五千仞岳上摩天": "./poems/qiuyejiangxiao/voice/line2.mp3",
+    "遗民泪尽胡尘里": "./poems/qiuyejiangxiao/voice/line3.mp3",
+    "南望王师又一年": "./poems/qiuyejiangxiao/voice/line4.mp3",
+    "三万里河东入海。天将亮，陆游出篱门，心里想到北方的黄河一路向东奔流入海。": "./poems/qiuyejiangxiao/voice/act1.mp3",
+    "五千仞岳上摩天。北方的高山直插云里，像要碰到天空。": "./poems/qiuyejiangxiao/voice/act2.mp3",
+    "遗民泪尽胡尘里。中原失陷后，留下的人们在战乱中受苦，眼泪都快流干了。": "./poems/qiuyejiangxiao/voice/act3.mp3",
+    "南望王师又一年。百姓朝南盼南宋朝廷派兵收复故土，一年过去，还没等到。": "./poems/qiuyejiangxiao/voice/act4.mp3",
+    "篱门在眼前，黄河是诗人心中想到的北方失地。看河水一路东流。": "./poems/qiuyejiangxiao/voice/tour1.mp3",
+    "画上仰望的是华山般高峻的北方山岳，和黄河一起让人想到失去的河山。": "./poems/qiuyejiangxiao/voice/tour2.mp3",
+    "遗民是陷落地区的百姓，胡尘写外族骑兵带来的战乱。": "./poems/qiuyejiangxiao/voice/tour3.mp3",
+    "顺着他们的目光望过去，南边仍空空的。秋叶落下，又过了一年。": "./poems/qiuyejiangxiao/voice/tour4.mp3"
+  }
+}

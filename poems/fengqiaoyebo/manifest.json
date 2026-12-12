@@ -1,0 +1,33 @@
+{
+  "id": "fengqiaoyebo",
+  "title": "枫桥夜泊",
+  "author": "张继",
+  "seal": "张",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/fengqiaoyebo/assets/base.webp",
+    "mid": "./poems/fengqiaoyebo/assets/mid.webp",
+    "crow": "./poems/fengqiaoyebo/assets/crow.webp",
+    "moon": "./poems/fengqiaoyebo/assets/moon.webp",
+    "boat": "./poems/fengqiaoyebo/assets/boat.webp",
+    "seated": "./poems/fengqiaoyebo/assets/seated.webp",
+    "resting": "./poems/fengqiaoyebo/assets/resting.webp",
+    "bell": "./poems/fengqiaoyebo/assets/bell.webp"
+  },
+  "voices": {
+    "枫桥夜泊。张继。": "./poems/fengqiaoyebo/voice/title.mp3",
+    "月落乌啼霜满天": "./poems/fengqiaoyebo/voice/line1.mp3",
+    "江枫渔火对愁眠": "./poems/fengqiaoyebo/voice/line2.mp3",
+    "姑苏城外寒山寺": "./poems/fengqiaoyebo/voice/line3.mp3",
+    "夜半钟声到客船": "./poems/fengqiaoyebo/voice/line4.mp3",
+    "月落乌啼霜满天。月亮落向天边，乌鸦叫了几声，江上寒气很重。": "./poems/fengqiaoyebo/voice/act1.mp3",
+    "江枫渔火对愁眠。岸边枫树和水上渔火对着客船，旅人心里有愁，怎么也睡不着。": "./poems/fengqiaoyebo/voice/act2.mp3",
+    "姑苏城外寒山寺。姑苏城外，有一座静静的寒山寺。": "./poems/fengqiaoyebo/voice/act3.mp3",
+    "夜半钟声到客船。寒山寺传来半夜的钟声，客船上的旅人听见，坐起身来朝寺的方向望去。": "./poems/fengqiaoyebo/voice/act4.mp3",
+    "霜满天写深秋夜晚到处是寒意。冷色的霜光照着夜江。": "./poems/fengqiaoyebo/voice/tour1.mp3",
+    "泊是停船。船停在江边，旅人翻了个身，仍对着远处的渔火。": "./poems/fengqiaoyebo/voice/tour2.mp3",
+    "姑苏是苏州。寒山寺在城外，从客船看过去，寺和远处城影分得开。": "./poems/fengqiaoyebo/voice/tour3.mp3",
+    "顺着小音符，从寺一直看到客船。画里是夜半的钟声，旅人听见，抬起头。": "./poems/fengqiaoyebo/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "guanshuyougan_2",
+  "title": "观书有感（其二）",
+  "author": "朱熹",
+  "seal": "朱",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/guanshuyougan_2/assets/base.webp",
+    "mid": "./poems/guanshuyougan_2/assets/mid.webp",
+    "ship": "./poems/guanshuyougan_2/assets/ship.webp",
+    "pushers": "./poems/guanshuyougan_2/assets/pushers.webp",
+    "reeds": "./poems/guanshuyougan_2/assets/reeds.webp",
+    "stake": "./poems/guanshuyougan_2/assets/stake.webp",
+    "rock": "./poems/guanshuyougan_2/assets/rock.webp",
+    "ripple": "./poems/guanshuyougan_2/assets/ripple.webp"
+  },
+  "voices": {
+    "观书有感（其二）。朱熹。": "./poems/guanshuyougan_2/voice/title.mp3",
+    "昨夜江边春水生": "./poems/guanshuyougan_2/voice/line1.mp3",
+    "蒙冲巨舰一毛轻": "./poems/guanshuyougan_2/voice/line2.mp3",
+    "向来枉费推移力": "./poems/guanshuyougan_2/voice/line3.mp3",
+    "此日中流自在行": "./poems/guanshuyougan_2/voice/line4.mp3",
+    "昨夜江边春水生。昨夜江边春水涨了，岸边的草被水淹了一截。": "./poems/guanshuyougan_2/voice/act1.mp3",
+    "蒙冲巨舰一毛轻。大船浮起来，走得像一根羽毛一样轻快。": "./poems/guanshuyougan_2/voice/act2.mp3",
+    "向来枉费推移力。回想从前，水浅时大家使劲推，船也很难挪动。": "./poems/guanshuyougan_2/voice/act3.mp3",
+    "此日中流自在行。今天水够深了，大船不用人推，就在江心从容前行。": "./poems/guanshuyougan_2/voice/act4.mp3",
+    "水位慢慢爬高。这里写的是春天江水上涨，涨出的深水足以托起大船。": "./poems/guanshuyougan_2/voice/tour1.mp3",
+    "蒙冲是一类古代战船。一毛轻是比喻，形容巨船水涨后行得轻快。": "./poems/guanshuyougan_2/voice/tour2.mp3",
+    "看人用双手一次又一次推船，船只挪了一点。枉费就是说用力却白费。": "./poems/guanshuyougan_2/voice/tour3.mp3",
+    "水深了，巨船自然行得动。朱熹借这个变化告诉人，读书的工夫积累够了，难处会变得从容。": "./poems/guanshuyougan_2/voice/tour4.mp3"
+  }
+}

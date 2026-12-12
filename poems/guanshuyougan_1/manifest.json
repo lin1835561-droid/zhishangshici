@@ -1,0 +1,33 @@
+{
+  "id": "guanshuyougan_1",
+  "title": "观书有感（其一）",
+  "author": "朱熹",
+  "seal": "朱",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/guanshuyougan_1/assets/base.webp",
+    "mid": "./poems/guanshuyougan_1/assets/mid.webp",
+    "scholar": "./poems/guanshuyougan_1/assets/scholar.webp",
+    "cloud": "./poems/guanshuyougan_1/assets/cloud.webp",
+    "spring": "./poems/guanshuyougan_1/assets/spring.webp",
+    "leaf": "./poems/guanshuyougan_1/assets/leaf.webp",
+    "reeds": "./poems/guanshuyougan_1/assets/reeds.webp",
+    "stone": "./poems/guanshuyougan_1/assets/stone.webp"
+  },
+  "voices": {
+    "观书有感（其一）。朱熹。": "./poems/guanshuyougan_1/voice/title.mp3",
+    "半亩方塘一鉴开": "./poems/guanshuyougan_1/voice/line1.mp3",
+    "天光云影共徘徊": "./poems/guanshuyougan_1/voice/line2.mp3",
+    "问渠那得清如许？": "./poems/guanshuyougan_1/voice/line3.mp3",
+    "为有源头活水来": "./poems/guanshuyougan_1/voice/line4.mp3",
+    "半亩方塘一鉴开。小方塘平静而明亮，像一面打开的镜子。": "./poems/guanshuyougan_1/voice/act1.mp3",
+    "天光云影共徘徊。天光和云影都映在水里，在塘面慢慢游移。": "./poems/guanshuyougan_1/voice/act2.mp3",
+    "问渠那得清如许？问这方池塘啊，怎么能这么清？": "./poems/guanshuyougan_1/voice/act3.mp3",
+    "为有源头活水来。因为源头一直有清水流进来。读书也是这样，要不断得到新知识。": "./poems/guanshuyougan_1/voice/act4.mp3",
+    "鉴是镜子。塘水平得能映出天空，诗人用镜子来比方；画面里看的是池塘的水。": "./poems/guanshuyougan_1/voice/tour1.mp3",
+    "眼睛顺着水中的云影移动。徘徊，写的是影子在清水里来来回回。": "./poems/guanshuyougan_1/voice/tour2.mp3",
+    "渠在这句里是它，指方塘。那念哪，是问怎么能这样清。": "./poems/guanshuyougan_1/voice/tour3.mp3",
+    "看源头的泉水不断进塘。朱熹借活水讲读书，要不断学习、思考，心里才会一直明白通透。": "./poems/guanshuyougan_1/voice/tour4.mp3"
+  }
+}

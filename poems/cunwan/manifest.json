@@ -1,0 +1,34 @@
+{
+  "id": "cunwan",
+  "title": "村晚",
+  "author": "雷震",
+  "seal": "雷",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/cunwan/assets/base.webp",
+    "mid": "./poems/cunwan/assets/mid.webp",
+    "rider": "./poems/cunwan/assets/rider.webp",
+    "flute": "./poems/cunwan/assets/flute.webp",
+    "sunset": "./poems/cunwan/assets/sunset.webp",
+    "reeds": "./poems/cunwan/assets/reeds.webp",
+    "tail": "./poems/cunwan/assets/tail.webp",
+    "buffalo": "./poems/cunwan/assets/buffalo.webp",
+    "ridge": "./poems/cunwan/assets/ridge.webp"
+  },
+  "voices": {
+    "村晚。雷震。": "./poems/cunwan/voice/title.mp3",
+    "草满池塘水满陂": "./poems/cunwan/voice/line1.mp3",
+    "山衔落日浸寒漪": "./poems/cunwan/voice/line2.mp3",
+    "牧童归去横牛背": "./poems/cunwan/voice/line3.mp3",
+    "短笛无腔信口吹": "./poems/cunwan/voice/line4.mp3",
+    "草满池塘水满陂。青草长满塘岸，池水涨得几乎和岸边齐平。": "./poems/cunwan/voice/act1.mp3",
+    "山衔落日浸寒漪。山像含着半轮落日，日影浸在池水里，随凉凉的水纹轻晃。": "./poems/cunwan/voice/act2.mp3",
+    "牧童归去横牛背。牧童把两腿垂在牛身同一侧，横坐着，跟牛慢慢回家。": "./poems/cunwan/voice/act3.mp3",
+    "短笛无腔信口吹。他拿起短笛随口吹几声，自自在在，不讲究曲调。": "./poems/cunwan/voice/act4.mp3",
+    "水贴着草长，陂是池塘的岸。": "./poems/cunwan/voice/tour1.mp3",
+    "先看山脊挡住太阳，再看池里的红色倒影。": "./poems/cunwan/voice/tour2.mp3",
+    "看牛沿塘岸走，小牧童稳稳横坐在牛背上。": "./poems/cunwan/voice/tour3.mp3",
+    "几声长、几声短，像他一路随手吹出的调子。": "./poems/cunwan/voice/tour4.mp3"
+  }
+}

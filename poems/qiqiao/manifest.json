@@ -1,0 +1,33 @@
+{
+  "id": "qiqiao",
+  "title": "乞巧",
+  "author": "林杰",
+  "seal": "林",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "needlework": "./poems/qiqiao/assets/needlework.webp",
+    "base": "./poems/qiqiao/assets/base.webp",
+    "mid": "./poems/qiqiao/assets/mid.webp",
+    "bridge": "./poems/qiqiao/assets/bridge.webp",
+    "herdsman": "./poems/qiqiao/assets/herdsman.webp",
+    "weaver": "./poems/qiqiao/assets/weaver.webp",
+    "women": "./poems/qiqiao/assets/women.webp",
+    "threads": "./poems/qiqiao/assets/threads.webp"
+  },
+  "voices": {
+    "乞巧。林杰。": "./poems/qiqiao/voice/title.mp3",
+    "七夕今宵看碧霄": "./poems/qiqiao/voice/line1.mp3",
+    "牵牛织女渡河桥": "./poems/qiqiao/voice/line2.mp3",
+    "家家乞巧望秋月": "./poems/qiqiao/voice/line3.mp3",
+    "穿尽红丝几万条": "./poems/qiqiao/voice/line4.mp3",
+    "七夕今宵看碧霄。七夕这晚，人们望着深蓝的天空。": "./poems/qiqiao/voice/act1.mp3",
+    "牵牛织女渡河桥。传说牛郎和织女渡过银河，在喜鹊搭成的桥上相会。": "./poems/qiqiao/voice/act2.mp3",
+    "家家乞巧望秋月。许多人家望着秋月举起针线，向织女求一双巧手。": "./poems/qiqiao/voice/act3.mp3",
+    "穿尽红丝几万条。她们把红丝一根根穿过针眼，针下挂满了红线。": "./poems/qiqiao/voice/act4.mp3",
+    "今宵就是今天晚上，碧霄就是青青的天空。望过去，夜空中只有月和淡淡的星。": "./poems/qiqiao/voice/tour1.mp3",
+    "这是七夕传说。看喜鹊在银河上连成一座桥，两个人从两头走到中间。": "./poems/qiqiao/voice/tour2.mp3",
+    "乞巧是七夕的习俗，姑娘们对月穿针，盼着自己也会像织女一样手巧。": "./poems/qiqiao/voice/tour3.mp3",
+    "看一小段红丝怎样穿过针眼。几万条写出很多人一起穿了许多线。": "./poems/qiqiao/voice/tour4.mp3"
+  }
+}

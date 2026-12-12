@@ -1,0 +1,32 @@
+{
+  "id": "yugezi",
+  "title": "渔歌子",
+  "author": "张志和",
+  "seal": "张",
+  "grade": "五年级上",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/yugezi/assets/base.webp",
+    "mid": "./poems/yugezi/assets/mid.webp",
+    "egret": "./poems/yugezi/assets/egret.webp",
+    "perch": "./poems/yugezi/assets/perch.webp",
+    "fisherman": "./poems/yugezi/assets/fisherman.webp",
+    "splash": "./poems/yugezi/assets/splash.webp"
+  },
+  "voices": {
+    "渔歌子。张志和。": "./poems/yugezi/voice/title.mp3",
+    "西塞山前白鹭飞": "./poems/yugezi/voice/line1.mp3",
+    "桃花流水鳜鱼肥": "./poems/yugezi/voice/line2.mp3",
+    "青箬笠": "./poems/yugezi/voice/line3.mp3",
+    "绿蓑衣": "./poems/yugezi/voice/line4.mp3",
+    "斜风细雨不须归": "./poems/yugezi/voice/line5.mp3",
+    "西塞山前白鹭飞。西塞山前，几只白鹭飞过江水。": "./poems/yugezi/voice/act1.mp3",
+    "桃花流水鳜鱼肥。溪边桃花开着，春水里鱼长得肥，一条鳜鱼跳出了水面。": "./poems/yugezi/voice/act2.mp3",
+    "青箬笠，绿蓑衣。渔人戴着青斗笠，披着绿色的蓑衣，手里拿着钓竿。": "./poems/yugezi/voice/act3.mp3",
+    "斜风细雨不须归。细雨随风斜落，渔人钓得自在，还不想回去。": "./poems/yugezi/voice/act4.mp3",
+    "西塞在这里是山名。白鹭从春水上掠过，留给后面的渔景一片开阔。": "./poems/yugezi/voice/tour1.mp3",
+    "鳜鱼就是桂鱼。看鱼跳起来，再落回流动的春水里。": "./poems/yugezi/voice/tour2.mp3",
+    "箬笠是用竹叶之类材料做的斗笠，蓑衣是草做的雨衣。渔人就这样坐在小船上。": "./poems/yugezi/voice/tour3.mp3",
+    "风斜雨细。船没有急着靠岸。渔人在这样的春景里心情闲适，所以说不须归。": "./poems/yugezi/voice/tour4.mp3"
+  }
+}

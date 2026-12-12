@@ -1,0 +1,33 @@
+{
+  "id": "huanghelousongmenghaoran",
+  "title": "黄鹤楼送孟浩然之广陵",
+  "author": "李白",
+  "seal": "白",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/huanghelousongmenghaoran/assets/yangtze_sky.webp",
+    "mid": "./poems/huanghelousongmenghaoran/assets/yangtze_river.webp",
+    "shore": "./poems/huanghelousongmenghaoran/assets/yellow_crane_bank.webp",
+    "li_farewell": "./poems/huanghelousongmenghaoran/assets/li_farewell.webp",
+    "li_watch": "./poems/huanghelousongmenghaoran/assets/li_watch.webp",
+    "meng_farewell": "./poems/huanghelousongmenghaoran/assets/meng_farewell.webp",
+    "meng_aboard": "./poems/huanghelousongmenghaoran/assets/meng_aboard.webp",
+    "sail": "./poems/huanghelousongmenghaoran/assets/sail.webp"
+  },
+  "voices": {
+    "黄鹤楼送孟浩然之广陵。李白。": "./poems/huanghelousongmenghaoran/voice/title.mp3",
+    "故人西辞黄鹤楼": "./poems/huanghelousongmenghaoran/voice/line1.mp3",
+    "烟花三月下扬州": "./poems/huanghelousongmenghaoran/voice/line2.mp3",
+    "孤帆远影碧空尽": "./poems/huanghelousongmenghaoran/voice/line3.mp3",
+    "唯见长江天际流": "./poems/huanghelousongmenghaoran/voice/line4.mp3",
+    "故人西辞黄鹤楼。老朋友孟浩然要出发了，李白在黄鹤楼下的江边送他。": "./poems/huanghelousongmenghaoran/voice/act1_farewell.mp3",
+    "烟花三月下扬州。花开如烟的暮春，孟浩然登船，顺着长江东下扬州。": "./poems/huanghelousongmenghaoran/voice/act2.mp3",
+    "孤帆远影碧空尽。一片帆越去越远，缩成一个小点，最后在江天相接的地方消失。": "./poems/huanghelousongmenghaoran/voice/act3.mp3",
+    "唯见长江天际流。朋友的船已经看不见了，李白还站在楼边，只见长江向天边流去。": "./poems/huanghelousongmenghaoran/voice/act4.mp3",
+    "看清两个人。李白留下，孟浩然往江边走。": "./poems/huanghelousongmenghaoran/voice/tour1.mp3",
+    "广陵就是扬州。烟花指春天的花和薄雾。看，孟浩然坐的那条船正顺着长江远去。": "./poems/huanghelousongmenghaoran/voice/tour2_farewell.mp3",
+    "李白的目光只盯着朋友那一面帆，看它渐渐变小，直到看不见。": "./poems/huanghelousongmenghaoran/voice/tour3.mp3",
+    "岸边的人还在原地，江水仍向远方流，像他的目光还追着朋友。": "./poems/huanghelousongmenghaoran/voice/tour4.mp3"
+  }
+}

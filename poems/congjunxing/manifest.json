@@ -1,0 +1,33 @@
+{
+  "id": "congjunxing",
+  "title": "从军行",
+  "author": "王昌龄",
+  "seal": "王",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/congjunxing/assets/base.webp",
+    "mid": "./poems/congjunxing/assets/mid.webp",
+    "pass": "./poems/congjunxing/assets/pass.webp",
+    "soldier": "./poems/congjunxing/assets/soldier.webp",
+    "guards": "./poems/congjunxing/assets/guards.webp",
+    "snow": "./poems/congjunxing/assets/snow.webp",
+    "cloud": "./poems/congjunxing/assets/cloud.webp",
+    "dune_foreground": "./poems/congjunxing/assets/dune_foreground.webp"
+  },
+  "voices": {
+    "从军行。王昌龄。": "./poems/congjunxing/voice/title.mp3",
+    "青海长云暗雪山": "./poems/congjunxing/voice/line1.mp3",
+    "孤城遥望玉门关": "./poems/congjunxing/voice/line2.mp3",
+    "黄沙百战穿金甲": "./poems/congjunxing/voice/line3.mp3",
+    "不破楼兰终不还": "./poems/congjunxing/voice/line4.mp3",
+    "青海长云暗雪山。青海上空的长云压来，远处本来明亮的雪山渐渐暗下来。": "./poems/congjunxing/voice/act1.mp3",
+    "孤城遥望玉门关。边塞上，孤城守着一片荒凉的土地，更远处是玉门关。": "./poems/congjunxing/voice/act2.mp3",
+    "黄沙百战穿金甲。将士在黄沙里打了许多仗，连身上的铠甲都磨破了。": "./poems/congjunxing/voice/act3.mp3",
+    "不破楼兰终不还。将士立定望着远方，决心打退侵扰边境的敌军才还乡。": "./poems/congjunxing/voice/act4.mp3",
+    "跟着云的影子看，雪山是被云遮暗的。": "./poems/congjunxing/voice/tour1.mp3",
+    "先找孤城，再顺城外的方向找关隘。": "./poems/congjunxing/voice/tour2.mp3",
+    "看甲叶的缺口。穿在这里是穿破的意思，说明在边关征战了很久。": "./poems/congjunxing/voice/tour3.mp3",
+    "楼兰是借古代西域国名指边境的敌对势力。将士朝远处站定，誓言守边到底。": "./poems/congjunxing/voice/tour4.mp3"
+  }
+}

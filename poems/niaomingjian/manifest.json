@@ -1,0 +1,32 @@
+{
+  "id": "niaomingjian",
+  "title": "鸟鸣涧",
+  "author": "王维",
+  "seal": "维",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/niaomingjian/assets/base.webp",
+    "mid": "./poems/niaomingjian/assets/mid.webp",
+    "blossom": "./poems/niaomingjian/assets/blossom.webp",
+    "moon": "./poems/niaomingjian/assets/moon.webp",
+    "bird": "./poems/niaomingjian/assets/bird.webp",
+    "wing": "./poems/niaomingjian/assets/wing.webp",
+    "sing": "./poems/niaomingjian/assets/sing.webp"
+  },
+  "voices": {
+    "鸟鸣涧。王维。": "./poems/niaomingjian/voice/title.mp3",
+    "人闲桂花落": "./poems/niaomingjian/voice/line1.mp3",
+    "夜静春山空": "./poems/niaomingjian/voice/line2.mp3",
+    "月出惊山鸟": "./poems/niaomingjian/voice/line3.mp3",
+    "时鸣春涧中": "./poems/niaomingjian/voice/line4.mp3",
+    "人闲桂花落。四下安静，连细小的桂花一片片掉下来都能留意到。": "./poems/niaomingjian/voice/act1.mp3",
+    "夜静春山空。夜里的春山空阔而安静，只有山和溪涧。": "./poems/niaomingjian/voice/act2.mp3",
+    "月出惊山鸟。月亮出山，清光一照，枝头小鸟突然振了振翅。": "./poems/niaomingjian/voice/act3.mp3",
+    "时鸣春涧中。鸟飞过春涧，隔一会儿叫一声，山谷显得更静了。": "./poems/niaomingjian/voice/act4.mp3",
+    "先看枝梢，再看轻轻落下的小花。人心安闲，才留意得到这点动静。": "./poems/niaomingjian/voice/tour1.mp3",
+    "放眼看整座山谷，山还在，空是寂静空阔。": "./poems/niaomingjian/voice/tour2.mp3",
+    "先看月亮露出来，再看哪只鸟被照醒。": "./poems/niaomingjian/voice/tour3.mp3",
+    "看鸟鸣轻轻落到水边，每两声之间留着一段寂静。": "./poems/niaomingjian/voice/tour4.mp3"
+  }
+}

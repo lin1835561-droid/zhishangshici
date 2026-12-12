@@ -1,0 +1,32 @@
+{
+  "id": "liangzhouci_wzh",
+  "title": "凉州词",
+  "author": "王之涣",
+  "seal": "涣",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/liangzhouci_wzh/assets/base.webp",
+    "mid": "./poems/liangzhouci_wzh/assets/mid.webp",
+    "fort": "./poems/liangzhouci_wzh/assets/fort.webp",
+    "flutist": "./poems/liangzhouci_wzh/assets/flutist.webp",
+    "cloud": "./poems/liangzhouci_wzh/assets/cloud.webp",
+    "crag": "./poems/liangzhouci_wzh/assets/crag.webp",
+    "dune": "./poems/liangzhouci_wzh/assets/dune.webp"
+  },
+  "voices": {
+    "凉州词。王之涣。": "./poems/liangzhouci_wzh/voice/title.mp3",
+    "黄河远上白云间": "./poems/liangzhouci_wzh/voice/line1.mp3",
+    "一片孤城万仞山": "./poems/liangzhouci_wzh/voice/line2.mp3",
+    "羌笛何须怨杨柳": "./poems/liangzhouci_wzh/voice/line3.mp3",
+    "春风不度玉门关": "./poems/liangzhouci_wzh/voice/line4.mp3",
+    "黄河远上白云间。向远处望，黄河像一条长带，仿佛伸进了白云。": "./poems/liangzhouci_wzh/voice/act1.mp3",
+    "一片孤城万仞山。一座小小的孤城守在高山之间，山越高，城越显得孤单。": "./poems/liangzhouci_wzh/voice/act2.mp3",
+    "羌笛何须怨杨柳。戍边人吹起羌笛，折杨柳的曲子里藏着思乡的心情。": "./poems/liangzhouci_wzh/voice/act3.mp3",
+    "春风不度玉门关。诗人写春风到不了玉门关，也让人感到边地春意难至。": "./poems/liangzhouci_wzh/voice/act4.mp3",
+    "沿着河道看向天边。这是王之涣写边塞的凉州词。": "./poems/liangzhouci_wzh/voice/tour1.mp3",
+    "看城和山的大小差别，山间只有这一座城。": "./poems/liangzhouci_wzh/voice/tour2.mp3",
+    "从吹笛人的手看向低垂的柳条。杨柳也是曲名，让戍边人想起家乡。": "./poems/liangzhouci_wzh/voice/tour3.mp3",
+    "看风到关口前停下，关内有嫩柳，关外仍是枯枝。这是诗中的边塞感受。": "./poems/liangzhouci_wzh/voice/tour4.mp3"
+  }
+}

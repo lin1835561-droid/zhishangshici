@@ -1,0 +1,32 @@
+{
+  "id": "zhizinongbing",
+  "title": "稚子弄冰",
+  "author": "杨万里",
+  "seal": "杨",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/zhizinongbing/assets/base.webp",
+    "mid": "./poems/zhizinongbing/assets/mid.webp",
+    "icekid": "./poems/zhizinongbing/assets/icekid.webp",
+    "ice": "./poems/zhizinongbing/assets/ice.webp",
+    "shards": "./poems/zhizinongbing/assets/shards.webp",
+    "kneeler": "./poems/zhizinongbing/assets/kneeler.webp",
+    "turner": "./poems/zhizinongbing/assets/turner.webp"
+  },
+  "voices": {
+    "稚子弄冰。杨万里。": "./poems/zhizinongbing/voice/title.mp3",
+    "稚子金盆脱晓冰": "./poems/zhizinongbing/voice/line1.mp3",
+    "彩丝穿取当银钲": "./poems/zhizinongbing/voice/line2.mp3",
+    "敲成玉磬穿林响": "./poems/zhizinongbing/voice/line3.mp3",
+    "忽作玻璃碎地声": "./poems/zhizinongbing/voice/line4.mp3",
+    "稚子金盆脱晓冰。冬日清早，孩子把铜盆里的整块冰倒扣脱了出来。": "./poems/zhizinongbing/voice/act1.mp3",
+    "彩丝穿取当银钲。彩线穿过冰上的孔，提起来，就像一面小银锣。": "./poems/zhizinongbing/voice/act2.mp3",
+    "敲成玉磬穿林响。冰轻轻一敲，清脆得像玉磬，响声传进树林。": "./poems/zhizinongbing/voice/act3.mp3",
+    "忽作玻璃碎地声。冰忽然掉下去，啪地碎了，像晶亮的玉石碎落。": "./poems/zhizinongbing/voice/act4.mp3",
+    "盯着盆口看，冻了一夜的冰还是完整的一大块。": "./poems/zhizinongbing/voice/tour1.mp3",
+    "银钲是古代的敲击乐器。孩子提的是冰做的小锣。": "./poems/zhizinongbing/voice/tour2.mp3",
+    "看小音符越过树丛。玉磬是声音的比喻，孩子敲的还是那块冰。": "./poems/zhizinongbing/voice/tour3.mp3",
+    "孩子低头看碎冰。诗里的玻璃是古代一种玉石，这里用来形容冰的碎响。": "./poems/zhizinongbing/voice/tour4.mp3"
+  }
+}

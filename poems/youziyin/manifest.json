@@ -1,0 +1,40 @@
+{
+  "id": "youziyin",
+  "title": "游子吟",
+  "author": "孟郊",
+  "seal": "孟",
+  "grade": "五年级下",
+  "gradeNum": 5,
+  "assets": {
+    "base": "./poems/youziyin/assets/base.webp",
+    "mid": "./poems/youziyin/assets/mid.webp",
+    "mother": "./poems/youziyin/assets/mother.webp",
+    "son": "./poems/youziyin/assets/son.webp",
+    "sew": "./poems/youziyin/assets/sew.webp",
+    "robe": "./poems/youziyin/assets/robe.webp",
+    "grass": "./poems/youziyin/assets/grass.webp",
+    "glow": "./poems/youziyin/assets/glow.webp",
+    "doorroom": "./poems/youziyin/assets/doorroom.webp"
+  },
+  "voices": {
+    "游子吟。孟郊。": "./poems/youziyin/voice/title.mp3",
+    "慈母手中线": "./poems/youziyin/voice/line1.mp3",
+    "游子身上衣": "./poems/youziyin/voice/line2.mp3",
+    "临行密密缝": "./poems/youziyin/voice/line3.mp3",
+    "意恐迟迟归": "./poems/youziyin/voice/line4.mp3",
+    "谁言寸草心": "./poems/youziyin/voice/line5.mp3",
+    "报得三春晖": "./poems/youziyin/voice/line6.mp3",
+    "慈母手中线。母亲把线从针孔里引出来，轻轻拉直。": "./poems/youziyin/voice/act1.mp3",
+    "游子身上衣。这件衣裳，是留给将出远门的儿子穿的。": "./poems/youziyin/voice/act2.mp3",
+    "临行密密缝。儿子快出门了，母亲低头一针挨一针缝得很密。": "./poems/youziyin/voice/act3.mp3",
+    "意恐迟迟归。她又多补几针，抬头望一眼门外，怕儿子很久才能回来。": "./poems/youziyin/voice/act4.mp3",
+    "谁言寸草心。门前一丛小草，像儿女那一点想报答母亲的心意。": "./poems/youziyin/voice/act5.mp3",
+    "报得三春晖。春日的阳光照着小草，也照着送儿子出门的母亲。母亲的恩情像春光一样深厚。": "./poems/youziyin/voice/act6.mp3",
+    "看两只手之间那道细细的线，接下来要用它缝衣。": "./poems/youziyin/voice/tour1.mp3",
+    "母亲比量衣料，儿子就在她身边。": "./poems/youziyin/voice/tour2.mp3",
+    "每落一次针，就多一个针脚。她希望衣裳一路都耐穿。": "./poems/youziyin/voice/tour3.mp3",
+    "看母亲加缝，再看看空空的路。她已在惦记什么时候能再见儿子。": "./poems/youziyin/voice/tour4.mp3",
+    "小草小小的，承受的阳光却那么多。": "./poems/youziyin/voice/tour5.mp3",
+    "母亲留在门里，儿子渐渐走远。小草报答不尽春光，儿女也难以报尽母亲的爱。": "./poems/youziyin/voice/tour6.mp3"
+  }
+}
