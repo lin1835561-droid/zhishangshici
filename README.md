@@ -19,9 +19,17 @@
 
 ## 直接下载体验（无需配置环境）
 
-前往本仓库右侧 **[Releases](../../releases)** 页面即可直接下载：
-- **Android 平板离线全集版**：`纸上山河-全集.apk`（支持横屏全屏离线畅看全部 111 首）
-- **分年级离线 HTML 单文件**：`纸上山河-一年级上.html` ~ `纸上山河-六年级下册.html`（电脑/手机/平板浏览器断网直接打开）
+前往本仓库 **[Releases (v1.0.1)](../../releases/tag/v1.0.1)** 页面即可直接下载以下 **13 个离线成品**：
+
+- **Android 平板离线全集版（内置全部 111 首）**：
+  - `zhishangshici-all-v1.0.1.apk`
+- **分年级离线 HTML 单文件（12 册齐全，电脑/手机/平板浏览器断网直接打开）**：
+  - 一年级：`zhishangshici-grade1a.html`（一年级上）、`zhishangshici-grade1b.html`（一年级下）
+  - 二年级：`zhishangshici-grade2a.html`（二年级上）、`zhishangshici-grade2b.html`（二年级下）
+  - 三年级：`zhishangshici-grade3a.html`（三年级上）、`zhishangshici-grade3b.html`（三年级下）
+  - 四年级：`zhishangshici-grade4a.html`（四年级上）、`zhishangshici-grade4b.html`（四年级下）
+  - 五年级：`zhishangshici-grade5a.html`（五年级上）、`zhishangshici-grade5b.html`（五年级下）
+  - 六年级：`zhishangshici-grade6a.html`（六年级上）、`zhishangshici-grade6b.html`（六年级下）
 
 ---
 
@@ -50,6 +58,8 @@
 ---
 
 ## 本地运行与构建
+
+> **提示**：仓库不含构建产物（`dist/` 已在 `.gitignore` 中忽略）。**想直接用请前往 [Releases](../../releases) 下载成品；想修改内容或二次开发才需要 clone 并用 Node.js 构建。**
 
 ### 1. 构建并本地预览全集网页版（需要 Node.js）
 
@@ -87,6 +97,5 @@ powershell -ExecutionPolicy Bypass -File android/build_apk.ps1
 
 ## 开源协议（双协议）
 
-详见 [LICENSE](./LICENSE)：
-- **源代码**：采用 **MIT License** 开源。
-- **美术插画与语音素材（`poems/*/assets/`、`poems/*/voice/`）**：采用 **CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享）**，欢迎个人学习、亲子阅读与公益教学使用，**未经授权禁止任何商业售卖或营利机构转售**。
+- **源代码**：采用 **MIT License** 开源，详见 [LICENSE](./LICENSE)。
+- **美术插画与语音素材（`poems/*/assets/`、`poems/*/voice/`）**：采用 **CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享）**，详见 [LICENSE-ASSETS.md](./LICENSE-ASSETS.md)，欢迎个人学习、亲子阅读与公益教学使用，**未经授权禁止任何商业售卖或营利机构转售**。
