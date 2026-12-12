@@ -1,0 +1,373 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#3a2118;
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#33382e;
+    -webkit-font-smoothing:antialiased}
+  #scene{position:fixed;inset:0}
+  #scene canvas{display:block;width:100%;height:100%}
+
+  /* 暗角 = 两层。
+     ②是原来那层暖褐（纸雕的旧书味），①是「窗框内壁」——
+     我们从屋里往外看，左边那根竖窗框的内侧一定是暗的。
+     没有①，画面就是"一张蓝天壁纸前面摆了几片纸"；
+     有了①，雪和天才白得起来 —— 白必须跟暗碰面才值钱。
+     放在 CSS 层而不是贴图：机位每幕都在变（还有 noFit 推近），
+     贴图上的暗角一定会跑出画外；CSS 贴着视口，永远成立。 */
+  .vignette{position:fixed;inset:0;pointer-events:none;z-index:2;
+    background:
+      linear-gradient(to right,rgba(14,26,40,.62) 0%,rgba(14,26,40,.26) 15%,rgba(14,26,40,.08) 30%,rgba(14,26,40,0) 46%),
+      radial-gradient(ellipse 88% 84% at 50% 44%,rgba(0,0,0,0) 52%,rgba(38,18,8,.20) 82%,rgba(26,12,5,.46) 100%)}
+  /* 纸纹：纸雕的"纸感"全靠这一层。原来 opacity .05 等于没有。
+     baseFrequency 从 .9 降到 .46 —— .9 是数码噪点，.46 才是纸纤维的粗细。
+     加 saturate 0 去色，否则颗粒带彩，纸会显脏。 */
+  .grain{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:.34;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.46' numOctaves='4'/><feColorMatrix type='saturate' values='0'/></filter><rect width='220' height='220' filter='url(%23n)' opacity='.95'/></svg>")}
+
+  /* =========================================================
+     第四首《雪梅》专用舞台（CSS 3D）
+     —— 这套是另一台引擎：DOM + inline SVG + 浏览器原生 3D 变换，
+        不经过 three.js。层级压在 three.js 画布之上、暗角与颗粒之下，
+        所以 .vignette / .grain 照样作用在它上面，观感统一。
+     ========================================================= */
+  #xmStage{position:fixed;inset:0;z-index:1;display:none;overflow:hidden;
+    background:radial-gradient(ellipse at 50% 38%,#3a2f25 0%,#211a14 55%,#100c09 100%);
+    color:#f4ead6;perspective-origin:50% 40%}
+  #xmStage.on{display:block}
+  #xmWorld{position:absolute;left:50%;top:40%;width:0;height:0;transform-style:preserve-3d}
+  #xmWorld div{transform-style:preserve-3d}
+  .xmStand,.xmFlat{position:absolute}
+  .xmFold{position:absolute;left:0;top:0;width:100%;height:100%;
+    transform-origin:50% 100%;opacity:0;transform:rotateX(88deg)}
+  .xmFold.on{opacity:1;transform:none}
+  .xmFold svg{display:block;width:100%;height:100%;overflow:visible}
+  /* 层间投影 —— 纸雕书唯一的立体感来源。没有它，八层纸就是八张贴纸。
+     按 z 分三档：越靠前影子越大越虚（近处的纸离书页更远，投影散得开）。
+     ★ 加在 svg 上，不加在 .xmFold 上：.xmFold 自身有 rotateX 变换，
+       在它身上加 filter 会创建 containing block，把 3D 排序压平。 */
+  .xmFold.d-far  svg{filter:drop-shadow(1px 3px 4px rgba(6,5,4,.45))}
+  .xmFold.d-mid  svg{filter:drop-shadow(3px 6px 9px rgba(6,5,4,.50))}
+  .xmFold.d-near svg{filter:drop-shadow(6px 11px 16px rgba(6,5,4,.56))}
+  .xmFlat{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+  #xmDim{position:absolute;inset:0;pointer-events:none;opacity:0;
+    background:radial-gradient(circle at 50% var(--cy,40%),rgba(6,10,22,0) 12%,rgba(6,10,22,.5) 34%,rgba(4,6,14,.86) 72%)}
+  /* 字幕贴底 + 渐变遮罩。实测（1200x900）底栏占 756~888：
+     actbar 788~816、nav 822~856。字幕必须整体抬到底栏之上，
+     而且书页会一直长到 746，所以底部这层渐变兼作"压住书页下缘"的暗。 */
+  #xmCap{position:absolute;left:0;right:0;bottom:0;padding:0 16px calc(130px + env(safe-area-inset-bottom));
+    text-align:center;pointer-events:none;
+    background:linear-gradient(to top,rgba(16,12,8,.94) 0%,rgba(16,12,8,.78) 34%,rgba(16,12,8,.30) 68%,rgba(16,12,8,0) 100%)}
+  #xmCap .poem{font-family:"KaiTi","STKaiti","Kaiti SC","楷体",serif;
+    font-size:clamp(24px,5.4vw,42px);letter-spacing:.14em;color:#fff4dc;line-height:1.4;
+    text-shadow:0 2px 14px rgba(0,0,0,.72),0 0 26px rgba(0,0,0,.5)}
+  #xmCap .poem.full{font-size:clamp(13px,2.6vw,20px);line-height:1.72;letter-spacing:.05em}
+  #xmCap .poem .hl{color:#ffd68a}
+  #xmCap .poem .dimtxt{color:#9c8f7a}
+  #xmReplay{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);
+    padding:11px 22px;border-radius:26px;border:0;background:#f3e5c4;color:#3b2a1a;
+    font-family:inherit;font-size:16px;box-shadow:0 6px 22px rgba(0,0,0,.5);
+    display:none;cursor:pointer;z-index:6}
+  /* 「轻点屏幕，打开声音」那条提示已删（2026-11-23）：
+     声音改为页面第一次被碰过时自动解锁，不需要提示用户去点。 */
+  /* CSS3D 模式下，three.js 那两样让位：
+     ① 提示行（"拖动转视角" —— 这版不能拖）
+     ② 左侧那条竖直暗带（那是给 three.js 版"窗内暗角"做的，这版自带窗框，盖上去只会压黑左边 1/5） */
+  body.xm-on #hintline{opacity:0}
+  body.xm-on .vignette{background:
+    radial-gradient(ellipse 88% 84% at 50% 44%,rgba(0,0,0,0) 52%,rgba(38,18,8,.20) 82%,rgba(26,12,5,.46) 100%)}
+
+  /* ---------- 纸质小药丸 ---------- */
+  .pill{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px;border-radius:999px;
+    background:rgba(250,244,231,.96);border:1px solid rgba(120,96,64,.20);color:#3a4239;
+    font-size:12.5px;letter-spacing:.04em;cursor:pointer;user-select:none;
+    box-shadow:0 2px 9px rgba(46,26,12,.16);transition:background .16s,color .16s,box-shadow .16s,transform .12s;
+    white-space:nowrap}
+  .pill:hover{background:#fffdf6;box-shadow:0 3px 12px rgba(46,26,12,.22)}
+  .pill:active{transform:scale(.97)}
+  .pill.on{background:#2e5a49;color:#f6f0dd;border-color:#20483a;box-shadow:0 3px 12px rgba(20,50,38,.32)}
+
+  /* ---------- mode ---------- */
+  #mode{position:fixed;left:max(14px,env(safe-area-inset-left));top:max(13px,env(safe-area-inset-top));z-index:20;
+    display:flex;gap:6px;opacity:0;transition:opacity .7s ease .8s}
+  #mode.on{opacity:1}
+
+  /* ---------- 标题条 ---------- */
+  #titlebar{position:fixed;left:50%;top:max(12px,env(safe-area-inset-top));transform:translateX(-50%);z-index:20;
+    display:flex;align-items:center;gap:9px;height:34px;padding:0 6px 0 16px;border-radius:999px;
+    background:rgba(250,244,231,.96);border:1px solid rgba(120,96,64,.20);
+    box-shadow:0 2px 10px rgba(46,26,12,.18);
+    opacity:0;transition:opacity .7s ease .9s}
+  #titlebar.on{opacity:1}
+  #titlebar h1{margin:0;font:600 15px/1 "Songti SC","STSong","SimSun",serif;letter-spacing:.14em;color:#33402f;white-space:nowrap}
+  #titlebar .ic{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+    color:#4b5a4c;transition:background .16s,color .16s;font-size:12px}
+  #titlebar .ic:hover{background:rgba(46,90,73,.12)}
+  #titlebar .ic.live{background:#2e5a49;color:#f7f1de}
+  #titlebar .sep{width:1px;height:14px;background:rgba(120,96,64,.22)}
+
+  /* ---------- 底部目录 ---------- */
+  #bottom{position:fixed;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:20;
+    display:flex;flex-direction:column;align-items:center;gap:7px;opacity:0;transition:opacity .7s ease 1s}
+  #bottom.on{opacity:1}
+  #nav{display:flex;gap:6px;padding:5px;max-width:94vw;border-radius:999px;background:rgba(250,244,231,.95);
+    border:1px solid rgba(120,96,64,.18);box-shadow:0 3px 14px rgba(46,26,12,.2)}
+  #nav .pill{box-shadow:none;background:transparent;border-color:transparent;padding:0 15px}
+  #nav .pill:hover{background:rgba(46,90,73,.09)}
+  #nav .pill.on{background:#2e5a49;color:#f7f1de}
+  #nav .pill.dim{color:#8d9184;cursor:default}
+  #nav .pill.dim:hover{background:transparent}
+  #hintline{font-size:11px;letter-spacing:.1em;color:rgba(255,244,224,.62);text-shadow:0 1px 6px rgba(0,0,0,.5);white-space:nowrap}
+
+  /* ---------- 诗句进度：纪行型专用（一句一幕） ---------- */
+  #actbar{display:none;align-items:center;gap:10px;padding:5px 14px 5px 12px;border-radius:999px;
+    background:rgba(250,244,231,.93);border:1px solid rgba(120,96,64,.16);
+    box-shadow:0 3px 14px rgba(46,26,12,.16);max-width:min(580px,92vw)}
+  #actbar.on{display:flex}
+  #acts{display:flex;gap:6px;align-items:center;flex:none}
+  .actdot{width:7px;height:7px;border-radius:50%;background:rgba(46,90,73,.22);cursor:pointer;
+    transition:background .2s,transform .2s}
+  .actdot:hover{background:rgba(46,90,73,.45)}
+  .actdot.on{background:#2e5a49;transform:scale(1.45)}
+  .acttxt{font:400 12.5px/1.2 "KaiTi","STKaiti","Kaiti SC",serif;letter-spacing:.09em;color:#4a5a4e;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  /* ---------- 诗册目录（点顶部书名呼出） ---------- */
+  #titlebar h1{cursor:pointer;transition:color .16s}
+  #titlebar h1:hover{color:#1f3d33}
+  #titlebar h1 .caret{display:inline-block;margin-left:5px;font-size:10px;color:#8a7a5e;
+    vertical-align:2px;transition:transform .3s}
+  #titlebar h1.open .caret{transform:rotate(180deg)}
+  #tocmask{position:fixed;inset:0;z-index:28;background:rgba(24,13,5,.44);
+    opacity:0;pointer-events:none;transition:opacity .3s ease}
+  #tocmask.on{opacity:1;pointer-events:auto}
+  #toc{position:fixed;right:0;top:0;bottom:0;width:min(342px,84vw);z-index:29;
+    display:flex;flex-direction:column;padding:26px 0 16px;
+    background:linear-gradient(170deg,#fdf8ea,#f2e8d1);
+    box-shadow:-10px 0 36px rgba(28,13,5,.38),inset 1px 0 0 rgba(255,255,255,.6);
+    transform:translateX(102%);transition:transform .36s cubic-bezier(.22,.9,.28,1)}
+  #toc.on{transform:none}
+  #toc .toc-head{padding:0 24px 14px;border-bottom:1px solid rgba(150,124,86,.26)}
+  #toc .toc-head b{display:block;font:700 19px/1.3 "Songti SC","STSong","SimSun",serif;
+    letter-spacing:.18em;color:#2f4238}
+  #toc .toc-head span{display:block;margin-top:5px;font-size:11px;letter-spacing:.14em;color:#9a8862}
+  #toc-list{flex:1;overflow-y:auto;padding:8px 0}
+  .toc-item{position:relative;padding:13px 26px;cursor:pointer;border-left:3px solid transparent;
+    transition:background .16s,border-color .16s}
+  .toc-item:hover{background:rgba(46,90,73,.07)}
+  .toc-item.on{background:rgba(46,90,73,.11);border-left-color:#2e5a49}
+  .toc-item b{display:block;font:600 17px/1.45 "Songti SC","STSong","SimSun",serif;
+    letter-spacing:.10em;color:#33402f}
+  .toc-item i{display:block;font:400 11.5px/1.6 "KaiTi","STKaiti",serif;font-style:normal;
+    letter-spacing:.06em;color:#93815f;margin-top:3px}
+  .toc-item .no{position:absolute;right:24px;top:16px;font:600 10.5px/1 ui-monospace,monospace;
+    letter-spacing:.1em;color:#b9a681}
+  #toc .toc-foot{padding:12px 26px 0;border-top:1px solid rgba(150,124,86,.22);
+    font-size:10.5px;letter-spacing:.1em;color:#a2916d}
+  #nav .arrow{padding:0 12px;justify-content:center;font-size:13px}
+  #nav-list{display:flex;gap:6px;min-width:0;overflow-x:auto;scrollbar-width:none}
+  #nav-list .pill{flex:none}
+
+  /* ---------- 讲解面板 ---------- */
+  #panel{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));z-index:26;
+    width:min(316px,calc(100vw - 28px));padding:13px 15px 12px;border-radius:13px;
+    background:linear-gradient(168deg,#fdf8ea,#f3e9d2);border:1px solid #ddcba7;
+    box-shadow:0 16px 40px rgba(30,16,6,.42),inset 0 1px 0 rgba(255,255,255,.7);
+    opacity:0;pointer-events:none;transform:translateY(12px);
+    transition:opacity .3s ease,transform .3s ease}
+  #panel.on{opacity:1;pointer-events:auto;transform:translateY(0)}
+  #panel .head{display:flex;align-items:center;gap:8px;margin-bottom:8px;
+    font-size:10.5px;letter-spacing:.16em;color:#a08a63;text-transform:uppercase}
+  #panel .head b{font-weight:600;color:#8a6f45;letter-spacing:.1em}
+  #panel .head .acts{margin-left:auto;display:flex;gap:9px}
+  #panel .head .acts span{cursor:pointer;color:#8a7452;letter-spacing:.06em;font-size:10.5px;
+    border-bottom:1px dashed rgba(138,116,82,.5);transition:color .15s}
+  #panel .head .acts span:hover{color:#2e5a49}
+  #panel h2{margin:0 0 5px;font:700 19px/1.28 "Songti SC","STSong","SimSun",serif;letter-spacing:.05em;color:#2b2a1f}
+  #panel .sub{display:inline-block;margin:0 0 9px;padding:1px 6px;font:400 13px/1.5 "KaiTi","STKaiti",serif;
+    letter-spacing:.08em;color:#5a4a30;background:linear-gradient(180deg,rgba(255,255,255,0),#f7e07a 78%);border-radius:2px}
+  #panel p{margin:0;font-size:12.5px;line-height:1.82;color:#5b5340;letter-spacing:.01em}
+  #panel .foot{display:flex;gap:7px;margin-top:11px}
+  #panel .foot button{flex:1;appearance:none;height:30px;border-radius:8px;cursor:pointer;font-size:12px;
+    letter-spacing:.06em;border:1px solid #d6c4a2;background:#fbf4e3;color:#6d5c3f;transition:.16s}
+  #panel .foot button:hover{background:#f4e9cf}
+  #panel .foot button.pri{background:#2e5a49;border-color:#26503f;color:#f6f0dd}
+  #panel .foot button.pri:hover{background:#356651}
+  #panel .foot button:disabled{opacity:.4;cursor:default}
+
+  /* ---------- 加载 ---------- */
+  #loading{position:fixed;inset:0;z-index:100;display:grid;place-items:center;text-align:center;padding:24px;
+    background:radial-gradient(ellipse at 50% 38%,#6a4632,#33200f 78%);transition:opacity .55s ease}
+  #loading[data-open]{opacity:0;pointer-events:none}
+  .loading-cover{position:relative;display:grid;place-items:center;width:122px;height:158px;margin:0 auto 26px;
+    border:1px solid #a18054;border-radius:4px 7px 7px 4px;
+    background:linear-gradient(90deg,#1b312a 7%,#507062 8%,#28483d 11%,#233b33);
+    box-shadow:4px 5px 0 #d9c49a,7px 8px 0 #1c3029,12px 17px 29px #21160ebb;transform:rotate(-5deg)}
+  .loading-cover::before{content:"";position:absolute;inset:10px 9px 10px 17px;border:1px solid #d4b279;border-radius:2px}
+  .loading-cover h1{margin:0 0 0 8px;writing-mode:vertical-rl;font:700 21px/1 "Songti SC","STSong",serif;letter-spacing:.16em;color:#f0dfb8}
+  #book-status{margin:0;font-size:14px;color:#f4e6c6;letter-spacing:.08em}
+  .loading-line{width:84px;height:2px;margin:14px auto;background:#876950;overflow:hidden}
+  .loading-line::after{display:block;content:"";width:40%;height:100%;background:#f0d09a;
+    animation:loading 1.5s ease-in-out infinite alternate}
+  @keyframes loading{from{transform:translateX(0)}to{transform:translateX(150%)}}
+
+  #toast{position:fixed;left:50%;bottom:calc(max(12px,env(safe-area-inset-bottom)) + 78px);transform:translateX(-50%) translateY(8px);
+    z-index:40;padding:8px 16px;border-radius:999px;background:rgba(40,44,36,.86);color:#f4eedd;font-size:12px;
+    letter-spacing:.08em;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+  #toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  #err{position:fixed;left:8px;bottom:8px;z-index:999;font:12px/1.5 monospace;color:#ff9d9d;
+    background:rgba(60,0,0,.85);padding:8px 10px;border-radius:6px;max-width:70vw;display:none}
+
+  @media (max-width:620px){
+    #titlebar h1{font-size:13.5px;letter-spacing:.1em}
+    #titlebar{padding:0 4px 0 12px;height:31px}
+    #nav .pill{padding:0 11px;font-size:11.5px}
+    #hintline{font-size:10px}
+    #panel{width:calc(100vw - 24px);padding:11px 13px 10px}
+    #panel h2{font-size:17px}
+    #panel p{font-size:12px}
+    #mode .pill{height:29px;padding:0 10px;font-size:11.5px}
+    /* 竖屏卡片高度必须**封顶**：讲解卡片跟着正文长，430x900 上能长到 485px
+       ——盖住画面下半 55%，而卡片讲的正是下面那片水（讲解第二站说"你看
+       水里那道纹"，那道纹整块在卡片背后）。
+       只让正文滚，头/脚钉住：连脚一起滚的话「下一个」会被顶出屏幕，孩子翻不了页。
+       下沿留一道渐隐，告诉人"还有下文"，不然读着像被截断。 */
+    #panel p#p-body{max-height:27vh;overflow-y:auto;-webkit-overflow-scrolling:touch;
+      -webkit-mask-image:linear-gradient(#000 calc(100% - 16px),transparent);
+      mask-image:linear-gradient(#000 calc(100% - 16px),transparent)}
+  }
+  @media (prefers-reduced-motion:reduce){.loading-line::after{animation:none;width:100%}}
+
+/* === 1~6 年级古诗书架首页 === */
+#shelf{
+  position:fixed;inset:0;z-index:60;
+  background:radial-gradient(ellipse at 50% 25%, #f4eee1 0%, #e7decb 65%, #d9ceb6 100%);
+  color:#2b261e;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  display:flex;flex-direction:column;align-items:center;
+  padding:28px 20px 44px;transition:opacity .4s ease, visibility .4s ease;
+}
+#shelf.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.shelf-head{text-align:center;margin-bottom:18px}
+.shelf-head h1{
+  font-size:28px;letter-spacing:.26em;font-weight:600;color:#233730;
+  margin-bottom:6px;text-indent:.26em;
+}
+.shelf-head p{font-size:13px;color:#6c6252;letter-spacing:.1em}
+.grade-tabs{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px;
+  margin-bottom:22px;max-width:760px;
+}
+.grade-tab{
+  padding:6px 15px;border-radius:999px;font-size:13px;letter-spacing:.06em;
+  background:rgba(255,252,244,.75);color:#4f483c;border:1px solid rgba(90,78,56,.18);
+  cursor:pointer;transition:all .2s;
+}
+.grade-tab:hover{background:#fffdf7}
+.grade-tab.on{background:#23443a;color:#f6f1e4;border-color:#23443a;box-shadow:0 3px 10px rgba(35,68,58,.24)}
+.shelf-grid{
+  display:grid;grid-template-columns:repeat(auto-fill, minmax(210px, 1fr));
+  gap:16px;width:100%;max-width:920px;
+}
+.poem-card{
+  background:linear-gradient(160deg, #fffdf7 0%, #f5efe0 100%);
+  border:1px solid rgba(110,94,68,.20);border-radius:14px;
+  padding:18px 18px 16px;cursor:pointer;position:relative;
+  box-shadow:0 6px 18px rgba(45,36,22,.08);
+  transition:transform .2s, box-shadow .2s, border-color .2s;
+  display:flex;flex-direction:column;gap:8px;
+}
+.poem-card:hover{
+  transform:translateY(-3px);box-shadow:0 12px 26px rgba(35,68,58,.15);
+  border-color:rgba(35,68,58,.42);
+}
+.poem-card .badge{
+  display:inline-block;align-self:flex-start;font-size:11px;
+  padding:2px 9px;border-radius:999px;background:#e5eee9;color:#23443a;
+  letter-spacing:.06em;
+}
+.poem-card h2{font-size:19px;font-weight:600;color:#242018;letter-spacing:.08em}
+.poem-card .author{font-size:12px;color:#7c705e}
+.poem-card .line{font-size:13px;color:#554c3e;margin-top:4px;letter-spacing:.06em;border-top:1px dashed rgba(120,104,78,.22);padding-top:8px}
+.poem-card .seal{
+  position:absolute;top:16px;right:16px;width:24px;height:24px;border-radius:4px;
+  background:#b83b2c;color:#fff7ee;font-size:12px;display:flex;align-items:center;
+  justify-content:center;font-weight:600;box-shadow:0 2px 5px rgba(184,59,44,.25);
+}
+.shelf-empty{
+  grid-column:1/-1;text-align:center;padding:48px 20px;color:#7a6f5e;
+  background:rgba(255,252,244,.55);border-radius:14px;border:1px dashed rgba(120,104,78,.28);
+  font-size:14px;letter-spacing:.08em;
+}
+.shelf-foot{margin-top:26px;font-size:12px;color:#867a67;letter-spacing:.06em;text-align:center}
+
+/* === 手机竖屏请横置引导（仅在窄竖屏且看诗时出现） === */
+#rotate-tip{
+  display:none;position:fixed;inset:0;z-index:95;
+  background:rgba(24,20,16,.90);backdrop-filter:blur(6px);
+  color:#f5efe2;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:24px;gap:14px;
+}
+#rotate-tip .rot-ic{font-size:44px;animation:rotHint 2.2s ease-in-out infinite}
+@keyframes rotHint{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-90deg)}}
+#rotate-tip p{font-size:15px;letter-spacing:.1em;line-height:1.7}
+#rotate-tip button{
+  margin-top:6px;padding:6px 16px;border-radius:999px;font-size:12px;
+  background:rgba(255,255,255,.14);color:#e4dccb;border:1px solid rgba(255,255,255,.25);cursor:pointer;
+}
+@media (max-width:720px) and (orientation:portrait){
+  body.in-book:not(.dismiss-rot) #rotate-tip{display:flex}
+}
+
+/* === 手机横屏紧凑适配（如 844×390） === */
+@media (max-height:460px){
+  #mode{top:8px;left:10px;gap:5px}
+  #titlebar{top:8px;padding:4px 10px}
+  #titlebar h1{font-size:13px}
+  .pill{padding:4px 10px;font-size:11px}
+  #bottom{bottom:6px;gap:4px}
+  #actbar{padding:3px 10px;font-size:11px}
+  #nav{padding:3px 6px;gap:4px}
+  #hintline{display:none}
+  #panel{top:46px;max-height:calc(100vh - 96px);width:min(320px, 44vw)}
+}
+
+/* 诗卡与镜头分层。为顶栏、手机安全区和底部幕条留出空间。 */
+#poem-card-space{
+  position:fixed;z-index:4;pointer-events:none;display:none;
+  inset:calc(max(12px, env(safe-area-inset-top)) + 52px)
+        max(14px, env(safe-area-inset-right))
+        calc(max(12px, env(safe-area-inset-bottom)) + 96px)
+        max(14px, env(safe-area-inset-left));
+  align-items:center;justify-content:flex-end;
+}
+.in-book #poem-card-space{display:flex}
+#poem-card{
+  display:block;flex:none;border-radius:3px;
+  box-shadow:0 7px 24px #21140b45, 0 1px 3px #21140b52;
+}
+#btn-next-poem{
+  flex:none;border:0;border-radius:999px;background:#2e5a49;color:#f7f1de;
+  padding:0 11px;min-height:29px;line-height:1;
+  font-family:inherit;font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer;
+}
+#btn-next-poem:hover{background:#244738}
+#btn-next-poem:focus-visible{outline:2px solid #8a5a24;outline-offset:2px}
+#btn-next-poem[hidden]{display:none}
+#titlebar h1{min-width:0;overflow:hidden;text-overflow:ellipsis;padding-block:3px}
+#titlebar{max-width:calc(100% - 28px)}
+#titlebar .sep,#titlebar .ic{flex-shrink:0}
+@media (max-height:460px) and (orientation:landscape){
+  #titlebar{top:max(8px, env(safe-area-inset-top));height:39px}
+  #mode{top:max(8px, env(safe-area-inset-top));left:max(10px, env(safe-area-inset-left))}
+  #btn-next-poem{min-height:33px}
+  #bottom{bottom:max(6px, env(safe-area-inset-bottom))}
+  #poem-card-space{
+    top:calc(max(8px, env(safe-area-inset-top)) + 46px);
+    bottom:calc(max(6px, env(safe-area-inset-bottom)) + 52px);
+  }
+}
+@media (max-width:860px) and (orientation:landscape){
+  #titlebar{left:auto;right:max(10px, env(safe-area-inset-right));transform:none;max-width:51%}
+}
+@media (max-width:720px) and (orientation:portrait){
+  #titlebar{top:calc(max(12px, env(safe-area-inset-top)) + 39px)}
+  #poem-card-space{top:calc(max(12px, env(safe-area-inset-top)) + 83px)}
+}

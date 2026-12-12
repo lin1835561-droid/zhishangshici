@@ -1,0 +1,29 @@
+{
+  "id": "zhouye",
+  "grade": "二年级下",
+  "gradeNum": 2,
+  "title": "舟夜书所见",
+  "author": "查慎行",
+  "seal": "查",
+  "assets": {
+    "base": "./poems/zhouye/assets/base.webp",
+    "banks": "./poems/zhouye/assets/banks.webp",
+    "boat": "./poems/zhouye/assets/boat.webp",
+    "lantern": "./poems/zhouye/assets/lantern.webp"
+  },
+  "voices": {
+    "舟夜书所见。查慎行。": "./poems/zhouye/voice/title.mp3",
+    "月黑见渔灯": "./poems/zhouye/voice/line1.mp3",
+    "孤光一点萤": "./poems/zhouye/voice/line2.mp3",
+    "微微风簇浪": "./poems/zhouye/voice/line3.mp3",
+    "散作满河星": "./poems/zhouye/voice/line4.mp3",
+    "月黑见渔灯。天黑了，远处的小渔船亮起一盏灯。": "./poems/zhouye/voice/act1.mp3",
+    "孤光一点萤。就这一点小小的光，像萤火虫一样轻轻晃。": "./poems/zhouye/voice/act2.mp3",
+    "微微风簇浪。一阵小风吹来，水面一层一层起了细浪。": "./poems/zhouye/voice/act3.mp3",
+    "散作满河星。水波把那一点灯影摇碎了，满河都是亮亮的小星星！": "./poems/zhouye/voice/act4.mp3",
+    "天上没有月亮。看远处，船头有一盏暖黄的小灯刚刚亮起来。": "./poems/zhouye/voice/tour1.mp3",
+    "船头的小灯轻轻晃，只有小小的一点黄光，就像一只萤火虫。": "./poems/zhouye/voice/tour2.mp3",
+    "小风吹过河面。看，船边的细浪一层接着一层，慢慢往外推开。": "./poems/zhouye/voice/tour3.mp3",
+    "盯住水里的那一点灯影。浪碰到它，光就分开了，一跳一跳，整个河面都亮晶晶。": "./poems/zhouye/voice/tour4.mp3"
+  }
+}

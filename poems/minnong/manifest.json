@@ -1,0 +1,31 @@
+{
+  "id": "minnong",
+  "title": "悯农",
+  "author": "李绅",
+  "seal": "绅",
+  "grade": "一年级上",
+  "gradeNum": 1,
+  "assets": {
+    "farmer_land": "./poems/minnong/assets/farmer_land.webp",
+    "base": "./poems/minnong/assets/base.webp",
+    "crops_mid": "./poems/minnong/assets/crops_mid.webp",
+    "crops_front": "./poems/minnong/assets/crops_front.webp",
+    "bowl": "./poems/minnong/assets/bowl.webp",
+    "rice_stalks": "./poems/minnong/assets/rice_stalks.webp"
+  },
+  "voices": {
+    "悯农。李绅。": "./poems/minnong/voice/title.mp3",
+    "锄禾日当午": "./poems/minnong/voice/line1.mp3",
+    "汗滴禾下土": "./poems/minnong/voice/line2.mp3",
+    "谁知盘中餐": "./poems/minnong/voice/line3.mp3",
+    "粒粒皆辛苦": "./poems/minnong/voice/line4.mp3",
+    "锄禾日当午。太阳晒得火热，爷爷挥着锄头松土。": "./poems/minnong/voice/act1.mp3",
+    "汗滴禾下土。爷爷的汗珠，一滴一滴落进泥土。": "./poems/minnong/voice/act2.mp3",
+    "谁知盘中餐。你看，一碗热腾腾的白米饭。": "./poems/minnong/voice/act3.mp3",
+    "粒粒皆辛苦。每一粒米，都是爷爷辛苦种的。": "./poems/minnong/voice/act4.mp3",
+    "太阳就在头顶。爷爷双手握着锄头，一下又一下，把硬土锄松。": "./poems/minnong/voice/tour1.mp3",
+    "爷爷干活热得直冒汗。看，汗珠从脸上滑下来，滴到禾苗脚下的泥土里。": "./poems/minnong/voice/tour2.mp3",
+    "饭碗里冒着热气。我们吃的白米饭，是田里长出来的稻子煮成的。": "./poems/minnong/voice/tour3.mp3",
+    "数一数落进碗里的米粒。爷爷在太阳下锄地、照料禾苗，稻穗才结出这么多米。": "./poems/minnong/voice/tour4.mp3"
+  }
+}

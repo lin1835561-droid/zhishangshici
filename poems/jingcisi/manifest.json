@@ -1,0 +1,32 @@
+{
+  "id": "jingcisi",
+  "grade": "二年级下",
+  "gradeNum": 2,
+  "title": "晓出净慈寺送林子方",
+  "author": "杨万里",
+  "seal": "杨",
+  "assets": {
+    "base": "./poems/jingcisi/assets/base.webp",
+    "shore": "./poems/jingcisi/assets/shore.webp",
+    "leaf": "./poems/jingcisi/assets/leaf.webp",
+    "leaf_alt": "./poems/jingcisi/assets/leaf_alt.webp",
+    "stem": "./poems/jingcisi/assets/stem.webp",
+    "petal": "./poems/jingcisi/assets/petal.webp",
+    "heart": "./poems/jingcisi/assets/heart.webp"
+  },
+  "voices": {
+    "晓出净慈寺送林子方。杨万里。": "./poems/jingcisi/voice/title.mp3",
+    "毕竟西湖六月中": "./poems/jingcisi/voice/line1.mp3",
+    "风光不与四时同": "./poems/jingcisi/voice/line2.mp3",
+    "接天莲叶无穷碧": "./poems/jingcisi/voice/line3.mp3",
+    "映日荷花别样红": "./poems/jingcisi/voice/line4.mp3",
+    "毕竟西湖六月中。六月清晨，太阳从西湖上升起来，湖面亮了。": "./poems/jingcisi/voice/act1.mp3",
+    "风光不与四时同。沿着湖岸看过去，有雷峰塔、绿柳和金绿色的水波。": "./poems/jingcisi/voice/act2.mp3",
+    "接天莲叶无穷碧。大荷叶一层接一层，从脚边铺到了天边。": "./poems/jingcisi/voice/act3.mp3",
+    "映日荷花别样红。太阳一照，粉红荷花一朵朵张开，在绿叶里好红呀！": "./poems/jingcisi/voice/act4.mp3",
+    "看，太阳从岸边升起来了。净慈寺的屋檐在远处，西湖的水波亮起来了。": "./poems/jingcisi/voice/tour1.mp3",
+    "顺着湖岸看过去，有高高的雷峰塔，也有垂下来的绿柳。水波映着太阳和绿树。": "./poems/jingcisi/voice/tour2.mp3",
+    "圆圆的荷叶从水面上探出来，一层接着一层。你能找到最远的那一排吗？": "./poems/jingcisi/voice/tour3.mp3",
+    "看花瓣从中间一片片张开，露出黄黄的花心。绿叶里的粉红荷花特别亮。": "./poems/jingcisi/voice/tour4.mp3"
+  }
+}

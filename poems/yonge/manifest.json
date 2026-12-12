@@ -1,0 +1,31 @@
+{
+  "id": "yonge",
+  "title": "咏鹅",
+  "author": "骆宾王",
+  "grade": "一年级上",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/yonge/assets/base.webp",
+    "goose_body": "./poems/yonge/assets/goose_body.webp",
+    "goose_foot_l": "./poems/yonge/assets/goose_foot_l.webp",
+    "goose_foot_r": "./poems/yonge/assets/goose_foot_r.webp",
+    "goose_neck": "./poems/yonge/assets/goose_neck.webp",
+    "wave_front": "./poems/yonge/assets/wave_front.webp",
+    "willow": "./poems/yonge/assets/willow.webp"
+  },
+  "voices": {
+    "鹅，鹅，鹅。": "./poems/yonge/voice/line1.mp3",
+    "曲项向天歌。": "./poems/yonge/voice/line2.mp3",
+    "白毛浮绿水。": "./poems/yonge/voice/line3.mp3",
+    "红掌拨清波。": "./poems/yonge/voice/line4.mp3",
+    "大白鹅从岸边游过来了，瞧，它点了三下头。": "./poems/yonge/voice/tour1.mp3",
+    "大白鹅弯着长脖子，仰起头朝天唱歌。": "./poems/yonge/voice/tour2.mp3",
+    "白白的羽毛浮在绿水上，水一动，鹅也跟着轻轻晃。": "./poems/yonge/voice/tour3.mp3",
+    "两只红脚掌轮着向后划，把水往后推，大白鹅就往前游。": "./poems/yonge/voice/tour4.mp3",
+    "鹅，鹅，鹅。大白鹅游过来，点了三下头。": "./poems/yonge/voice/act1.mp3",
+    "曲项向天歌。大白鹅仰起长脖子，朝天唱歌。": "./poems/yonge/voice/act2.mp3",
+    "白毛浮绿水。白白的羽毛浮在绿水上，一起一落。": "./poems/yonge/voice/act3.mp3",
+    "红掌拨清波。红脚掌一下下往后划，鹅就往前游。": "./poems/yonge/voice/act4.mp3",
+    "咏鹅。唐代，骆宾王。": "./poems/yonge/voice/title.mp3"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "xiaochi",
+  "title": "小池",
+  "author": "杨万里",
+  "seal": "杨",
+  "grade": "一年级下",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/xiaochi/assets/base.webp",
+    "tree_mid": "./poems/xiaochi/assets/tree_mid.webp",
+    "stone_front": "./poems/xiaochi/assets/stone_front.webp",
+    "lotus_tip": "./poems/xiaochi/assets/lotus_tip.webp",
+    "dragonfly_body": "./poems/xiaochi/assets/dragonfly_body.webp",
+    "dragonfly_wing_l": "./poems/xiaochi/assets/dragonfly_wing_l.webp",
+    "dragonfly_wing_r": "./poems/xiaochi/assets/dragonfly_wing_r.webp"
+  },
+  "voices": {
+    "小池。杨万里。": "./poems/xiaochi/voice/title.mp3",
+    "泉眼无声惜细流": "./poems/xiaochi/voice/line1.mp3",
+    "树阴照水爱晴柔": "./poems/xiaochi/voice/line2.mp3",
+    "小荷才露尖尖角": "./poems/xiaochi/voice/line3.mp3",
+    "早有蜻蜓立上头": "./poems/xiaochi/voice/line4.mp3",
+    "泉眼无声惜细流。石缝里流出一细缕泉水，悄悄流进小池。": "./poems/xiaochi/voice/act1.mp3",
+    "树阴照水爱晴柔。阳光暖暖的，绿树的影子在水里轻轻晃。": "./poems/xiaochi/voice/act2.mp3",
+    "小荷才露尖尖角。小荷叶从水里冒出来，先看见一个尖尖角。": "./poems/xiaochi/voice/act3.mp3",
+    "早有蜻蜓立上头。红蜻蜓飞来了，轻轻停在小荷叶的尖尖上。": "./poems/xiaochi/voice/act4.mp3",
+    "看左边青石的小缝，泉水细细的，轻轻流进小池，荡开小圈圈。": "./poems/xiaochi/voice/tour1.mp3",
+    "池边的树枝轻轻晃，映在水里的绿叶也跟着波纹摇起来。": "./poems/xiaochi/voice/tour2.mp3",
+    "一片还卷着的小荷叶从水下慢慢升上来。最先冒出来的是它的尖尖角。": "./poems/xiaochi/voice/tour3.mp3",
+    "红蜻蜓扇着翅膀飞过来，绕了一小圈，脚轻轻落在荷叶最尖的地方。": "./poems/xiaochi/voice/tour4.mp3"
+  }
+}

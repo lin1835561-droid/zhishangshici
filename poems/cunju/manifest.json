@@ -1,0 +1,36 @@
+{
+  "id": "cunju",
+  "title": "村居",
+  "author": "高鼎",
+  "seal": "高",
+  "grade": "二年级下",
+  "gradeNum": 2,
+  "assets": {
+    "kid_rest_a": "./poems/cunju/assets/kid_rest_a.webp",
+    "kid_rest_b": "./poems/cunju/assets/kid_rest_b.webp",
+    "base": "./poems/cunju/assets/base.webp",
+    "willow_mid": "./poems/cunju/assets/willow_mid.webp",
+    "grass_front": "./poems/cunju/assets/grass_front.webp",
+    "oriole_body": "./poems/cunju/assets/oriole_body.webp",
+    "oriole_wing": "./poems/cunju/assets/oriole_wing.webp",
+    "kite": "./poems/cunju/assets/kite.webp",
+    "kid_body": "./poems/cunju/assets/kid_body.webp",
+    "kid_arm": "./poems/cunju/assets/kid_arm.webp",
+    "kid_b": "./poems/cunju/assets/kid_b.webp"
+  },
+  "voices": {
+    "村居。高鼎。": "./poems/cunju/voice/title.mp3",
+    "草长莺飞二月天": "./poems/cunju/voice/line1.mp3",
+    "拂堤杨柳醉春烟": "./poems/cunju/voice/line2.mp3",
+    "儿童散学归来早": "./poems/cunju/voice/line3.mp3",
+    "忙趁东风放纸鸢": "./poems/cunju/voice/line4.mp3",
+    "草长莺飞二月天。春草往上长，两只小黄鸟飞过去。": "./poems/cunju/voice/act1.mp3",
+    "拂堤杨柳醉春烟。风一吹，长长的柳条轻扫河堤。": "./poems/cunju/voice/act2.mp3",
+    "儿童散学归来早。放学啦！两个小朋友背着书包跑回来。": "./poems/cunju/voice/act3.mp3",
+    "忙趁东风放纸鸢。牵好线，纸风筝迎着风越飞越高！": "./poems/cunju/voice/act4.mp3",
+    "先看脚边的新芽，一点点长高了。再抬头看看，两只黄莺拍着翅膀飞过去。": "./poems/cunju/voice/tour1.mp3",
+    "长长的柳条像绿辫子。风一吹，柳梢先拂过堤岸，再轻轻荡回来。": "./poems/cunju/voice/tour2.mp3",
+    "看村口的小路。两个孩子背着书包，一步接一步小跑回来，在草地上蹦了一下。": "./poems/cunju/voice/tour3.mp3",
+    "顺着孩子手里的细线往上看。彩纸风筝带着长尾巴飞起来了，越飞越高。": "./poems/cunju/voice/tour4.mp3"
+  }
+}

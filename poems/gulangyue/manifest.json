@@ -1,0 +1,33 @@
+{
+  "id": "gulangyue",
+  "title": "古朗月行",
+  "author": "李白",
+  "seal": "白",
+  "grade": "一年级上",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/gulangyue/assets/base.webp",
+    "cloud_mid": "./poems/gulangyue/assets/cloud_mid.webp",
+    "courtyard_front": "./poems/gulangyue/assets/courtyard_front.webp",
+    "moon": "./poems/gulangyue/assets/moon.webp",
+    "jade_plate": "./poems/gulangyue/assets/jade_plate.webp",
+    "mirror": "./poems/gulangyue/assets/mirror.webp",
+    "child_lowered": "./poems/gulangyue/assets/child_lowered.webp",
+    "child_pointing": "./poems/gulangyue/assets/child_pointing.webp"
+  },
+  "voices": {
+    "古朗月行。李白。": "./poems/gulangyue/voice/title.mp3",
+    "小时不识月": "./poems/gulangyue/voice/line1.mp3",
+    "呼作白玉盘": "./poems/gulangyue/voice/line2.mp3",
+    "又疑瑶台镜": "./poems/gulangyue/voice/line3.mp3",
+    "飞在青云端": "./poems/gulangyue/voice/line4.mp3",
+    "小时不识月。小孩指着天上，咦，那是什么呀？": "./poems/gulangyue/voice/act1.mp3",
+    "呼作白玉盘。圆圆白白的，像只白玉盘！": "./poems/gulangyue/voice/act2.mp3",
+    "又疑瑶台镜。一闪一闪的，又像一面圆镜子。": "./poems/gulangyue/voice/act3.mp3",
+    "飞在青云端。圆镜子飞呀飞，飞到云朵上头。": "./poems/gulangyue/voice/act4.mp3",
+    "小孩抬起手，指着天上那个圆圆亮亮的东西。他还没认出那是月亮。": "./poems/gulangyue/voice/tour1.mp3",
+    "看，外面一圈是盘沿，中间浅浅的。月亮白白圆圆，真像个玉盘。": "./poems/gulangyue/voice/tour2.mp3",
+    "镜子边上有一圈花纹，光从镜面上滑过去。小孩觉得月亮也像这个圆镜子。": "./poems/gulangyue/voice/tour3.mp3",
+    "跟着那个亮亮的圆往上看。它慢慢飞过青云，挂在了云朵上头。": "./poems/gulangyue/voice/tour4.mp3"
+  }
+}

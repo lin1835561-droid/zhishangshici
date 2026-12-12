@@ -1,0 +1,37 @@
+{
+  "id": "chilege",
+  "title": "敕勒歌",
+  "author": "北朝民歌",
+  "seal": "歌",
+  "grade": "二年级上",
+  "gradeNum": 2,
+  "assets": {
+    "base": "./poems/chilege/assets/base.webp",
+    "yinshan_mid": "./poems/chilege/assets/yinshan_mid.webp",
+    "meadow_mid": "./poems/chilege/assets/meadow_mid.webp",
+    "cloud_arc": "./poems/chilege/assets/cloud_arc.webp",
+    "cow": "./poems/chilege/assets/cow.webp",
+    "sheep_a": "./poems/chilege/assets/sheep_a.webp",
+    "sheep_b": "./poems/chilege/assets/sheep_b.webp",
+    "grass_a": "./poems/chilege/assets/grass_a.webp",
+    "grass_b": "./poems/chilege/assets/grass_b.webp"
+  },
+  "voices": {
+    "敕勒歌。北朝民歌。": "./poems/chilege/voice/title.mp3",
+    "敕勒川": "./poems/chilege/voice/line1.mp3",
+    "阴山下": "./poems/chilege/voice/line2.mp3",
+    "天似穹庐": "./poems/chilege/voice/line3.mp3",
+    "笼盖四野": "./poems/chilege/voice/line4.mp3",
+    "天苍苍": "./poems/chilege/voice/line5.mp3",
+    "野茫茫": "./poems/chilege/voice/line6.mp3",
+    "风吹草低见牛羊": "./poems/chilege/voice/line7.mp3",
+    "敕勒川，阴山下。大山脚下，有一片绿绿的草原。": "./poems/chilege/voice/act1.mp3",
+    "天似穹庐，笼盖四野。蓝天像大帐篷，盖住草原。": "./poems/chilege/voice/act2.mp3",
+    "天苍苍，野茫茫。蓝天好大，绿草一直长到天边。": "./poems/chilege/voice/act3.mp3",
+    "风吹草低见牛羊。大风吹弯了草，牛和羊都露出来啦！": "./poems/chilege/voice/act4.mp3",
+    "从连在一起的大山往下看，绿草坡一层接一层，一直铺到这里。": "./poems/chilege/voice/tour1.mp3",
+    "先看看草坡上的圆顶帐篷，再抬头看蓝天。白云弯弯的，像顶更大的帐篷盖着草原。": "./poems/chilege/voice/tour2.mp3",
+    "远处的草坡看不到头。近处的草长得高，一阵微风过去，草尖像波浪一样摇。": "./poems/chilege/voice/tour3.mp3",
+    "你猜高草后面藏着谁？大风一吹，高草朝一边低下去。瞧，是小牛和小绵羊！": "./poems/chilege/voice/tour4.mp3"
+  }
+}

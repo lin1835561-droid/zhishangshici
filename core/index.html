@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#233730">
+<title>纸上山河 · 小学古诗立体纸雕书</title>
+<link rel="stylesheet" href="./core/style.css">
+</head>
+<body>
+<div id="scene"></div>
+<div id="xmStage">
+  <div id="xmWorld"></div>
+  <div id="xmDim"></div>
+  <div id="xmCap"><div class="poem" id="xmPoem"></div></div>
+  <button id="xmReplay">↻ 再看一遍</button>
+</div>
+
+<div class="vignette"></div>
+<div class="grain"></div>
+<div id="poem-card-space">
+  <canvas id="poem-card" role="img"></canvas>
+</div>
+
+<div id="mode">
+  <span class="pill" id="btn-shelf">书架</span>
+  <span class="pill on" id="m-free">自由模式</span>
+  <span class="pill" id="m-tour">讲解模式</span>
+</div>
+
+<div id="titlebar">
+  <h1 id="poem-title">纸上山河<span class="caret">▼</span></h1>
+  <span class="sep"></span>
+  <button id="btn-next-poem" type="button">下一首 <span aria-hidden="true">▸</span></button>
+  <span class="ic" id="btn-read" title="朗读">▶</span>
+</div>
+
+<div id="panel">
+  <div class="head">
+    <b id="p-step">讲解 1/4</b>
+    <div class="acts">
+      <span id="p-wide">看全景</span>
+      <span id="p-stop">停止</span>
+      <span id="p-close">收起</span>
+    </div>
+  </div>
+  <h2 id="p-title">标题</h2>
+  <div class="sub" id="p-sub">诗句</div>
+  <p id="p-body"></p>
+  <div class="foot" id="p-foot">
+    <button id="p-prev">← 上一个</button>
+    <button id="p-next" class="pri">下一个 →</button>
+  </div>
+</div>
+
+<div id="bottom">
+  <div id="actbar">
+    <span class="acts" id="acts"></span>
+    <span class="acttxt" id="acttxt"></span>
+  </div>
+  <div id="nav">
+    <span class="pill arrow" id="nav-prev" title="上一首">←</span>
+    <span id="nav-list"></span>
+    <span class="pill arrow" id="nav-next" title="下一首">→</span>
+  </div>
+  <div id="hintline">拖动转视角 · 滚轮缩放 · 点圆点看细节 · ← → 换诗</div>
+</div>
+
+<div id="tocmask"></div>
+<aside id="toc" aria-label="诗册目录">
+  <div class="toc-head">
+    <b>纸上山河</b>
+    <span>小学 1~6 年级 · 逐页翻</span>
+  </div>
+  <div id="toc-list"></div>
+  <div class="toc-foot">点诗名翻页 ｜ ← → 也可切换</div>
+</aside>
+
+<section id="shelf" aria-label="小学古诗书架">
+  <div class="shelf-head">
+    <h1>纸上山河</h1>
+    <p>小学 1~6 年级语文古诗 · 互动立体纸雕书</p>
+  </div>
+  <div class="grade-tabs" id="grade-tabs"></div>
+  <div class="shelf-grid" id="shelf-grid"></div>
+  <div class="shelf-foot">横置手机浏览效果最佳 · 持续按教学进度更新</div>
+</section>
+
+<div id="rotate-tip">
+  <div class="rot-ic">📱</div>
+  <p>请将手机横过来<br>体验完整的立体纸雕书</p>
+  <button id="btn-dismiss-rot">先竖屏看看</button>
+</div>
+
+<main id="loading">
+  <div>
+    <div class="loading-cover"><h1>纸上山河</h1></div>
+    <p id="book-status" role="status">正在摊开这本书…</p>
+    <div class="loading-line" aria-hidden="true"></div>
+  </div>
+</main>
+
+<div id="toast"></div>
+<div id="err"></div>
+
+<script src="./core/vendor/three.min.js"></script>
+<script src="./core/engine.js"></script>
+</body>
+</html>

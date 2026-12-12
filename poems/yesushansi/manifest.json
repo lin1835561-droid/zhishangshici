@@ -1,0 +1,36 @@
+{
+  "id": "yesushansi",
+  "title": "夜宿山寺",
+  "author": "李白",
+  "seal": "白",
+  "grade": "二年级上",
+  "gradeNum": 2,
+  "assets": {
+    "poet_rest": "./poems/yesushansi/assets/poet_rest.webp",
+    "base": "./poems/yesushansi/assets/base.webp",
+    "cloud_waist": "./poems/yesushansi/assets/cloud_waist.webp",
+    "temple_tower": "./poems/yesushansi/assets/temple_tower.webp",
+    "poet_body": "./poems/yesushansi/assets/poet_body.webp",
+    "poet_arm": "./poems/yesushansi/assets/poet_arm.webp",
+    "poet_hush": "./poems/yesushansi/assets/poet_hush.webp",
+    "star_a": "./poems/yesushansi/assets/star_a.webp",
+    "star_b": "./poems/yesushansi/assets/star_b.webp",
+    "celestials": "./poems/yesushansi/assets/celestials.webp",
+    "balustrade": "./poems/yesushansi/assets/balustrade.webp"
+  },
+  "voices": {
+    "夜宿山寺。李白。": "./poems/yesushansi/voice/title.mp3",
+    "危楼高百尺": "./poems/yesushansi/voice/line1.mp3",
+    "手可摘星辰": "./poems/yesushansi/voice/line2.mp3",
+    "不敢高声语": "./poems/yesushansi/voice/line3.mp3",
+    "恐惊天上人": "./poems/yesushansi/voice/line4.mp3",
+    "危楼高百尺。你看，这座楼比山腰的云还高。": "./poems/yesushansi/voice/act1.mp3",
+    "手可摘星辰。楼高得好像踮起脚一伸手，就能摸到天上的星星。": "./poems/yesushansi/voice/act2.mp3",
+    "不敢高声语。嘘，他把手指贴到嘴边，不敢大声说话。": "./poems/yesushansi/voice/act3.mp3",
+    "恐惊天上人。李白想象天上的神仙也许正睡着，怕大声说话吵醒他们。": "./poems/yesushansi/voice/act4.mp3",
+    "从山脚顺着灯笼往上看。云绕在楼的半截，楼顶还在云的上面。": "./poems/yesushansi/voice/tour1.mp3",
+    "楼实在太高了。李白夸张地说，好像踮起脚伸伸手，就能摸到天上的星星。": "./poems/yesushansi/voice/tour2.mp3",
+    "李白收回手，把一根手指竖在嘴边。他看着天上，悄悄不说话。": "./poems/yesushansi/voice/tour3.mp3",
+    "李白想象天上的神仙也许正睡着，所以他连说话都轻轻的，生怕把他们吵醒。": "./poems/yesushansi/voice/tour4.mp3"
+  }
+}

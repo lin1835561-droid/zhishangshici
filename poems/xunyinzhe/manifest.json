@@ -1,0 +1,34 @@
+{
+  "id": "xunyinzhe",
+  "title": "寻隐者不遇",
+  "author": "贾岛",
+  "seal": "岛",
+  "grade": "一年级下",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/xunyinzhe/assets/base.webp",
+    "mountain_mid": "./poems/xunyinzhe/assets/mountain_mid.webp",
+    "pine_front": "./poems/xunyinzhe/assets/pine_front.webp",
+    "poet": "./poems/xunyinzhe/assets/poet.webp",
+    "hermit": "./poems/xunyinzhe/assets/hermit.webp",
+    "cloud_l": "./poems/xunyinzhe/assets/cloud_l.webp",
+    "cloud_r": "./poems/xunyinzhe/assets/cloud_r.webp",
+    "boy_rest": "./poems/xunyinzhe/assets/boy_rest.webp",
+    "boy_act": "./poems/xunyinzhe/assets/boy_act.webp"
+  },
+  "voices": {
+    "寻隐者不遇。贾岛。": "./poems/xunyinzhe/voice/title.mp3",
+    "松下问童子": "./poems/xunyinzhe/voice/line1.mp3",
+    "言师采药去": "./poems/xunyinzhe/voice/line2.mp3",
+    "只在此山中": "./poems/xunyinzhe/voice/line3.mp3",
+    "云深不知处": "./poems/xunyinzhe/voice/line4.mp3",
+    "松下问童子。贾岛走到松树下，问小朋友。": "./poems/xunyinzhe/voice/act1.mp3",
+    "言师采药去。小朋友指着山，说师父采药去了。": "./poems/xunyinzhe/voice/act2.mp3",
+    "只在此山中。就在眼前这座大山里呀。": "./poems/xunyinzhe/voice/act3.mp3",
+    "云深不知处。白云把山路遮住了，找不到师父啦。": "./poems/xunyinzhe/voice/act4.mp3",
+    "贾岛走到松树下，弯弯腰，问小朋友，你师父在哪儿呀？": "./poems/xunyinzhe/voice/tour1.mp3",
+    "小朋友抬手往山上一指。原来师父背着竹篓，上山挖草药去了。": "./poems/xunyinzhe/voice/tour2.mp3",
+    "顺着小朋友的手看，这就是师父采药的大山。小路弯弯地绕上山腰。": "./poems/xunyinzhe/voice/tour3.mp3",
+    "两边的白云慢慢挤过来。山路藏进云里，师父在哪儿也看不清啦。": "./poems/xunyinzhe/voice/tour4.mp3"
+  }
+}

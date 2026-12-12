@@ -1,0 +1,34 @@
+{
+  "id": "jiangnan",
+  "title": "江南",
+  "author": "汉乐府",
+  "seal": "汉",
+  "grade": "一年级上",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/jiangnan/assets/base.webp",
+    "fish_body": "./poems/jiangnan/assets/fish_body.webp",
+    "fish_tail": "./poems/jiangnan/assets/fish_tail.webp",
+    "lotus_front": "./poems/jiangnan/assets/lotus_front.webp",
+    "lotus_mid": "./poems/jiangnan/assets/lotus_mid.webp",
+    "lotus_picker_full": "./poems/jiangnan/assets/lotus_picker_full.webp"
+  },
+  "voices": {
+    "江南。汉乐府。": "./poems/jiangnan/voice/title.mp3",
+    "江南可采莲": "./poems/jiangnan/voice/line1.mp3",
+    "莲叶何田田": "./poems/jiangnan/voice/line2.mp3",
+    "鱼戏莲叶间": "./poems/jiangnan/voice/line3.mp3",
+    "鱼戏莲叶东": "./poems/jiangnan/voice/line4.mp3",
+    "鱼戏莲叶西": "./poems/jiangnan/voice/line5.mp3",
+    "鱼戏莲叶南": "./poems/jiangnan/voice/line6.mp3",
+    "鱼戏莲叶北": "./poems/jiangnan/voice/line7.mp3",
+    "江南可采莲，莲叶何田田。小船来采莲，荷叶一片挨一片。": "./poems/jiangnan/voice/act1.mp3",
+    "鱼戏莲叶间。小红鱼摇摇尾巴，从荷叶底下钻出来啦！": "./poems/jiangnan/voice/act2.mp3",
+    "鱼戏莲叶东，鱼戏莲叶西。小鱼先游右边，再游左边。": "./poems/jiangnan/voice/act3.mp3",
+    "鱼戏莲叶南，鱼戏莲叶北。小鱼游近了，又游远了。": "./poems/jiangnan/voice/act4.mp3",
+    "小船来采莲。荷叶一片挨一片，把池塘铺得满满的。": "./poems/jiangnan/voice/tour1.mp3",
+    "看！三条小红鱼钻出荷叶，在叶子中间玩。": "./poems/jiangnan/voice/tour2.mp3",
+    "小鱼先游到右边的荷叶旁，转过头，又游回左边。": "./poems/jiangnan/voice/tour3.mp3",
+    "小鱼朝跟前游来，再转身游回远处的荷花旁。": "./poems/jiangnan/voice/tour4.mp3"
+  }
+}

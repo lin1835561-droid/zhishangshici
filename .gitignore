@@ -1,0 +1,16 @@
+dist/
+shots/
+raw/
+graphify-out/
+DECISIONS.md
+NOW.md
+PROGRESS.md
+android/build/
+android/*.keystore
+*.keystore
+*.jks
+*.apk
+*.bak
+__pycache__/
+.DS_Store
+Thumbs.db

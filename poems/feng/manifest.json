@@ -1,0 +1,37 @@
+{
+  "id": "feng",
+  "title": "风",
+  "author": "李峤",
+  "seal": "峤",
+  "grade": "一年级上",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/feng/assets/base.webp",
+    "autumn_tree": "./poems/feng/assets/autumn_tree.webp",
+    "flower_branch": "./poems/feng/assets/flower_branch.webp",
+    "river_surface": "./poems/feng/assets/river_surface.webp",
+    "bud": "./poems/feng/assets/bud.webp",
+    "bloom": "./poems/feng/assets/bloom.webp",
+    "wave_crest": "./poems/feng/assets/wave_crest.webp",
+    "wave_crest_back": "./poems/feng/assets/wave_crest_back.webp",
+    "bamboo": "./poems/feng/assets/bamboo.webp",
+    "leaf": "./poems/feng/assets/leaf.webp",
+    "bamboo_leaf": "./poems/feng/assets/bamboo_leaf.webp",
+    "bamboo_bank": "./poems/feng/assets/bamboo_bank.webp"
+  },
+  "voices": {
+    "风。李峤。": "./poems/feng/voice/title.mp3",
+    "解落三秋叶": "./poems/feng/voice/line1.mp3",
+    "能开二月花": "./poems/feng/voice/line2.mp3",
+    "过江千尺浪": "./poems/feng/voice/line3.mp3",
+    "入竹万竿斜": "./poems/feng/voice/line4.mp3",
+    "解落三秋叶。风一吹，黄叶打着旋儿落下来。": "./poems/feng/voice/act1.mp3",
+    "能开二月花。春风来了，花苞一朵朵开了。": "./poems/feng/voice/act2.mp3",
+    "过江千尺浪。大风吹过江面，浪一下子卷得好高。": "./poems/feng/voice/act3.mp3",
+    "入竹万竿斜。风钻进竹林，竹子齐刷刷弯了腰。": "./poems/feng/voice/act4.mp3",
+    "先看树梢，再看地上。风吹得树晃起来，一片片黄叶离开枝头，旋着圈落下来。": "./poems/feng/voice/tour1.mp3",
+    "找一找枝头合拢的花苞。春风吹过，它们一个接一个张开，露出粉粉的花瓣。": "./poems/feng/voice/tour2.mp3",
+    "风沿着江面吹过去。水先鼓起一层，接着又一层，浪头卷出了白花。": "./poems/feng/voice/tour3.mp3",
+    "看竹子的根还站在那里。风吹过来，竹梢齐刷刷向右倒，风小了又弹回来。": "./poems/feng/voice/tour4.mp3"
+  }
+}

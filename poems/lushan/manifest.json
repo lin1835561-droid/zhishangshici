@@ -1,0 +1,21 @@
+{
+  "id": "lushan",
+  "title": "望庐山瀑布",
+  "author": "李白",
+  "grade": "二年级上",
+  "gradeNum": 2,
+  "assets": {
+    "TEX_PINE": "./poems/lushan/assets/tex_pine.png",
+    "TEX_FALL": "./poems/lushan/assets/tex_fall.webp"
+  },
+  "voices": {
+    "日照香炉生紫烟": "./poems/lushan/voice/v01.mp3",
+    "遥看瀑布挂前川": "./poems/lushan/voice/v02.mp3",
+    "飞流直下三千尺": "./poems/lushan/voice/v03.mp3",
+    "疑是银河落九天": "./poems/lushan/voice/v04.mp3",
+    "日照香炉生紫烟太阳照在山上山里的水汽被照亮看起来像升起一层紫色的烟": "./poems/lushan/voice/v05.mp3",
+    "遥看瀑布挂前川水明明是流下来的可它从上到下没有一处弯像一匹白布挂在那儿": "./poems/lushan/voice/v06.mp3",
+    "飞流直下三千尺三千尺是说它又高又长抬头一直往上都看不到头": "./poems/lushan/voice/v07.mp3",
+    "疑是银河落九天水砸进潭里翻起一片白沫他看着看着觉得是天上的银河掉下来了": "./poems/lushan/voice/v08.mp3"
+  }
+}

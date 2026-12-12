@@ -1,0 +1,30 @@
+{
+  "id": "yongliu",
+  "title": "咏柳",
+  "author": "贺知章",
+  "seal": "贺",
+  "grade": "二年级下",
+  "gradeNum": 2,
+  "assets": {
+    "base": "./poems/yongliu/assets/base.webp",
+    "tree": "./poems/yongliu/assets/tree.webp",
+    "leaf": "./poems/yongliu/assets/leaf.webp",
+    "scissor_a": "./poems/yongliu/assets/scissor_a.webp",
+    "scissor_b": "./poems/yongliu/assets/scissor_b.webp"
+  },
+  "voices": {
+    "咏柳。贺知章。": "./poems/yongliu/voice/title.mp3",
+    "碧玉妆成一树高": "./poems/yongliu/voice/line1.mp3",
+    "万条垂下绿丝绦": "./poems/yongliu/voice/line2.mp3",
+    "不知细叶谁裁出": "./poems/yongliu/voice/line3.mp3",
+    "二月春风似剪刀": "./poems/yongliu/voice/line4.mp3",
+    "碧玉妆成一树高。看，河边的柳树穿着绿衣裳，高高的。": "./poems/yongliu/voice/act1.mp3",
+    "万条垂下绿丝绦。长长的柳条垂下来，像绿色的丝带。": "./poems/yongliu/voice/act2.mp3",
+    "不知细叶谁裁出。小柳叶一片片冒出来，是谁剪的呀？": "./poems/yongliu/voice/act3.mp3",
+    "二月春风似剪刀。春风像剪刀，咔嚓，剪出了嫩柳叶。": "./poems/yongliu/voice/act4.mp3",
+    "看河边的柳树，绿绿的树冠向上舒展开了，像穿了一身碧绿的衣裳。": "./poems/yongliu/voice/tour1.mp3",
+    "从树冠往下看。长长的柳条一条接一条垂向水面，风一吹，就轻轻摆。": "./poems/yongliu/voice/tour2.mp3",
+    "靠近看看，小叶子细细尖尖，一片接一片地从柳条上冒出来。是谁把它们剪得这么好看？": "./poems/yongliu/voice/tour3.mp3",
+    "粉白的春风吹过来，像把剪刀咔嚓一合，枝上就多了嫩叶，还有几片跟着风飘下来了。": "./poems/yongliu/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "chishang",
+  "title": "池上",
+  "author": "白居易",
+  "seal": "易",
+  "grade": "一年级下",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/chishang/assets/base.webp",
+    "lotus_mid": "./poems/chishang/assets/lotus_mid.webp",
+    "reed_front": "./poems/chishang/assets/reed_front.webp",
+    "boat_kid_body": "./poems/chishang/assets/boat_kid_body.webp",
+    "kid_pole_arm": "./poems/chishang/assets/kid_pole_arm.webp",
+    "kid_pick_body": "./poems/chishang/assets/kid_pick_body.webp",
+    "white_lotus": "./poems/chishang/assets/white_lotus.webp",
+    "duckweed_a": "./poems/chishang/assets/duckweed_a.webp",
+    "duckweed_b": "./poems/chishang/assets/duckweed_b.webp"
+  },
+  "voices": {
+    "池上。白居易。": "./poems/chishang/voice/title.mp3",
+    "小娃撑小艇": "./poems/chishang/voice/line1.mp3",
+    "偷采白莲回": "./poems/chishang/voice/line2.mp3",
+    "不解藏踪迹": "./poems/chishang/voice/line3.mp3",
+    "浮萍一道开": "./poems/chishang/voice/line4.mp3",
+    "小娃撑小艇。小娃双手握着竹篙，把小船往前撑。": "./poems/chishang/voice/act1.mp3",
+    "偷采白莲回。他悄悄摘下一朵白莲花，掉头回去了。": "./poems/chishang/voice/act2.mp3",
+    "不解藏踪迹。他只顾着高兴，船后留下一道水痕。": "./poems/chishang/voice/act3.mp3",
+    "浮萍一道开。小船把浮萍推向两边，留下一条长水路。": "./poems/chishang/voice/act4.mp3",
+    "小娃两只手握住长长的竹篙，往水里一撑，小船就往前滑。": "./poems/chishang/voice/tour1.mp3",
+    "小船贴到莲花边。小娃伸手摘下一朵大白莲，抱回船里，转过船头就走。": "./poems/chishang/voice/tour2.mp3",
+    "小娃高高兴兴带着花划回来，没留心船后已经多了一条亮亮的水痕。": "./poems/chishang/voice/tour3.mp3",
+    "你看，船一过，绿浮萍就被挤到两边，中间露出一条长长的水路。": "./poems/chishang/voice/tour4.mp3"
+  }
+}

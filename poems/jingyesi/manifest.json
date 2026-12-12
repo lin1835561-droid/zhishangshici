@@ -1,0 +1,31 @@
+{
+  "id": "jingyesi",
+  "title": "静夜思",
+  "author": "李白",
+  "seal": "白",
+  "grade": "一年级下",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/jingyesi/assets/base.webp",
+    "window_mid": "./poems/jingyesi/assets/window_mid.webp",
+    "bed_front": "./poems/jingyesi/assets/bed_front.webp",
+    "moon": "./poems/jingyesi/assets/moon.webp",
+    "hometown_cloud": "./poems/jingyesi/assets/hometown_cloud.webp",
+    "poet_complete": "./poems/jingyesi/assets/poet_complete.webp"
+  },
+  "voices": {
+    "静夜思。李白。": "./poems/jingyesi/voice/title.mp3",
+    "床前明月光": "./poems/jingyesi/voice/line1.mp3",
+    "疑是地上霜": "./poems/jingyesi/voice/line2.mp3",
+    "举头望明月": "./poems/jingyesi/voice/line3.mp3",
+    "低头思故乡": "./poems/jingyesi/voice/line4.mp3",
+    "床前明月光。月亮照进窗户，床前亮亮的。": "./poems/jingyesi/voice/act1.mp3",
+    "疑是地上霜。白花花的月光，好像地上结了霜。": "./poems/jingyesi/voice/act2.mp3",
+    "举头望明月。李白抬起头，看着窗外的大月亮。": "./poems/jingyesi/voice/act3.mp3",
+    "低头思故乡。他低下头，想起远方亮着灯的家。": "./poems/jingyesi/voice/act4.mp3",
+    "窗外的大月亮亮起来，光从窗户照进来，铺在床前的地上。": "./poems/jingyesi/voice/tour1.mp3",
+    "李白往地上一看。月光照得地面白花花的，好像铺了一层薄霜。": "./poems/jingyesi/voice/tour2.mp3",
+    "跟着李白的眼睛往上看。他抬起头，看着窗外圆圆的明月。": "./poems/jingyesi/voice/tour3.mp3",
+    "李白低下头，想起远方的家。你看，他想起的那扇窗里，好像还亮着暖暖的灯。": "./poems/jingyesi/voice/tour4.mp3"
+  }
+}

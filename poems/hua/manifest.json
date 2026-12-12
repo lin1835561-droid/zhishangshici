@@ -1,0 +1,34 @@
+{
+  "id": "hua",
+  "title": "画",
+  "author": "古诗",
+  "seal": "画",
+  "grade": "一年级上",
+  "gradeNum": 1,
+  "assets": {
+    "base": "./poems/hua/assets/base.webp",
+    "child_listen": "./poems/hua/assets/child_listen.webp",
+    "child_raise": "./poems/hua/assets/child_raise.webp",
+    "child_walk_a": "./poems/hua/assets/child_walk_a.webp",
+    "child_walk_b": "./poems/hua/assets/child_walk_b.webp",
+    "child_wave_high": "./poems/hua/assets/child_wave_high.webp",
+    "child_wave_low": "./poems/hua/assets/child_wave_low.webp",
+    "flower_bird": "./poems/hua/assets/flower_bird.webp",
+    "scroll_frame": "./poems/hua/assets/scroll_frame.webp"
+  },
+  "voices": {
+    "画。古诗。": "./poems/hua/voice/title.mp3",
+    "远看山有色": "./poems/hua/voice/line1.mp3",
+    "近听水无声": "./poems/hua/voice/line2.mp3",
+    "春去花还在": "./poems/hua/voice/line3.mp3",
+    "人来鸟不惊": "./poems/hua/voice/line4.mp3",
+    "远看山有色。你站得远，也能看见青绿的山。": "./poems/hua/voice/act1.mp3",
+    "近听水无声。小孩凑近听，瀑布一点声音也没有。": "./poems/hua/voice/act2.mp3",
+    "春去花还在。黄叶落下来了，画里的桃花还开着。": "./poems/hua/voice/act3.mp3",
+    "人来鸟不惊。小孩挥挥手，鸟没飞。原来是一幅画！": "./poems/hua/voice/act4.mp3",
+    "站远一点看，青山还是绿绿的。": "./poems/hua/voice/tour1.mp3",
+    "小孩把手拢到耳边，仔细听。瀑布静静的。": "./poems/hua/voice/tour2.mp3",
+    "外面的黄叶落下来了。看看那枝粉粉的桃花，还开着呢。": "./poems/hua/voice/tour3.mp3",
+    "小孩跟小鸟打招呼，小鸟还坐在枝头。原来山、水、花和鸟都在画里。": "./poems/hua/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "guyuancao",
+  "title": "赋得古原草送别（节选）",
+  "author": "白居易",
+  "seal": "白",
+  "grade": "二年级下",
+  "gradeNum": 2,
+  "assets": {
+    "base": "./poems/guyuancao/assets/base.webp",
+    "far_hills": "./poems/guyuancao/assets/far_hills.webp",
+    "grass": "./poems/guyuancao/assets/grass.webp",
+    "shoots": "./poems/guyuancao/assets/shoots.webp",
+    "soil_roots": "./poems/guyuancao/assets/soil_roots.webp",
+    "flame": "./poems/guyuancao/assets/flame.webp",
+    "dry": "./poems/guyuancao/assets/dry.webp",
+    "char": "./poems/guyuancao/assets/char.webp",
+    "turf": "./poems/guyuancao/assets/turf.webp"
+  },
+  "voices": {
+    "赋得古原草送别（节选）。白居易。": "./poems/guyuancao/voice/title.mp3",
+    "离离原上草": "./poems/guyuancao/voice/line1.mp3",
+    "一岁一枯荣": "./poems/guyuancao/voice/line2.mp3",
+    "野火烧不尽": "./poems/guyuancao/voice/line3.mp3",
+    "春风吹又生": "./poems/guyuancao/voice/line4.mp3",
+    "离离原上草。小草一丛丛钻出地面，铺满了原野。": "./poems/guyuancao/voice/act1.mp3",
+    "一岁一枯荣。草叶黄了，低下头。春天一到，又变绿挺起来。": "./poems/guyuancao/voice/act2.mp3",
+    "野火烧不尽。火烧过草地，草叶黑了，土里的根还在。": "./poems/guyuancao/voice/act3.mp3",
+    "春风吹又生。春风吹来，嫩芽从草根钻出来，又长成了绿草。": "./poems/guyuancao/voice/act4.mp3",
+    "一丛小草冒出来，另一丛也冒出来。放眼望去，整片原野都是绿草。": "./poems/guyuancao/voice/tour1.mp3",
+    "看中间这几丛草。天冷了，它们变黄，叶尖低下头。春天来了，还是这几丛草，叶子又绿了，又挺起来了。": "./poems/guyuancao/voice/tour2.mp3",
+    "火过去了，地上的草叶成了黑黑的小短茬。看看土里，细细的草根还留在原地。": "./poems/guyuancao/voice/tour3.mp3",
+    "春风来了。你看，嫩绿的芽从原来的草根上冒了头。一丛接一丛，又长成了绿草。": "./poems/guyuancao/voice/tour4.mp3"
+  }
+}

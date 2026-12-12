@@ -1,0 +1,32 @@
+{
+  "id": "guanquelou",
+  "title": "登鹳雀楼",
+  "author": "王之涣",
+  "seal": "王",
+  "grade": "二年级上",
+  "gradeNum": 2,
+  "assets": {
+    "base": "./poems/guanquelou/assets/base.webp",
+    "mountains_far": "./poems/guanquelou/assets/mountains_far.webp",
+    "river_mid": "./poems/guanquelou/assets/river_mid.webp",
+    "tower_front": "./poems/guanquelou/assets/tower_front.webp",
+    "sun": "./poems/guanquelou/assets/sun.webp",
+    "poet_rest": "./poems/guanquelou/assets/poet_rest.webp",
+    "poet_act": "./poems/guanquelou/assets/poet_act.webp"
+  },
+  "voices": {
+    "登鹳雀楼。王之涣。": "./poems/guanquelou/voice/title.mp3",
+    "白日依山尽": "./poems/guanquelou/voice/line1.mp3",
+    "黄河入海流": "./poems/guanquelou/voice/line2.mp3",
+    "欲穷千里目": "./poems/guanquelou/voice/line3.mp3",
+    "更上一层楼": "./poems/guanquelou/voice/line4.mp3",
+    "白日依山尽。红太阳挨着大山，慢慢落到山后。": "./poems/guanquelou/voice/act1.mp3",
+    "黄河入海流。站在楼上，看黄河奔腾，向远方的大海流去。": "./poems/guanquelou/voice/act2.mp3",
+    "欲穷千里目。他抬手搭在额前，想看看更远的地方。": "./poems/guanquelou/voice/act3.mp3",
+    "更上一层楼。他沿楼梯再上了一层，站高了，看得更远。": "./poems/guanquelou/voice/act4.mp3",
+    "看，圆圆的太阳贴着山背，一点点落下去。最后只剩天边的金色晚霞。": "./poems/guanquelou/voice/tour1.mp3",
+    "黄河绕过山弯，一直向远方的大海流去。从楼上能看见这段河，海还在很远很远的地方。": "./poems/guanquelou/voice/tour2.mp3",
+    "诗人站在下面一层，抬起手搭在额前，朝很远很远的地方望。": "./poems/guanquelou/voice/tour3.mp3",
+    "跟着诗人再上一层楼。他抬眼一望，看得更远了，远处的山河也显得更辽阔。": "./poems/guanquelou/voice/tour4.mp3"
+  }
+}

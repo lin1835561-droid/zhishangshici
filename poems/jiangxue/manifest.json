@@ -1,0 +1,31 @@
+{
+  "id": "jiangxue",
+  "title": "江雪",
+  "author": "柳宗元",
+  "seal": "柳",
+  "grade": "二年级上",
+  "gradeNum": 2,
+  "assets": {
+    "base": "./poems/jiangxue/assets/base.webp",
+    "path_mid": "./poems/jiangxue/assets/path_mid.webp",
+    "river_front": "./poems/jiangxue/assets/river_front.webp",
+    "boat_oldman_body": "./poems/jiangxue/assets/boat_oldman_body.webp",
+    "oldman_rod_arm": "./poems/jiangxue/assets/oldman_rod_arm.webp",
+    "far_bird": "./poems/jiangxue/assets/far_bird.webp"
+  },
+  "voices": {
+    "江雪。柳宗元。": "./poems/jiangxue/voice/title.mp3",
+    "千山鸟飞绝": "./poems/jiangxue/voice/line1.mp3",
+    "万径人踪灭": "./poems/jiangxue/voice/line2.mp3",
+    "孤舟蓑笠翁": "./poems/jiangxue/voice/line3.mp3",
+    "独钓寒江雪": "./poems/jiangxue/voice/line4.mp3",
+    "千山鸟飞绝。最后一只鸟飞远了，雪山静悄悄。": "./poems/jiangxue/voice/act1.mp3",
+    "万径人踪灭。雪越下越大，连脚印也盖住了。": "./poems/jiangxue/voice/act2.mp3",
+    "孤舟蓑笠翁。江上只有一条小船，坐着一位老爷爷。": "./poems/jiangxue/voice/act3.mp3",
+    "独钓寒江雪。雪还在下，老爷爷一个人静静钓鱼。": "./poems/jiangxue/voice/act4.mp3",
+    "看最后一只小鸟从雪山上飞过去，飞远了。山里再也看不见一只鸟。": "./poems/jiangxue/voice/tour1.mp3",
+    "先看看雪路上的一串脚印。雪花一片片落下来，脚印就慢慢看不见了。": "./poems/jiangxue/voice/tour2.mp3",
+    "冷冷的江上只有一条船。船里坐着一个老爷爷，头戴斗笠，身披草编的蓑衣。": "./poems/jiangxue/voice/tour3.mp3",
+    "顺着竹竿看，细细的鱼线垂到了水里。雪还在下，老爷爷坐着等鱼儿咬钩。": "./poems/jiangxue/voice/tour4.mp3"
+  }
+}

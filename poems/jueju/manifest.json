@@ -1,0 +1,37 @@
+{
+  "id": "jueju",
+  "grade": "二年级下",
+  "gradeNum": 2,
+  "title": "绝句",
+  "author": "杜甫",
+  "seal": "杜",
+  "assets": {
+    "base": "./poems/jueju/assets/base.webp",
+    "ridge": "./poems/jueju/assets/ridge.webp",
+    "willow": "./poems/jueju/assets/willow.webp",
+    "oriole": "./poems/jueju/assets/oriole.webp",
+    "oriole_head": "./poems/jueju/assets/oriole_head.webp",
+    "beak": "./poems/jueju/assets/beak.webp",
+    "egret": "./poems/jueju/assets/egret.webp",
+    "wing": "./poems/jueju/assets/wing.webp",
+    "shutter": "./poems/jueju/assets/shutter.webp",
+    "doorway": "./poems/jueju/assets/doorway.webp",
+    "boat": "./poems/jueju/assets/boat.webp",
+    "bollard": "./poems/jueju/assets/bollard.webp"
+  },
+  "voices": {
+    "绝句。杜甫。": "./poems/jueju/voice/title.mp3",
+    "两个黄鹂鸣翠柳": "./poems/jueju/voice/line1.mp3",
+    "一行白鹭上青天": "./poems/jueju/voice/line2.mp3",
+    "窗含西岭千秋雪": "./poems/jueju/voice/line3.mp3",
+    "门泊东吴万里船": "./poems/jueju/voice/line4.mp3",
+    "两个黄鹂鸣翠柳。两只黄鹂站在绿柳枝上，你一声，我一声。": "./poems/jueju/voice/act1.mp3",
+    "一行白鹭上青天。白鹭排成一行，拍着翅膀，从低处飞上蓝天。": "./poems/jueju/voice/act2.mp3",
+    "窗含西岭千秋雪。木窗一打开，就像有个画框框住了远处的雪山。": "./poems/jueju/voice/act3.mp3",
+    "门泊东吴万里船。门外的船停在岸边，水在流，船还在原地轻轻摇。": "./poems/jueju/voice/act4.mp3",
+    "数一数，一只、两只。它们站在绿柳枝上，你张嘴唱一句，我也唱一句。": "./poems/jueju/voice/tour1.mp3",
+    "看它们从河边往上飞。白翅膀一上一下，好几只排成斜斜的一队。": "./poems/jueju/voice/tour2.mp3",
+    "打开木格窗。远远的山顶戴着白白的雪帽子，正好落在窗框里。": "./poems/jueju/voice/tour3.mp3",
+    "从门里往外看，好几条帆船停在岸边。水波一直在动，船只在原地轻轻起伏。": "./poems/jueju/voice/tour4.mp3"
+  }
+}

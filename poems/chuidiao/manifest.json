@@ -1,0 +1,33 @@
+{
+  "id": "chuidiao",
+  "title": "小儿垂钓",
+  "author": "胡令能",
+  "seal": "胡",
+  "grade": "二年级上",
+  "gradeNum": 2,
+  "assets": {
+    "base": "./poems/chuidiao/assets/base.webp",
+    "moss_stone": "./poems/chuidiao/assets/moss_stone.webp",
+    "grass_front": "./poems/chuidiao/assets/grass_front.webp",
+    "traveler": "./poems/chuidiao/assets/traveler.webp",
+    "fish_body": "./poems/chuidiao/assets/fish_body.webp",
+    "fish_tail": "./poems/chuidiao/assets/fish_tail.webp",
+    "fishing_rest": "./poems/chuidiao/assets/fishing_rest.webp",
+    "fishing_act": "./poems/chuidiao/assets/fishing_act.webp"
+  },
+  "voices": {
+    "小儿垂钓。胡令能。": "./poems/chuidiao/voice/title.mp3",
+    "蓬头稚子学垂纶": "./poems/chuidiao/voice/line1.mp3",
+    "侧坐莓苔草映身": "./poems/chuidiao/voice/line2.mp3",
+    "路人借问遥招手": "./poems/chuidiao/voice/line3.mp3",
+    "怕得鱼惊不应人": "./poems/chuidiao/voice/line4.mp3",
+    "蓬头稚子学垂纶。头发乱蓬蓬的小娃，正拿着竹竿学钓鱼。": "./poems/chuidiao/voice/act1.mp3",
+    "侧坐莓苔草映身。他侧坐在青苔石上，绿草挡住了半个身子。": "./poems/chuidiao/voice/act2.mp3",
+    "路人借问遥招手。叔叔来问路，他远远摆手，请叔叔轻一点。": "./poems/chuidiao/voice/act3.mp3",
+    "怕得鱼惊不应人。小鱼游到钩边了，他怕吓跑小鱼，没有说话。": "./poems/chuidiao/voice/act4.mp3",
+    "看，头发乱蓬蓬的小娃拿着长竹竿。细线垂进水里，红浮漂轻轻点头。": "./poems/chuidiao/voice/tour1.mp3",
+    "小娃侧坐在青苔石上，草在身前轻轻摇。他看着浮漂，小鱼也游近了。": "./poems/chuidiao/voice/tour2.mp3",
+    "路上的叔叔停下来问路。小娃一只手稳住鱼竿，另一只手在远处摆一摆，请叔叔轻一点。": "./poems/chuidiao/voice/tour3.mp3",
+    "红鱼摆着尾巴游到钩旁，轻轻一碰，浮漂就往下点一下。小娃忍住没说话，怕把它吓跑。": "./poems/chuidiao/voice/tour4.mp3"
+  }
+}

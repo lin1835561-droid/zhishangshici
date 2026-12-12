@@ -1,0 +1,34 @@
+{
+  "id": "meihua",
+  "title": "梅花",
+  "author": "王安石",
+  "seal": "王",
+  "grade": "二年级上",
+  "gradeNum": 2,
+  "assets": {
+    "base": "./poems/meihua/assets/base.webp",
+    "wall_mid": "./poems/meihua/assets/wall_mid.webp",
+    "plum_branch": "./poems/meihua/assets/plum_branch.webp",
+    "bud": "./poems/meihua/assets/bud.webp",
+    "bloom_a": "./poems/meihua/assets/bloom_a.webp",
+    "bloom_b": "./poems/meihua/assets/bloom_b.webp",
+    "petal": "./poems/meihua/assets/petal.webp",
+    "child_rest": "./poems/meihua/assets/child_rest.webp",
+    "child_act": "./poems/meihua/assets/child_act.webp"
+  },
+  "voices": {
+    "梅花。王安石。": "./poems/meihua/voice/title.mp3",
+    "墙角数枝梅": "./poems/meihua/voice/line1.mp3",
+    "凌寒独自开": "./poems/meihua/voice/line2.mp3",
+    "遥知不是雪": "./poems/meihua/voice/line3.mp3",
+    "为有暗香来": "./poems/meihua/voice/line4.mp3",
+    "墙角数枝梅。墙角伸出几枝梅花，花瓣白白的，还带着一点粉。": "./poems/meihua/voice/act1.mp3",
+    "凌寒独自开。天这么冷，雪还在下，梅花自己一朵朵开了。": "./poems/meihua/voice/act2.mp3",
+    "遥知不是雪。远远看着白白的一簇，闻到香气，就知道是梅花。": "./poems/meihua/voice/act3.mp3",
+    "为有暗香来。风把淡淡的清香送来，他站得远远的也闻到了。": "./poems/meihua/voice/act4.mp3",
+    "沿着青砖墙往上看，墙角伸出几根弯弯的梅枝。枝头有花苞，也有开了的小花。": "./poems/meihua/voice/tour1.mp3",
+    "细雪还在飘，枝头圆圆的花苞一个接一个舒展开，露出暖白花瓣和黄花蕊。": "./poems/meihua/voice/tour2.mp3",
+    "小娃站在远处，乍一看像雪。风送来一阵淡淡的香，他就知道那是梅花。": "./poems/meihua/voice/tour3.mp3",
+    "梅花离小娃还远。风把清香送过来，他站在原地闻到了，抬手指向墙角。": "./poems/meihua/voice/tour4.mp3"
+  }
+}

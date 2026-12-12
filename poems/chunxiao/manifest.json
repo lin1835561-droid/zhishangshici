@@ -1,0 +1,37 @@
+{
+  "id": "chunxiao",
+  "title": "春晓",
+  "author": "孟浩然",
+  "seal": "孟",
+  "grade": "一年级下",
+  "gradeNum": 1,
+  "assets": {
+    "poet_reach": "./poems/chunxiao/assets/poet_reach.webp",
+    "poet_mid": "./poems/chunxiao/assets/poet_mid.webp",
+    "poet_rest": "./poems/chunxiao/assets/poet_rest.webp",
+    "base": "./poems/chunxiao/assets/base.webp",
+    "tree_mid": "./poems/chunxiao/assets/tree_mid.webp",
+    "window_front": "./poems/chunxiao/assets/window_front.webp",
+    "bird_body": "./poems/chunxiao/assets/bird_body.webp",
+    "bird_head": "./poems/chunxiao/assets/bird_head.webp",
+    "bird_blue_body": "./poems/chunxiao/assets/bird_blue_body.webp",
+    "bird_blue_head": "./poems/chunxiao/assets/bird_blue_head.webp",
+    "petal": "./poems/chunxiao/assets/petal.webp",
+    "base_night": "./poems/chunxiao/assets/base_night.webp"
+  },
+  "voices": {
+    "春晓。孟浩然。": "./poems/chunxiao/voice/title.mp3",
+    "春眠不觉晓": "./poems/chunxiao/voice/line1.mp3",
+    "处处闻啼鸟": "./poems/chunxiao/voice/line2.mp3",
+    "夜来风雨声": "./poems/chunxiao/voice/line3.mp3",
+    "花落知多少": "./poems/chunxiao/voice/line4.mp3",
+    "春眠不觉晓。睡了一觉，醒来才发现天亮啦。": "./poems/chunxiao/voice/act1.mp3",
+    "处处闻啼鸟。听，窗外的小鸟这边唱，那边也唱。": "./poems/chunxiao/voice/act2.mp3",
+    "夜来风雨声。想起昨晚，风呼呼吹，雨斜斜落。": "./poems/chunxiao/voice/act3.mp3",
+    "花落知多少。再往下看，地上落了好多花呀。": "./poems/chunxiao/voice/act4.mp3",
+    "在春天的早晨，诗人睡得香香的。暖暖的阳光照进窗里，他醒来伸了个懒腰。": "./poems/chunxiao/voice/tour1.mp3",
+    "找一找枝头和屋檐的小鸟。它们一会儿这边叫，一会儿那边叫。": "./poems/chunxiao/voice/tour2.mp3",
+    "他想起昨晚的风雨。天黑黑的，风把花枝吹弯了，雨也被吹得斜斜的。": "./poems/chunxiao/voice/tour3.mp3",
+    "天又亮了。他往窗外一看，一片片花瓣落在石头地上，多得数不过来。": "./poems/chunxiao/voice/tour4.mp3"
+  }
+}
