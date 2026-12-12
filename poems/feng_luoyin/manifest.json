@@ -1,0 +1,34 @@
+{
+  "id": "feng_luoyin",
+  "title": "蜂",
+  "author": "罗隐",
+  "seal": "罗",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/feng_luoyin/assets/base.webp",
+    "mid": "./poems/feng_luoyin/assets/mid.webp",
+    "bee": "./poems/feng_luoyin/assets/bee.webp",
+    "hive": "./poems/feng_luoyin/assets/hive.webp",
+    "meadow": "./poems/feng_luoyin/assets/meadow.webp",
+    "honey": "./poems/feng_luoyin/assets/honey.webp",
+    "flower": "./poems/feng_luoyin/assets/flower.webp",
+    "bee_joint": "./poems/feng_luoyin/assets/bee_joint.webp",
+    "harvest": "./poems/feng_luoyin/assets/harvest.webp"
+  },
+  "voices": {
+    "蜂。罗隐。": "./poems/feng_luoyin/voice/title.mp3",
+    "不论平地与山尖": "./poems/feng_luoyin/voice/line1.mp3",
+    "无限风光尽被占": "./poems/feng_luoyin/voice/line2.mp3",
+    "采得百花成蜜后": "./poems/feng_luoyin/voice/line3.mp3",
+    "为谁辛苦为谁甜？": "./poems/feng_luoyin/voice/line4.mp3",
+    "不论平地与山尖。平地有蜜蜂，山尖的花上也有。": "./poems/feng_luoyin/voice/act1.mp3",
+    "无限风光尽被占。平地和山尖的繁花，到处都有蜜蜂在忙着采蜜。": "./poems/feng_luoyin/voice/act2.mp3",
+    "采得百花成蜜后。蜜蜂带着花粉回巢，巢口滴出蜜。": "./poems/feng_luoyin/voice/act3.mp3",
+    "为谁辛苦为谁甜？蜜蜂辛辛苦苦酿出甜蜜，自己却享受不到。到底是在为谁辛苦、为谁酿甜呢？": "./poems/feng_luoyin/voice/act4.mp3",
+    "低处花间飞过一只，高高的山坡还有好几只。": "./poems/feng_luoyin/voice/tour1.mp3",
+    "蜂落下歇一歇，头凑进花里，再换一朵。": "./poems/feng_luoyin/voice/tour2.mp3",
+    "蜜蜂进了巢，小巢门下慢慢亮出一滴金色的蜜。": "./poems/feng_luoyin/voice/tour3.mp3",
+    "人取走了蜂蜜，蜜蜂又飞向远处的花丛，继续辛勤采蜜。诗人在问，谁在辛苦，谁得了甜？": "./poems/feng_luoyin/voice/tour4.mp3"
+  }
+}

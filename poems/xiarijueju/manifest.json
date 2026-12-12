@@ -1,0 +1,33 @@
+{
+  "id": "xiarijueju",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "title": "夏日绝句",
+  "author": "李清照",
+  "seal": "李",
+  "assets": {
+    "base": "./poems/xiarijueju/assets/base.webp",
+    "mid": "./poems/xiarijueju/assets/mid.webp",
+    "warrior": "./poems/xiarijueju/assets/warrior.webp",
+    "front_boot": "./poems/xiarijueju/assets/front_boot.webp",
+    "turning": "./poems/xiarijueju/assets/turning.webp",
+    "boat": "./poems/xiarijueju/assets/boat.webp",
+    "boat_arm": "./poems/xiarijueju/assets/boat_arm.webp",
+    "poet": "./poems/xiarijueju/assets/poet.webp"
+  },
+  "voices": {
+    "夏日绝句。李清照。": "./poems/xiarijueju/voice/title.mp3",
+    "生当作人杰": "./poems/xiarijueju/voice/line1.mp3",
+    "死亦为鬼雄": "./poems/xiarijueju/voice/line2.mp3",
+    "至今思项羽": "./poems/xiarijueju/voice/line3.mp3",
+    "不肯过江东": "./poems/xiarijueju/voice/line4.mp3",
+    "生当作人杰。活着要做有担当、有骨气的人中豪杰。": "./poems/xiarijueju/voice/act1.mp3",
+    "死亦为鬼雄。即使死了，仍要做有气节、令人敬重的英雄。": "./poems/xiarijueju/voice/act2.mp3",
+    "至今思项羽。李清照想起项羽兵败，退到了乌江边。": "./poems/xiarijueju/voice/act3.mp3",
+    "不肯过江东。项羽觉得无颜面对江东父老，宁死也不肯乘船渡江。": "./poems/xiarijueju/voice/act4.mp3",
+    "诗人说，活着应当做有担当、有骨气的人中豪杰。": "./poems/xiarijueju/voice/tour1.mp3",
+    "诗人接着说，连死后也要做鬼中的英雄。她敬重的是生死都守得住的气节。": "./poems/xiarijueju/voice/tour2.mp3",
+    "李清照想起了项羽。他兵败退到乌江，乌江亭长把船靠过来，请他渡江。": "./poems/xiarijueju/voice/tour3.mp3",
+    "项羽带出去的江东子弟没能回来，他觉得无颜见江东父老。船就停在眼前，他望着对岸，宁死也不肯过江。": "./poems/xiarijueju/voice/tour4.mp3"
+  }
+}

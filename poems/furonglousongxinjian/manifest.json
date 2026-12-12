@@ -1,0 +1,30 @@
+{
+  "id": "furonglousongxinjian",
+  "title": "芙蓉楼送辛渐",
+  "author": "王昌龄",
+  "seal": "王",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/furonglousongxinjian/assets/base.webp",
+    "mid": "./poems/furonglousongxinjian/assets/mid.webp",
+    "traveler": "./poems/furonglousongxinjian/assets/traveler.webp",
+    "boat": "./poems/furonglousongxinjian/assets/boat.webp",
+    "sender": "./poems/furonglousongxinjian/assets/sender.webp"
+  },
+  "voices": {
+    "芙蓉楼送辛渐。王昌龄。": "./poems/furonglousongxinjian/voice/title.mp3",
+    "寒雨连江夜入吴": "./poems/furonglousongxinjian/voice/line1.mp3",
+    "平明送客楚山孤": "./poems/furonglousongxinjian/voice/line2.mp3",
+    "洛阳亲友如相问": "./poems/furonglousongxinjian/voice/line3.mp3",
+    "一片冰心在玉壶": "./poems/furonglousongxinjian/voice/line4.mp3",
+    "寒雨连江夜入吴。冷雨下了一夜，江水和天空都雾蒙蒙的。": "./poems/furonglousongxinjian/voice/act1.mp3",
+    "平明送客楚山孤。天刚亮，朋友向船走去，远处只剩一座山。": "./poems/furonglousongxinjian/voice/act2.mp3",
+    "洛阳亲友如相问。朋友回头听，王昌龄有一句话要他捎回去。": "./poems/furonglousongxinjian/voice/act3.mp3",
+    "一片冰心在玉壶。请告诉他们，我的心像玉壶里的冰一样晶莹清白。": "./poems/furonglousongxinjian/voice/act4.mp3",
+    "雨丝从江对岸一直落到楼前，楼檐下还滴着水。": "./poems/furonglousongxinjian/voice/tour1.mp3",
+    "一个人在岸上停着，另一个慢慢走近船。": "./poems/furonglousongxinjian/voice/tour2.mp3",
+    "朋友停下脚，转身听岸上的人抬手叮嘱。": "./poems/furonglousongxinjian/voice/tour3.mp3",
+    "王昌龄拱手告别。他请朋友捎句话，自己的心像玉壶里的冰一样，晶莹而清白。这句话是在比喻他的为人。": "./poems/furonglousongxinjian/voice/tour4.mp3"
+  }
+}

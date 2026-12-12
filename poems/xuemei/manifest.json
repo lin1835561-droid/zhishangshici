@@ -1,0 +1,24 @@
+{
+  "id": "xuemei",
+  "title": "雪梅",
+  "author": "卢钺",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "assets": {},
+  "voices": {
+    "梅雪争春未肯降": "./poems/xuemei/voice/v01.mp3",
+    "骚人阁笔费评章": "./poems/xuemei/voice/v02.mp3",
+    "梅须逊雪三分白": "./poems/xuemei/voice/v03.mp3",
+    "雪却输梅一段香": "./poems/xuemei/voice/v04.mp3",
+    "雪梅宋代卢梅坡": "./poems/xuemei/voice/v05.mp3",
+    "梅雪争春未肯降梅花开着雪还在下谁也不肯让谁": "./poems/xuemei/voice/v06.mp3",
+    "骚人阁笔费评章诗人把笔停下来了一个白得干净一个香得好闻他判不出来": "./poems/xuemei/voice/v07.mp3",
+    "梅须逊雪三分白比白梅花差雪三分不多但这三分梅认输": "./poems/xuemei/voice/v08.mp3",
+    "雪却输梅一段香比香雪要全输雪再白也没有味道": "./poems/xuemei/voice/v09.mp3",
+    "梅雪争春未肯降。": "./poems/xuemei/voice/v10.mp3",
+    "骚人阁笔费评章。": "./poems/xuemei/voice/v11.mp3",
+    "梅须逊雪三分白。": "./poems/xuemei/voice/v12.mp3",
+    "雪却输梅一段香。": "./poems/xuemei/voice/v13.mp3",
+    "雪梅。宋代，卢梅坡。": "./poems/xuemei/voice/v14.mp3"
+  }
+}

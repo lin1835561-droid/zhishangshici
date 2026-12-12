@@ -1,0 +1,32 @@
+{
+  "id": "liangzhouci_wh",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "title": "凉州词",
+  "author": "王翰",
+  "seal": "王",
+  "assets": {
+    "base": "./poems/liangzhouci_wh/assets/base.webp",
+    "mid": "./poems/liangzhouci_wh/assets/mid.webp",
+    "drinker": "./poems/liangzhouci_wh/assets/drinker.webp",
+    "musician": "./poems/liangzhouci_wh/assets/musician.webp",
+    "pipa_hand": "./poems/liangzhouci_wh/assets/pipa_hand.webp",
+    "reclining": "./poems/liangzhouci_wh/assets/reclining.webp",
+    "companions": "./poems/liangzhouci_wh/assets/companions.webp"
+  },
+  "voices": {
+    "凉州词。王翰。": "./poems/liangzhouci_wh/voice/title.mp3",
+    "葡萄美酒夜光杯": "./poems/liangzhouci_wh/voice/line1.mp3",
+    "欲饮琵琶马上催": "./poems/liangzhouci_wh/voice/line2.mp3",
+    "醉卧沙场君莫笑": "./poems/liangzhouci_wh/voice/line3.mp3",
+    "古来征战几人回？": "./poems/liangzhouci_wh/voice/line4.mp3",
+    "葡萄美酒夜光杯。将士捧起酒杯，杯里的葡萄酒亮晶晶。": "./poems/liangzhouci_wh/voice/act1.mp3",
+    "欲饮琵琶马上催。马背上的琵琶弹得急，将士举杯，趁着乐声痛快喝一回。": "./poems/liangzhouci_wh/voice/act2.mp3",
+    "醉卧沙场君莫笑。哪怕我醉了躺在沙场，也请你别笑我。": "./poems/liangzhouci_wh/voice/act3.mp3",
+    "古来征战几人回？自古出征的人里，有几个能平安回来呢？": "./poems/liangzhouci_wh/voice/act4.mp3",
+    "夜光杯透亮亮的，里面盛着葡萄酒。将士把杯慢慢捧到面前。": "./poems/liangzhouci_wh/voice/tour1.mp3",
+    "乐师骑着马，琵琶弹得又快又响。将士们跟着乐声举杯，快快痛饮。": "./poems/liangzhouci_wh/voice/tour2.mp3",
+    "将士开怀饮酒，说就算醉卧沙场，也请朋友别笑。这样的豪迈里，也有说不出的悲壮。": "./poems/liangzhouci_wh/voice/tour3.mp3",
+    "边塞的宴饮很热烈。举杯的人心里明白，自古有多少人出征，又有几个人回得来呢？": "./poems/liangzhouci_wh/voice/tour4.mp3"
+  }
+}

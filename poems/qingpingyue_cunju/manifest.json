@@ -1,0 +1,43 @@
+{
+  "id": "qingpingyue_cunju",
+  "title": "清平乐·村居",
+  "author": "辛弃疾",
+  "seal": "辛",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "bean_bank": "./poems/qingpingyue_cunju/assets/bean_bank.webp",
+    "base": "./poems/qingpingyue_cunju/assets/base.webp",
+    "mid": "./poems/qingpingyue_cunju/assets/mid.webp",
+    "elders": "./poems/qingpingyue_cunju/assets/elders.webp",
+    "hoe": "./poems/qingpingyue_cunju/assets/hoe.webp",
+    "weave": "./poems/qingpingyue_cunju/assets/weave.webp",
+    "lotusboy": "./poems/qingpingyue_cunju/assets/lotusboy_full.webp",
+    "pod": "./poems/qingpingyue_cunju/assets/pod.webp",
+    "coop": "./poems/qingpingyue_cunju/assets/coop.webp",
+    "hoe_joint": "./poems/qingpingyue_cunju/assets/hoe_joint.webp"
+  },
+  "voices": {
+    "清平乐·村居。辛弃疾。": "./poems/qingpingyue_cunju/voice/title.mp3",
+    "茅檐低小": "./poems/qingpingyue_cunju/voice/line1.mp3",
+    "溪上青青草": "./poems/qingpingyue_cunju/voice/line2.mp3",
+    "醉里吴音相媚好": "./poems/qingpingyue_cunju/voice/line3.mp3",
+    "白发谁家翁媪？": "./poems/qingpingyue_cunju/voice/line4.mp3",
+    "大儿锄豆溪东": "./poems/qingpingyue_cunju/voice/line5.mp3",
+    "中儿正织鸡笼": "./poems/qingpingyue_cunju/voice/line6.mp3",
+    "最喜小儿亡赖": "./poems/qingpingyue_cunju/voice/line7.mp3",
+    "溪头卧剥莲蓬": "./poems/qingpingyue_cunju/voice/line8.mp3",
+    "茅檐低小，溪上青青草。低低的茅屋外，溪边长满了青草。": "./poems/qingpingyue_cunju/voice/act1.mp3",
+    "醉里吴音相媚好，白发谁家翁媪？两位白发老人坐在檐下，笑着说家乡话。": "./poems/qingpingyue_cunju/voice/act2.mp3",
+    "大儿锄豆溪东。大儿子在溪东一下一下锄豆地。": "./poems/qingpingyue_cunju/voice/act3.mp3",
+    "中儿正织鸡笼。二儿子坐在屋旁，拿竹篾编鸡笼。": "./poems/qingpingyue_cunju/voice/act4.mp3",
+    "最喜小儿亡赖。小儿子趴在溪边，还俏皮地晃晃脚。": "./poems/qingpingyue_cunju/voice/act5.mp3",
+    "溪头卧剥莲蓬。他两手捧着莲蓬，一颗一颗剥莲子。": "./poems/qingpingyue_cunju/voice/act6.mp3",
+    "草做的屋檐垂得很低，溪边一片青青的。": "./poems/qingpingyue_cunju/voice/tour1.mp3",
+    "一个抬手比划，一个笑着搭话，这是白头老两口在聊天。": "./poems/qingpingyue_cunju/voice/tour2.mp3",
+    "他两手握紧锄柄，抬起来，再落到豆苗旁边。": "./poems/qingpingyue_cunju/voice/tour3.mp3",
+    "竹片一上一下穿进去，鸡笼慢慢有了圆圆的样子。": "./poems/qingpingyue_cunju/voice/tour4.mp3",
+    "他趴得舒舒服服，双脚还在轻轻晃。": "./poems/qingpingyue_cunju/voice/tour5.mp3",
+    "小儿子把莲蓬扒开，里面掉出几颗圆滚滚的莲子。": "./poems/qingpingyue_cunju/voice/tour6.mp3"
+  }
+}

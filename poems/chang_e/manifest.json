@@ -1,0 +1,30 @@
+{
+  "id": "chang_e",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "title": "嫦娥",
+  "author": "李商隐",
+  "seal": "李",
+  "assets": {
+    "base": "./poems/chang_e/assets/base.webp",
+    "mid": "./poems/chang_e/assets/mid.webp",
+    "holding": "./poems/chang_e/assets/holding.webp",
+    "potion": "./poems/chang_e/assets/potion.webp",
+    "heart": "./poems/chang_e/assets/heart.webp"
+  },
+  "voices": {
+    "嫦娥。李商隐。": "./poems/chang_e/voice/title.mp3",
+    "云母屏风烛影深": "./poems/chang_e/voice/line1.mp3",
+    "长河渐落晓星沉": "./poems/chang_e/voice/line2.mp3",
+    "嫦娥应悔偷灵药": "./poems/chang_e/voice/line3.mp3",
+    "碧海青天夜夜心": "./poems/chang_e/voice/line4.mp3",
+    "云母屏风烛影深。蜡烛轻轻晃，屏风上的影子拉长了。": "./poems/chang_e/voice/act1.mp3",
+    "长河渐落晓星沉。天快亮了，天河和星星慢慢沉下去。": "./poems/chang_e/voice/act2.mp3",
+    "嫦娥应悔偷灵药。嫦娥捧起空药瓶，越看越后悔。": "./poems/chang_e/voice/act3.mp3",
+    "碧海青天夜夜心。嫦娥在月宫，望着像碧海一般辽阔冰冷的夜空，夜夜思念人间。": "./poems/chang_e/voice/act4.mp3",
+    "烛火晃的时候，嫦娥的影子在屏风上跟着拉长。": "./poems/chang_e/voice/tour1.mp3",
+    "窗外天河慢慢落下，星星也一颗颗沉下去。": "./poems/chang_e/voice/tour2.mp3",
+    "嫦娥把空药瓶举起来看看，又放低了。她想起了从前。": "./poems/chang_e/voice/tour3.mp3",
+    "嫦娥住在月宫。望着碧海一样辽阔冰冷的夜空，她一夜又一夜地思念人间。": "./poems/chang_e/voice/tour4.mp3"
+  }
+}

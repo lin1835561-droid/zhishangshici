@@ -1,0 +1,28 @@
+{
+  "id": "luchai",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "title": "鹿柴",
+  "author": "王维",
+  "seal": "王",
+  "assets": {
+    "base": "./poems/luchai/assets/base.webp",
+    "mid": "./poems/luchai/assets/mid.webp",
+    "moss": "./poems/luchai/assets/moss.webp"
+  },
+  "voices": {
+    "鹿柴。王维。": "./poems/luchai/voice/title.mp3",
+    "空山不见人": "./poems/luchai/voice/line1.mp3",
+    "但闻人语响": "./poems/luchai/voice/line2.mp3",
+    "返景入深林": "./poems/luchai/voice/line3.mp3",
+    "复照青苔上": "./poems/luchai/voice/line4.mp3",
+    "空山不见人。山林空荡荡，看不见一个人。": "./poems/luchai/voice/act1.mp3",
+    "但闻人语响。树林深处传来几声说话的回响。": "./poems/luchai/voice/act2.mp3",
+    "返景入深林。夕阳斜着照进很深的树林。": "./poems/luchai/voice/act3.mp3",
+    "复照青苔上。一小块青苔被夕阳照亮了。": "./poems/luchai/voice/act4.mp3",
+    "石子路往林子里伸，林间连一个人影也没有。": "./poems/luchai/voice/tour1.mp3",
+    "远远听见两三声说话，树叶轻轻动几下，林子很快又安静下来。": "./poems/luchai/voice/tour2.mp3",
+    "夕阳从林外斜斜照进来，树干之间一道一道亮起来。": "./poems/luchai/voice/tour3.mp3",
+    "光落在石头上的苔藓上。四周还暗，就这里亮绿亮绿的。": "./poems/luchai/voice/tour4.mp3"
+  }
+}

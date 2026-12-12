@@ -1,0 +1,41 @@
+{
+  "id": "busuanzi_yongmei",
+  "title": "卜算子·咏梅",
+  "author": "毛泽东",
+  "seal": "毛",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/busuanzi_yongmei/assets/base.webp",
+    "mid": "./poems/busuanzi_yongmei/assets/mid.webp",
+    "buds": "./poems/busuanzi_yongmei/assets/buds.webp",
+    "open_bloom": "./poems/busuanzi_yongmei/assets/open_bloom.webp",
+    "spring_flowers": "./poems/busuanzi_yongmei/assets/spring_flowers.webp",
+    "petal": "./poems/busuanzi_yongmei/assets/petal.webp",
+    "spring_base": "./poems/busuanzi_yongmei/assets/spring_base.webp",
+    "spring_mid": "./poems/busuanzi_yongmei/assets/spring_mid.webp"
+  },
+  "voices": {
+    "卜算子·咏梅。毛泽东。": "./poems/busuanzi_yongmei/voice/title.mp3",
+    "风雨送春归": "./poems/busuanzi_yongmei/voice/line1.mp3",
+    "飞雪迎春到": "./poems/busuanzi_yongmei/voice/line2.mp3",
+    "已是悬崖百丈冰": "./poems/busuanzi_yongmei/voice/line3.mp3",
+    "犹有花枝俏": "./poems/busuanzi_yongmei/voice/line4.mp3",
+    "俏也不争春": "./poems/busuanzi_yongmei/voice/line5.mp3",
+    "只把春来报": "./poems/busuanzi_yongmei/voice/line6.mp3",
+    "待到山花烂漫时": "./poems/busuanzi_yongmei/voice/line7.mp3",
+    "她在丛中笑": "./poems/busuanzi_yongmei/voice/line8.mp3",
+    "风雨送春归，飞雪迎春到。风雨送走旧春，冬天的飞雪又带来了新春的消息。": "./poems/busuanzi_yongmei/voice/act1.mp3",
+    "已是悬崖百丈冰。悬崖高高的，冰挂得又厚又长。": "./poems/busuanzi_yongmei/voice/act2.mp3",
+    "犹有花枝俏。天那么冷，冰雪里还有一枝梅花开得俏丽。": "./poems/busuanzi_yongmei/voice/act3.mp3",
+    "俏也不争春，只把春来报。梅花开得早，只想告诉大家，春天快到了。": "./poems/busuanzi_yongmei/voice/act4.mp3",
+    "待到山花烂漫时。等到春暖，满山的花都盛开了。": "./poems/busuanzi_yongmei/voice/act5.mp3",
+    "她在丛中笑。梅花也在花丛里，好像跟着大家一起笑。": "./poems/busuanzi_yongmei/voice/act6.mp3",
+    "风雨把已过去的春天送走。到了严冬，飞雪里又有一年的春天在前面等着。": "./poems/busuanzi_yongmei/voice/tour1.mp3",
+    "顺着高高的崖壁往下看，叠起来的长冰好像从崖上垂下来的帘子。": "./poems/busuanzi_yongmei/voice/tour2.mp3",
+    "四周还是冰雪，崖边的梅苞却一朵一朵张开了。": "./poems/busuanzi_yongmei/voice/tour3.mp3",
+    "梅花开在前面，像在替春天捎话。其他花也快开了。": "./poems/busuanzi_yongmei/voice/tour4.mp3",
+    "冰雪退去，山坡绿起来。一簇簇春花由近到远开满山坡。": "./poems/busuanzi_yongmei/voice/tour5.mp3",
+    "回头找找，早开的梅花也在花丛里。大家一起开，它也像在笑。": "./poems/busuanzi_yongmei/voice/tour6.mp3"
+  }
+}

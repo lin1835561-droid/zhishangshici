@@ -1,0 +1,32 @@
+{
+  "id": "momei",
+  "title": "墨梅",
+  "author": "王冕",
+  "seal": "王",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/momei/assets/base.webp",
+    "mid": "./poems/momei/assets/mid.webp",
+    "inkbranch": "./poems/momei/assets/inkbranch.webp",
+    "visitors": "./poems/momei/assets/visitors.webp",
+    "sparrow": "./poems/momei/assets/sparrow.webp",
+    "bloom": "./poems/momei/assets/bloom.webp",
+    "stone": "./poems/momei/assets/stone.webp"
+  },
+  "voices": {
+    "墨梅。王冕。": "./poems/momei/voice/title.mp3",
+    "我家洗砚池头树": "./poems/momei/voice/line1.mp3",
+    "朵朵花开淡墨痕": "./poems/momei/voice/line2.mp3",
+    "不要人夸好颜色": "./poems/momei/voice/line3.mp3",
+    "只留清气满乾坤": "./poems/momei/voice/line4.mp3",
+    "我家洗砚池头树。洗砚台的小池边，长着一株梅树。": "./poems/momei/voice/act1.mp3",
+    "朵朵花开淡墨痕。梅花像用淡墨点出来，一朵朵浅浅的。": "./poems/momei/voice/act2.mp3",
+    "不要人夸好颜色。有人在夸鲜艳的花，墨梅还静静开在池边。": "./poems/momei/voice/act3.mp3",
+    "只留清气满乾坤。小鸟飞来凑近墨梅，清香仿佛到了四面八方。": "./poems/momei/voice/act4.mp3",
+    "池边放着砚台，洗砚的水带一点墨色，就在梅树脚边。": "./poems/momei/voice/tour1.mp3",
+    "枝上细小的花瓣透出浅灰色，像笔尖轻轻点过。": "./poems/momei/voice/tour2.mp3",
+    "两个人指着亮红的花，池边淡淡的梅花也照样在开。": "./poems/momei/voice/tour3.mp3",
+    "小鸟飞到淡梅旁低下头。花颜色很淡，留下的清香却能飘得很远。": "./poems/momei/voice/tour4.mp3"
+  }
+}

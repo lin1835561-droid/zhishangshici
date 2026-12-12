@@ -1,0 +1,32 @@
+{
+  "id": "biedongda",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "title": "别董大",
+  "author": "高适",
+  "seal": "高",
+  "assets": {
+    "base": "./poems/biedongda/assets/base.webp",
+    "mid": "./poems/biedongda/assets/mid.webp",
+    "sender": "./poems/biedongda/assets/sender.webp",
+    "traveler": "./poems/biedongda/assets/traveler.webp",
+    "traveler_wave": "./poems/biedongda/assets/traveler_wave.webp",
+    "goose_body": "./poems/biedongda/assets/goose_body.webp",
+    "goose_wing": "./poems/biedongda/assets/goose_wing.webp"
+  },
+  "voices": {
+    "别董大。高适。": "./poems/biedongda/voice/title.mp3",
+    "千里黄云白日曛": "./poems/biedongda/voice/line1.mp3",
+    "北风吹雁雪纷纷": "./poems/biedongda/voice/line2.mp3",
+    "莫愁前路无知己": "./poems/biedongda/voice/line3.mp3",
+    "天下谁人不识君？": "./poems/biedongda/voice/line4.mp3",
+    "千里黄云白日曛。黄云铺满天空，太阳昏昏的。": "./poems/biedongda/voice/act1.mp3",
+    "北风吹雁雪纷纷。北风吹过，大雁飞斜了，雪也落了下来。": "./poems/biedongda/voice/act2.mp3",
+    "莫愁前路无知己。高适劝董大别担心，往前走，也会遇到懂你的好朋友。": "./poems/biedongda/voice/act3.mp3",
+    "天下谁人不识君？高适豪迈地夸董大，你这么有才华，天下有谁不认识你呢？": "./poems/biedongda/voice/act4.mp3",
+    "黄灰云从远处飘过，太阳有点昏暗，路还向远方伸。": "./poems/biedongda/voice/tour1.mp3",
+    "几只大雁一前一后飞过，雪被北风吹得斜斜的。": "./poems/biedongda/voice/tour2.mp3",
+    "他们面对面停下。高适抬手作别，董大也抬手回应他。": "./poems/biedongda/voice/tour3.mp3",
+    "高适宽慰董大，别担心前路没有知心朋友。你这么有才华，天下有谁不认识你呢？": "./poems/biedongda/voice/tour4.mp3"
+  }
+}

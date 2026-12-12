@@ -1,0 +1,23 @@
+{
+  "id": "tixilin",
+  "title": "题西林壁",
+  "author": "苏轼",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "assets": {
+    "TEX_PINE": "./poems/tixilin/assets/tex_pine.png"
+  },
+  "voices": {
+    "横看成岭侧成峰": "./poems/tixilin/voice/v01.mp3",
+    "远近高低各不同": "./poems/tixilin/voice/v02.mp3",
+    "不识庐山真面目": "./poems/tixilin/voice/v03.mp3",
+    "只缘身在此山中": "./poems/tixilin/voice/v04.mp3",
+    "横看成岭横着看过去山连成一条不断的长线这就叫岭": "./poems/tixilin/voice/v05.mp3",
+    "侧成峰往旁边走几步再抬头那条长线不见了只剩一根顶天的柱子": "./poems/tixilin/voice/v06.mp3",
+    "远近高低各不同远一点近一点站高蹲低每换一个位置山就换一个样": "./poems/tixilin/voice/v07.mp3",
+    "不识庐山真面目雾一浓光只剩一条边你说不出它到底长什么样": "./poems/tixilin/voice/v08.mp3",
+    "只缘身在此山中认不出它是因为你人就在这座山里头": "./poems/tixilin/voice/v09.mp3",
+    "横看成岭": "./poems/tixilin/voice/v10.mp3",
+    "侧成峰": "./poems/tixilin/voice/v11.mp3"
+  }
+}

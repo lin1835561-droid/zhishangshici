@@ -1,0 +1,32 @@
+{
+  "id": "chusai",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "title": "出塞",
+  "author": "王昌龄",
+  "seal": "王",
+  "assets": {
+    "base": "./poems/chusai/assets/base.webp",
+    "mid": "./poems/chusai/assets/mid.webp",
+    "soldier": "./poems/chusai/assets/soldier.webp",
+    "waiting": "./poems/chusai/assets/waiting.webp",
+    "commander": "./poems/chusai/assets/commander.webp",
+    "horse": "./poems/chusai/assets/horse.webp",
+    "horse_neck": "./poems/chusai/assets/horse_neck.webp"
+  },
+  "voices": {
+    "出塞。王昌龄。": "./poems/chusai/voice/title.mp3",
+    "秦时明月汉时关": "./poems/chusai/voice/line1.mp3",
+    "万里长征人未还": "./poems/chusai/voice/line2.mp3",
+    "但使龙城飞将在": "./poems/chusai/voice/line3.mp3",
+    "不教胡马度阴山": "./poems/chusai/voice/line4.mp3",
+    "秦时明月汉时关。一轮明月，照着古老的边关。": "./poems/chusai/voice/act1.mp3",
+    "万里长征人未还。无数戍边将士远赴万里边疆，至今未归。": "./poems/chusai/voice/act2.mp3",
+    "但使龙城飞将在。要是守边的飞将军还在就好了。": "./poems/chusai/voice/act3.mp3",
+    "不教胡马度阴山。飞将军守住山口，绝不让胡人骑兵越过阴山。": "./poems/chusai/voice/act4.mp3",
+    "月亮高高挂着，关城立在大漠里，风吹动城头的旗。": "./poems/chusai/voice/tour1.mp3",
+    "许多将士去了遥远的边疆，还没有回来。关城边的人望着远路等他们。": "./poems/chusai/voice/tour2.mp3",
+    "看，将军骑马来到关城前，收住缰绳停下来。": "./poems/chusai/voice/tour3.mp3",
+    "来犯的胡人骑兵在阴山山口遇阻，只好调转马头退去。": "./poems/chusai/voice/tour4.mp3"
+  }
+}

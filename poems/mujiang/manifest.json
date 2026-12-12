@@ -1,0 +1,37 @@
+{
+  "id": "mujiang",
+  "title": "暮江吟",
+  "author": "白居易",
+  "grade": "四年级上",
+  "gradeNum": 4,
+  "assets": {
+    "TEX_MJ_SKY": "./poems/mujiang/assets/tex_mj_sky.webp",
+    "TEX_MJ_RIDGE": "./poems/mujiang/assets/tex_mj_ridge.webp",
+    "TEX_MJ_WATER": "./poems/mujiang/assets/tex_mj_water.webp",
+    "TEX_MJ_RED": "./poems/mujiang/assets/tex_mj_red.webp",
+    "TEX_MJ_SHORE": "./poems/mujiang/assets/tex_mj_shore.webp"
+  },
+  "voices": {
+    "一道残阳铺水中": "./poems/mujiang/voice/v01.mp3",
+    "半江瑟瑟半江红": "./poems/mujiang/voice/v02.mp3",
+    "可怜九月初三夜": "./poems/mujiang/voice/v03.mp3",
+    "露似真珠月似弓": "./poems/mujiang/voice/v04.mp3",
+    "暮江吟唐代白居易": "./poems/mujiang/voice/v05.mp3",
+    "露似真珠": "./poems/mujiang/voice/v06.mp3",
+    "月似弓": "./poems/mujiang/voice/v07.mp3",
+    "一道残阳铺水中太阳快落了光不是照在水上是整片摊开铺在水面上": "./poems/mujiang/voice/v08.mp3",
+    "半江瑟瑟半江红同一条江左边照到落日是红的右边落在山的影子里是青的": "./poems/mujiang/voice/v09.mp3",
+    "可怜九月初三夜可爱的是九月初三这个晚上天一黑整条江都换了颜色": "./poems/mujiang/voice/v10.mp3",
+    "露似真珠月似弓草叶上的露水圆得像珍珠天边那弯新月细得像一把弓": "./poems/mujiang/voice/v11.mp3",
+    "一道残阳铺水中。": "./poems/mujiang/voice/v12.mp3",
+    "半江瑟瑟半江红。": "./poems/mujiang/voice/v13.mp3",
+    "可怜九月初三夜。": "./poems/mujiang/voice/v14.mp3",
+    "露似真珠。": "./poems/mujiang/voice/v15.mp3",
+    "月似弓。": "./poems/mujiang/voice/v16.mp3",
+    "暮江吟。唐代，白居易。": "./poems/mujiang/voice/v17.mp3",
+    "一道残阳铺水中。太阳快落了，光不是照在水上，是整片摊开、铺在水面上。": "./poems/mujiang/voice/v18.mp3",
+    "半江瑟瑟半江红。同一条江，左边照到落日，是红的；右边落在山的影子里，是青的。": "./poems/mujiang/voice/v19.mp3",
+    "可怜九月初三夜。可爱的是九月初三这个晚上——天一黑，整幅颜色就换了。": "./poems/mujiang/voice/v20.mp3",
+    "露似真珠月似弓。草叶上的露水，圆得像珍珠；天边那弯新月，细得像一把弓。": "./poems/mujiang/voice/v21.mp3"
+  }
+}

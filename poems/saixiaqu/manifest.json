@@ -1,0 +1,35 @@
+{
+  "id": "saixiaqu",
+  "title": "塞下曲",
+  "author": "卢纶",
+  "seal": "卢",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/saixiaqu/assets/base.webp",
+    "mid": "./poems/saixiaqu/assets/mid.webp",
+    "fugitives": "./poems/saixiaqu/assets/fugitives.webp",
+    "leader": "./poems/saixiaqu/assets/leader.webp",
+    "waiting": "./poems/saixiaqu/assets/waiting.webp",
+    "goose": "./poems/saixiaqu/assets/goose.webp",
+    "bow": "./poems/saixiaqu/assets/bow.webp",
+    "scout": "./poems/saixiaqu/assets/scout.webp",
+    "leader_joint": "./poems/saixiaqu/assets/leader_joint.webp",
+    "goose_joint": "./poems/saixiaqu/assets/goose_joint.webp"
+  },
+  "voices": {
+    "塞下曲。卢纶。": "./poems/saixiaqu/voice/title.mp3",
+    "月黑雁飞高": "./poems/saixiaqu/voice/line1.mp3",
+    "单于夜遁逃": "./poems/saixiaqu/voice/line2.mp3",
+    "欲将轻骑逐": "./poems/saixiaqu/voice/line3.mp3",
+    "大雪满弓刀": "./poems/saixiaqu/voice/line4.mp3",
+    "月黑雁飞高。今夜看不到月亮，一群大雁急急飞高。": "./poems/saixiaqu/voice/act1.mp3",
+    "单于夜遁逃。单于是敌军首领，他趁着黑夜偷偷逃跑。": "./poems/saixiaqu/voice/act2.mp3",
+    "欲将轻骑逐。将军正要率领轻装精锐的骑兵，连夜追击逃跑的单于敌军。": "./poems/saixiaqu/voice/act3.mp3",
+    "大雪满弓刀。雪越下越大，弓和刀上很快积了白雪。": "./poems/saixiaqu/voice/act4.mp3",
+    "雪地还有点亮，雁从黑黑的天上飞过去。": "./poems/saixiaqu/voice/tour1.mp3",
+    "单于是敌军首领。天这么黑，他带着身旁的骑兵慌忙逃远。": "./poems/saixiaqu/voice/tour2.mp3",
+    "将军朝前一指，正要带上轻装精锐的骑兵，趁夜追赶逃跑的单于和他的军队。": "./poems/saixiaqu/voice/tour3.mp3",
+    "人马还立在雪里，弓背和刀上已经白了。": "./poems/saixiaqu/voice/tour4.mp3"
+  }
+}

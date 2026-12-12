@@ -1,0 +1,31 @@
+{
+  "id": "tianyuansishi_25",
+  "title": "四时田园杂兴（其二十五）",
+  "author": "范成大",
+  "seal": "范",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/tianyuansishi_25/assets/base.webp",
+    "mid": "./poems/tianyuansishi_25/assets/mid.webp",
+    "dragonfly": "./poems/tianyuansishi_25/assets/dragonfly.webp",
+    "butterfly": "./poems/tianyuansishi_25/assets/butterfly.webp",
+    "dragonfly_joint": "./poems/tianyuansishi_25/assets/dragonfly_joint.webp",
+    "butterfly_joint": "./poems/tianyuansishi_25/assets/butterfly_joint.webp"
+  },
+  "voices": {
+    "四时田园杂兴（其二十五）。范成大。": "./poems/tianyuansishi_25/voice/title.mp3",
+    "梅子金黄杏子肥": "./poems/tianyuansishi_25/voice/line1.mp3",
+    "麦花雪白菜花稀": "./poems/tianyuansishi_25/voice/line2.mp3",
+    "日长篱落无人过": "./poems/tianyuansishi_25/voice/line3.mp3",
+    "惟有蜻蜓蛱蝶飞": "./poems/tianyuansishi_25/voice/line4.mp3",
+    "梅子金黄杏子肥。梅子变黄了，杏子也长得圆鼓鼓。": "./poems/tianyuansishi_25/voice/act1.mp3",
+    "麦花雪白菜花稀。麦花白得像雪，黄菜花只剩几小丛。": "./poems/tianyuansishi_25/voice/act2.mp3",
+    "日长篱落无人过。初夏白天长，大人们都下田忙农活，村里的小路静悄悄。": "./poems/tianyuansishi_25/voice/act3.mp3",
+    "惟有蜻蜓蛱蝶飞。大家都在田里忙，篱边就只剩蜻蜓和蝴蝶飞来飞去。": "./poems/tianyuansishi_25/voice/act4.mp3",
+    "枝头两边是两种果子。顺着枝条找一找，哪一边的杏子圆鼓鼓？": "./poems/tianyuansishi_25/voice/tour1.mp3",
+    "白花铺得远，黄色的菜花却零零散散。": "./poems/tianyuansishi_25/voice/tour2.mp3",
+    "初夏白天长，篱笆的影子慢慢拉长。大人们都下田忙农活去了，村里静悄悄，路上没人走动。": "./poems/tianyuansishi_25/voice/tour3.mp3",
+    "大人们在田里忙，村里安静下来。篱边能看见的，就只有蜻蜓停一停、蝴蝶飞一飞。": "./poems/tianyuansishi_25/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "suxinshixugongdian",
+  "title": "宿新市徐公店",
+  "author": "杨万里",
+  "seal": "杨",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/suxinshixugongdian/assets/base.webp",
+    "mid": "./poems/suxinshixugongdian/assets/mid.webp",
+    "running": "./poems/suxinshixugongdian/assets/running.webp",
+    "crouch": "./poems/suxinshixugongdian/assets/crouch.webp",
+    "butterfly": "./poems/suxinshixugongdian/assets/butterfly.webp",
+    "blossoms": "./poems/suxinshixugongdian/assets/blossoms.webp",
+    "fence": "./poems/suxinshixugongdian/assets/fence.webp",
+    "crouch_joint": "./poems/suxinshixugongdian/assets/crouch_joint.webp",
+    "butterfly_joint": "./poems/suxinshixugongdian/assets/butterfly_joint.webp"
+  },
+  "voices": {
+    "宿新市徐公店。杨万里。": "./poems/suxinshixugongdian/voice/title.mp3",
+    "篱落疏疏一径深": "./poems/suxinshixugongdian/voice/line1.mp3",
+    "树头新绿未成阴": "./poems/suxinshixugongdian/voice/line2.mp3",
+    "儿童急走追黄蝶": "./poems/suxinshixugongdian/voice/line3.mp3",
+    "飞入菜花无处寻": "./poems/suxinshixugongdian/voice/line4.mp3",
+    "篱落疏疏一径深。稀稀的篱笆边，小路一直伸到远处。": "./poems/suxinshixugongdian/voice/act1.mp3",
+    "树头新绿未成阴。树叶才长出来，太阳还能照在地上。": "./poems/suxinshixugongdian/voice/act2.mp3",
+    "儿童急走追黄蝶。小朋友飞快地跑，伸手追前面的黄蝴蝶。": "./poems/suxinshixugongdian/voice/act3.mp3",
+    "飞入菜花无处寻。黄蝴蝶钻进黄菜花，小朋友蹲下也找不到。": "./poems/suxinshixugongdian/voice/act4.mp3",
+    "竹篱空隙里能看见田。顺着小路可以看到远处的小店。": "./poems/suxinshixugongdian/voice/tour1.mp3",
+    "新叶只有几片，太阳从缝里漏下来，落在小路上。": "./poems/suxinshixugongdian/voice/tour2.mp3",
+    "黄蝴蝶飞得忽高忽低，小朋友沿着小路伸手去追。": "./poems/suxinshixugongdian/voice/tour3.mp3",
+    "他把菜花轻轻拨开。黄色花瓣里，到底哪一片才是蝴蝶呢？": "./poems/suxinshixugongdian/voice/tour4.mp3"
+  }
+}

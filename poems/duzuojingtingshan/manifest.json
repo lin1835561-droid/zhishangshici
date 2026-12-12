@@ -1,0 +1,34 @@
+{
+  "id": "duzuojingtingshan",
+  "title": "独坐敬亭山",
+  "author": "李白",
+  "seal": "白",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/duzuojingtingshan/assets/base.webp",
+    "mid": "./poems/duzuojingtingshan/assets/mid.webp",
+    "poet": "./poems/duzuojingtingshan/assets/poet.webp",
+    "bird": "./poems/duzuojingtingshan/assets/bird.webp",
+    "cloud": "./poems/duzuojingtingshan/assets/cloud.webp",
+    "wingdown": "./poems/duzuojingtingshan/assets/wingdown.webp",
+    "rock": "./poems/duzuojingtingshan/assets/rock.webp",
+    "twig": "./poems/duzuojingtingshan/assets/twig.webp",
+    "bird_joint": "./poems/duzuojingtingshan/assets/bird_joint.webp"
+  },
+  "voices": {
+    "独坐敬亭山。李白。": "./poems/duzuojingtingshan/voice/title.mp3",
+    "众鸟高飞尽": "./poems/duzuojingtingshan/voice/line1.mp3",
+    "孤云独去闲": "./poems/duzuojingtingshan/voice/line2.mp3",
+    "相看两不厌": "./poems/duzuojingtingshan/voice/line3.mp3",
+    "只有敬亭山": "./poems/duzuojingtingshan/voice/line4.mp3",
+    "众鸟高飞尽。一群小鸟越飞越高，最后全飞出了画面。": "./poems/duzuojingtingshan/voice/act1.mp3",
+    "孤云独去闲。天上那一片云，慢悠悠地飘走了。": "./poems/duzuojingtingshan/voice/act2.mp3",
+    "相看两不厌。李白抬头看山，坐了许久也看不够。": "./poems/duzuojingtingshan/voice/act3.mp3",
+    "只有敬亭山。鸟和云都走了，只剩下李白和敬亭山。": "./poems/duzuojingtingshan/voice/act4.mp3",
+    "看看最后一只鸟飞到哪里。天空里慢慢一只鸟都没有了。": "./poems/duzuojingtingshan/voice/tour1.mp3",
+    "天空只有这片云，慢慢横着飘，山还在老地方。": "./poems/duzuojingtingshan/voice/tour2.mp3",
+    "他坐在石头上，脸朝着敬亭山，抬起头静静地看。": "./poems/duzuojingtingshan/voice/tour3.mp3",
+    "四周空下来了，人没走，山也没动。": "./poems/duzuojingtingshan/voice/tour4.mp3"
+  }
+}

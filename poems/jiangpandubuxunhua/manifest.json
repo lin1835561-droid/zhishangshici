@@ -1,0 +1,34 @@
+{
+  "id": "jiangpandubuxunhua",
+  "title": "江畔独步寻花",
+  "author": "杜甫",
+  "seal": "杜",
+  "grade": "四年级下",
+  "gradeNum": 4,
+  "assets": {
+    "base": "./poems/jiangpandubuxunhua/assets/base.webp",
+    "mid": "./poems/jiangpandubuxunhua/assets/mid.webp",
+    "walking": "./poems/jiangpandubuxunhua/assets/walking.webp",
+    "choosing": "./poems/jiangpandubuxunhua/assets/choosing.webp",
+    "scarlet": "./poems/jiangpandubuxunhua/assets/scarlet.webp",
+    "blush": "./poems/jiangpandubuxunhua/assets/blush.webp",
+    "petal": "./poems/jiangpandubuxunhua/assets/petal.webp",
+    "tower": "./poems/jiangpandubuxunhua/assets/tower.webp",
+    "choosing_joint": "./poems/jiangpandubuxunhua/assets/choosing_joint.webp"
+  },
+  "voices": {
+    "江畔独步寻花。杜甫。": "./poems/jiangpandubuxunhua/voice/title.mp3",
+    "黄师塔前江水东": "./poems/jiangpandubuxunhua/voice/line1.mp3",
+    "春光懒困倚微风": "./poems/jiangpandubuxunhua/voice/line2.mp3",
+    "桃花一簇开无主": "./poems/jiangpandubuxunhua/voice/line3.mp3",
+    "可爱深红爱浅红？": "./poems/jiangpandubuxunhua/voice/line4.mp3",
+    "黄师塔前江水东。黄师塔前，江水一路向东流。": "./poems/jiangpandubuxunhua/voice/act1.mp3",
+    "春光懒困倚微风。春风很轻，诗人走累了，停住歇一歇。": "./poems/jiangpandubuxunhua/voice/act2.mp3",
+    "桃花一簇开无主。江边一大簇桃花，自己开得满满的。": "./poems/jiangpandubuxunhua/voice/act3.mp3",
+    "可爱深红爱浅红？深红的好看，浅红的也好看，到底挑哪边？": "./poems/jiangpandubuxunhua/voice/act4.mp3",
+    "看塔站着没动，江上的波纹却向右一路走过去。": "./poems/jiangpandubuxunhua/voice/tour1.mp3",
+    "衣角轻轻晃，他低一低头，歇一会儿再抬头。": "./poems/jiangpandubuxunhua/voice/tour2.mp3",
+    "没有谁看管它，深红和浅红的桃花挨在一起开。": "./poems/jiangpandubuxunhua/voice/tour3.mp3",
+    "诗人看看深红，再转去看看浅红。你会先指哪一枝？": "./poems/jiangpandubuxunhua/voice/tour4.mp3"
+  }
+}
