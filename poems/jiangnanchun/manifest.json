@@ -1,0 +1,32 @@
+{
+  "id": "jiangnanchun",
+  "title": "江南春",
+  "author": "杜牧",
+  "seal": "杜",
+  "grade": "六年级上",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/jiangnanchun/assets/base.webp",
+    "mid": "./poems/jiangnanchun/assets/mid.webp",
+    "oriole": "./poems/jiangnanchun/assets/oriole.webp",
+    "flag": "./poems/jiangnanchun/assets/flag.webp",
+    "jiangtemples_distance": "./poems/jiangnanchun/assets/rebuild/jiangtemples_distance.webp",
+    "jiangtemples_terrain": "./poems/jiangnanchun/assets/rebuild/jiangtemples_terrain.webp",
+    "jiangtemples_near": "./poems/jiangnanchun/assets/rebuild/jiangtemples_near.webp"
+  },
+  "voices": {
+    "江南春。杜牧。": "./poems/jiangnanchun/voice/title.mp3",
+    "千里莺啼绿映红": "./poems/jiangnanchun/voice/line1.mp3",
+    "水村山郭酒旗风": "./poems/jiangnanchun/voice/line2.mp3",
+    "南朝四百八十寺": "./poems/jiangnanchun/voice/line3.mp3",
+    "多少楼台烟雨中": "./poems/jiangnanchun/voice/line4.mp3",
+    "千里莺啼绿映红。广阔的江南春色里，黄莺啼叫，碧绿的叶子衬着红花。": "./poems/jiangnanchun/voice/act1.mp3",
+    "水村山郭酒旗风。有的村子靠水，有的城镇依山，一面酒家的旗子迎风飘动。": "./poems/jiangnanchun/voice/act2.mp3",
+    "南朝四百八十寺。远处一座又一座佛寺显现，那是南朝时留下的寺院。": "./poems/jiangnanchun/voice/act3.mp3",
+    "多少楼台烟雨中。烟雾似的细雨飘来，远处的佛寺楼台渐渐变得朦胧。": "./poems/jiangnanchun/voice/act4.mp3",
+    "看枝间扑翅的小黄莺，再看满眼红花绿叶。千里写的是江南春色之广。": "./poems/jiangnanchun/voice/tour1.mp3",
+    "顺着水找村庄，再抬眼找山边的城。风把酒家招揽客人的旗帘吹起来。": "./poems/jiangnanchun/voice/tour2.mp3",
+    "南朝曾修建许多佛寺。四百八十形容数量多，诗人春日看景也想起了往事。": "./poems/jiangnanchun/voice/tour3.mp3",
+    "楼台没有消失，远看只剩轮廓。烟雨把眼前的春色和留下来的历史连在一起。": "./poems/jiangnanchun/voice/tour4.mp3"
+  }
+}

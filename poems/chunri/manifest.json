@@ -1,0 +1,35 @@
+{
+  "id": "chunri",
+  "title": "春日",
+  "author": "朱熹",
+  "seal": "朱",
+  "grade": "六年级上",
+  "gradeNum": 6,
+  "assets": {
+    "cwalk_distance": "./poems/chunri/assets/rebuild/cwalk_distance.webp",
+    "cwalk_terrain": "./poems/chunri/assets/rebuild/cwalk_terrain.webp",
+    "cwalk_near": "./poems/chunri/assets/rebuild/cwalk_near.webp",
+    "cpano_distance": "./poems/chunri/assets/rebuild/cpano_distance.webp",
+    "cpano_terrain": "./poems/chunri/assets/rebuild/cpano_terrain.webp",
+    "cpano_near": "./poems/chunri/assets/rebuild/cpano_near.webp",
+    "cbloom_distance": "./poems/chunri/assets/rebuild/cbloom_distance.webp",
+    "cbloom_terrain": "./poems/chunri/assets/rebuild/cbloom_terrain.webp",
+    "cbloom_near": "./poems/chunri/assets/rebuild/cbloom_near.webp",
+    "c_walker": "./poems/chunri/assets/rebuild/c_walker.webp"
+  },
+  "voices": {
+    "春日。朱熹。": "./poems/chunri/voice/title.mp3",
+    "胜日寻芳泗水滨": "./poems/chunri/voice/line1.mp3",
+    "无边光景一时新": "./poems/chunri/voice/line2.mp3",
+    "等闲识得东风面": "./poems/chunri/voice/line3.mp3",
+    "万紫千红总是春": "./poems/chunri/voice/line4.mp3",
+    "胜日寻芳泗水滨。天气晴朗，诗中人沿泗水岸上的土路慢慢走，看看哪里露出了春色。": "./poems/chunri/voice/act1.mp3",
+    "无边光景一时新。从岸边望出去，水波、嫩叶和连绵的坡地都在阳光里变得鲜亮起来。": "./poems/chunri/voice/act2.mp3",
+    "等闲识得东风面。柳树梢上的细条跟着风摆动，一看就知道是春风来了。": "./poems/chunri/voice/act3.mp3",
+    "万紫千红总是春。红花、紫花和各种小花沿着河岸开满了，远远近近都是春天。": "./poems/chunri/voice/act4.mp3",
+    "泗水是一条河。看人走的那条土路贴着岸，顺着土路去看春天最先长出来的花草。": "./poems/chunri/voice/tour1.mp3",
+    "镜头开阔起来。近岸、河面、对岸和远山一层接一层，春天的绿意铺得很远。": "./poems/chunri/voice/tour2.mp3",
+    "等闲是平常、很容易的意思。根和树干稳稳地扎在河边，细柳条一动，我们就看得出春风。": "./poems/chunri/voice/tour3.mp3",
+    "花从岸上的泥土长出来，颜色远远近近连成一片。泗水也让人想起孔子讲学，诗里的开阔还可以读成求学时的领悟。": "./poems/chunri/voice/tour4.mp3"
+  }
+}

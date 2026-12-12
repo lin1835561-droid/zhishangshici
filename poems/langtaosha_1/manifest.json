@@ -1,0 +1,30 @@
+{
+  "id": "langtaosha_1",
+  "title": "浪淘沙（其一）",
+  "author": "刘禹锡",
+  "seal": "刘",
+  "grade": "六年级上",
+  "gradeNum": 6,
+  "assets": {
+    "river_to_stars": "./poems/langtaosha_1/assets/rebuild/river_to_stars.webp",
+    "base": "./poems/langtaosha_1/assets/base.webp",
+    "mid": "./poems/langtaosha_1/assets/mid.webp",
+    "couple": "./poems/langtaosha_1/assets/couple.webp",
+    "heaven": "./poems/langtaosha_1/assets/heaven.webp"
+  },
+  "voices": {
+    "浪淘沙（其一）。刘禹锡。": "./poems/langtaosha_1/voice/title.mp3",
+    "九曲黄河万里沙": "./poems/langtaosha_1/voice/line1.mp3",
+    "浪淘风簸自天涯": "./poems/langtaosha_1/voice/line2.mp3",
+    "如今直上银河去": "./poems/langtaosha_1/voice/line3.mp3",
+    "同到牵牛织女家": "./poems/langtaosha_1/voice/line4.mp3",
+    "九曲黄河万里沙。弯弯曲曲的黄河从远处奔来，河水里裹着黄沙。": "./poems/langtaosha_1/voice/act1.mp3",
+    "浪淘风簸自天涯。风浪把河里的泥沙卷起来，再抛下去，好像一直从天边滚来。": "./poems/langtaosha_1/voice/act2.mp3",
+    "如今直上银河去。诗人想象，顺着黄河一直向上，就能跟着水到天上的银河。": "./poems/langtaosha_1/voice/act3.mp3",
+    "同到牵牛织女家。顺着这条天河，还能一同走到传说里牛郎和织女的家门口。": "./poems/langtaosha_1/voice/act4.mp3",
+    "沿水道望到远处。九曲写河多弯，万里沙写它又长又多沙。": "./poems/langtaosha_1/voice/tour1.mp3",
+    "盯住卷起再落下的浪尖。簸说的是风浪使泥沙上下颠荡。": "./poems/langtaosha_1/voice/tour2.mp3",
+    "看银亮的光带从黄河水面抬起来，接上天空。这是诗人的大胆想象。": "./poems/langtaosha_1/voice/tour3.mp3",
+    "牵牛就是牛郎。诗人想象借黄河直上银河，再到两位神话人物家。": "./poems/langtaosha_1/voice/tour4.mp3"
+  }
+}

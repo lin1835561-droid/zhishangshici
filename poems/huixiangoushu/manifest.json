@@ -1,0 +1,33 @@
+{
+  "id": "huixiangoushu",
+  "title": "回乡偶书",
+  "author": "贺知章",
+  "seal": "贺",
+  "grade": "六年级上",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/huixiangoushu/assets/base.webp",
+    "mid": "./poems/huixiangoushu/assets/mid.webp",
+    "young_village": "./poems/huixiangoushu/assets/young_village.webp",
+    "young_traveler": "./poems/huixiangoushu/assets/young_traveler.webp",
+    "elder_walk": "./poems/huixiangoushu/assets/elder_walk.webp",
+    "elder_temples": "./poems/huixiangoushu/assets/elder_temples.webp",
+    "children_wait": "./poems/huixiangoushu/assets/children_wait.webp",
+    "children_ask": "./poems/huixiangoushu/assets/children_ask.webp"
+  },
+  "voices": {
+    "回乡偶书。贺知章。": "./poems/huixiangoushu/voice/title.mp3",
+    "少小离家老大回": "./poems/huixiangoushu/voice/line1.mp3",
+    "乡音无改鬓毛衰": "./poems/huixiangoushu/voice/line2.mp3",
+    "儿童相见不相识": "./poems/huixiangoushu/voice/line3.mp3",
+    "笑问客从何处来": "./poems/huixiangoushu/voice/line4.mp3",
+    "少小离家老大回。从小离开家乡的人，等到白发苍苍，才拄着杖走回村口。": "./poems/huixiangoushu/voice/act1.mp3",
+    "乡音无改鬓毛衰。老人说话还是家乡的口音，两鬓的头发却已经稀疏花白。": "./poems/huixiangoushu/voice/act2.mp3",
+    "儿童相见不相识。几个小孩子跑过来又停住，他们见到了老人，却都不认得他。": "./poems/huixiangoushu/voice/act3.mp3",
+    "笑问客从何处来。孩子笑着问他，客人，您从哪里来呀？老人回到了家乡，却被当成了客人。": "./poems/huixiangoushu/voice/act4.mp3",
+    "眼前的村口熟悉，他朝村里慢慢走来，已经是位老人了。": "./poems/huixiangoushu/voice/tour1.mp3",
+    "老人摸摸鬓边。岁月改变了他的模样，家乡话还跟当年一样。": "./poems/huixiangoushu/voice/tour2.mp3",
+    "孩子和老人面对面，还是要歪头打量。孩子们出生时，老人早已离开家乡。": "./poems/huixiangoushu/voice/tour3.mp3",
+    "孩子好奇地问，老人有些感慨。家乡还是那个村子，这里的孩子却已经不认识他。": "./poems/huixiangoushu/voice/tour4.mp3"
+  }
+}

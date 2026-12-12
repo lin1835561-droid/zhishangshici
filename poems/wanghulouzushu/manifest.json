@@ -1,0 +1,33 @@
+{
+  "id": "wanghulouzushu",
+  "title": "六月二十七日望湖楼醉书",
+  "author": "苏轼",
+  "seal": "苏",
+  "grade": "六年级上",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/wanghulouzushu/assets/base.webp",
+    "mid": "./poems/wanghulouzushu/assets/mid.webp",
+    "cloud": "./poems/wanghulouzushu/assets/cloud.webp",
+    "boat": "./poems/wanghulouzushu/assets/boat.webp",
+    "splash": "./poems/wanghulouzushu/assets/splash.webp",
+    "haze": "./poems/wanghulouzushu/assets/haze.webp",
+    "ripple": "./poems/wanghulouzushu/assets/ripple.webp",
+    "clear": "./poems/wanghulouzushu/assets/clear.webp"
+  },
+  "voices": {
+    "六月二十七日望湖楼醉书。苏轼。": "./poems/wanghulouzushu/voice/title.mp3",
+    "黑云翻墨未遮山": "./poems/wanghulouzushu/voice/line1.mp3",
+    "白雨跳珠乱入船": "./poems/wanghulouzushu/voice/line2.mp3",
+    "卷地风来忽吹散": "./poems/wanghulouzushu/voice/line3.mp3",
+    "望湖楼下水如天": "./poems/wanghulouzushu/voice/line4.mp3",
+    "黑云翻墨未遮山。黑云像翻倒的墨汁一样滚过来，还没有把远山全遮住。": "./poems/wanghulouzushu/voice/act1.mp3",
+    "白雨跳珠乱入船。白亮的雨点急急落进船里，在船板上蹦起一串水珠。": "./poems/wanghulouzushu/voice/act2.mp3",
+    "卷地风来忽吹散。一阵大风贴地扫过，很快就把乌云和雨幕吹散了。": "./poems/wanghulouzushu/voice/act3.mp3",
+    "望湖楼下水如天。雨停了，望湖楼下，西湖映着天光，远远看去水天相连。": "./poems/wanghulouzushu/voice/act4.mp3",
+    "注意留在云边的山头，云正卷过来，骤雨马上就到。": "./poems/wanghulouzushu/voice/tour1.mp3",
+    "看雨落下和水珠弹起。跳珠说的是雨点撞上船板的样子。": "./poems/wanghulouzushu/voice/tour2.mp3",
+    "草叶猛地倒向一边，接着乌云急急退开。夏日骤雨来得急，去得也快。": "./poems/wanghulouzushu/voice/tour3.mp3",
+    "楼还在原处，湖平得能照见天空。对比刚才乱跳的雨珠，眼前忽然静下来。": "./poems/wanghulouzushu/voice/tour4.mp3"
+  }
+}

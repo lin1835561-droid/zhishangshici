@@ -1,0 +1,33 @@
+{
+  "id": "sujiandejiang",
+  "title": "宿建德江",
+  "author": "孟浩然",
+  "seal": "孟",
+  "grade": "六年级上",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/sujiandejiang/assets/base.webp",
+    "mid": "./poems/sujiandejiang/assets/mid.webp",
+    "boat": "./poems/sujiandejiang/assets/boat.webp",
+    "sad": "./poems/sujiandejiang/assets/sad.webp",
+    "pointing": "./poems/sujiandejiang/assets/pointing.webp",
+    "mist": "./poems/sujiandejiang/assets/mist.webp",
+    "moon": "./poems/sujiandejiang/assets/moon.webp",
+    "rope": "./poems/sujiandejiang/assets/rope.webp"
+  },
+  "voices": {
+    "宿建德江。孟浩然。": "./poems/sujiandejiang/voice/title.mp3",
+    "移舟泊烟渚": "./poems/sujiandejiang/voice/line1.mp3",
+    "日暮客愁新": "./poems/sujiandejiang/voice/line2.mp3",
+    "野旷天低树": "./poems/sujiandejiang/voice/line3.mp3",
+    "江清月近人": "./poems/sujiandejiang/voice/line4.mp3",
+    "移舟泊烟渚。小船慢慢靠向烟雾笼罩的江中沙洲，到了岸边停下来。": "./poems/sujiandejiang/voice/act1.mp3",
+    "日暮客愁新。太阳下山了，独坐船头的旅人，又添了思念家乡的愁绪。": "./poems/sujiandejiang/voice/act2.mp3",
+    "野旷天低树。远处的野地空旷，天边看起来比远处的树梢还低。": "./poems/sujiandejiang/voice/act3.mp3",
+    "江清月近人。江水清清，映出一轮月亮。月影在船边，好像离人很近。": "./poems/sujiandejiang/voice/act4.mp3",
+    "渚是水中的小块陆地。傍晚薄雾弥漫，小船在这里过夜。": "./poems/sujiandejiang/voice/tour1.mp3",
+    "天色一点点暗下去。船停了，旅人望着暮色，想起了家。": "./poems/sujiandejiang/voice/tour2.mp3",
+    "把目光放到最远的一排小树。地势平旷，所以天看起来格外低。": "./poems/sujiandejiang/voice/tour3.mp3",
+    "船边近的是水里的倒影。空旷的江上，仿佛只有这一轮明月还陪着旅人。": "./poems/sujiandejiang/voice/tour4.mp3"
+  }
+}

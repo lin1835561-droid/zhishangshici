@@ -1,0 +1,42 @@
+{
+  "id": "shuhuyinxianshengbi",
+  "title": "书湖阴先生壁",
+  "author": "王安石",
+  "seal": "王",
+  "grade": "六年级上",
+  "gradeNum": 6,
+  "assets": {
+    "hcourt_distance": "./poems/shuhuyinxianshengbi/assets/rebuild/hcourt_distance.webp",
+    "hcourt_terrain": "./poems/shuhuyinxianshengbi/assets/rebuild/hcourt_terrain.webp",
+    "hcourt_near": "./poems/shuhuyinxianshengbi/assets/rebuild/hcourt_near.webp",
+    "hbeds_distance": "./poems/shuhuyinxianshengbi/assets/rebuild/hbeds_distance.webp",
+    "hbeds_terrain": "./poems/shuhuyinxianshengbi/assets/rebuild/hbeds_terrain.webp",
+    "hbeds_near": "./poems/shuhuyinxianshengbi/assets/rebuild/hbeds_near.webp",
+    "hwater_distance": "./poems/shuhuyinxianshengbi/assets/rebuild/hwater_distance.webp",
+    "hwater_terrain": "./poems/shuhuyinxianshengbi/assets/rebuild/hwater_terrain.webp",
+    "hwater_near": "./poems/shuhuyinxianshengbi/assets/rebuild/hwater_near.webp",
+    "hmtn_distance": "./poems/shuhuyinxianshengbi/assets/rebuild/hmtn_distance.webp",
+    "hmtn_terrain": "./poems/shuhuyinxianshengbi/assets/rebuild/hmtn_terrain.webp",
+    "hmtn_near": "./poems/shuhuyinxianshengbi/assets/rebuild/hmtn_near.webp",
+    "hframe_frame": "./poems/shuhuyinxianshengbi/assets/rebuild/hframe_frame.webp",
+    "h_sweeper": "./poems/shuhuyinxianshengbi/assets/rebuild/h_sweeper.webp",
+    "h_gardener": "./poems/shuhuyinxianshengbi/assets/rebuild/h_gardener.webp",
+    "h_door_left": "./poems/shuhuyinxianshengbi/assets/rebuild/h_door_left.webp",
+    "h_door_right": "./poems/shuhuyinxianshengbi/assets/rebuild/h_door_right.webp"
+  },
+  "voices": {
+    "书湖阴先生壁。王安石。": "./poems/shuhuyinxianshengbi/voice/title.mp3",
+    "茅檐长扫净无苔": "./poems/shuhuyinxianshengbi/voice/line1.mp3",
+    "花木成畦手自栽": "./poems/shuhuyinxianshengbi/voice/line2.mp3",
+    "一水护田将绿绕": "./poems/shuhuyinxianshengbi/voice/line3.mp3",
+    "两山排闼送青来": "./poems/shuhuyinxianshengbi/voice/line4.mp3",
+    "茅檐长扫净无苔。主人沿茅草屋檐下扫过去，地上的石板很洁净，看不到青苔。": "./poems/shuhuyinxianshengbi/voice/act1.mp3",
+    "花木成畦手自栽。院里一道道种花的土畦边留着窄路，主人把幼苗亲手种进土里。": "./poems/shuhuyinxianshengbi/voice/act2.mp3",
+    "一水护田将绿绕。溪水从田旁弯过去，又绕到绿田的另一侧。诗人觉得它好像在照看庄稼。": "./poems/shuhuyinxianshengbi/voice/act3.mp3",
+    "两山排闼送青来。木门左右两扇缓缓推开，两座青山一左一右出现在门外。迎面的绿意，仿佛是山来推门送来的。": "./poems/shuhuyinxianshengbi/voice/act4.mp3",
+    "看扫帚的毛尖挨着石板。屋檐下常扫，院子才能一直这样干净。": "./poems/shuhuyinxianshengbi/voice/tour1.mp3",
+    "畦是分好的一长条地。主人蹲在可落脚的泥道旁，把花苗种在松土里。": "./poems/shuhuyinxianshengbi/voice/tour2.mp3",
+    "顺着一条溪水看。它从田的一边过来，再绕到另一边，像用手把绿田护在中间。": "./poems/shuhuyinxianshengbi/voice/tour3.mp3",
+    "排闼就是推门。两扇门先遮住远景，然后各自沿木轴转开，先看清门槛，再看见门外一近一远的两座青山。": "./poems/shuhuyinxianshengbi/voice/tour4.mp3"
+  }
+}
