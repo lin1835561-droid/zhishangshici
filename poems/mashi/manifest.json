@@ -1,0 +1,35 @@
+{
+  "id": "mashi",
+  "title": "马诗",
+  "author": "李贺",
+  "seal": "贺",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/mashi/assets/base.webp",
+    "mid": "./poems/mashi/assets/mid.webp",
+    "crescent": "./poems/mashi/assets/crescent.webp",
+    "horse": "./poems/mashi/assets/horse.webp",
+    "bridle": "./poems/mashi/assets/bridle.webp",
+    "dust": "./poems/mashi/assets/dust.webp",
+    "trail_stride_0": "./poems/mashi/assets/rebuild/trail_stride_0.webp",
+    "trail_stride_1": "./poems/mashi/assets/rebuild/trail_stride_1.webp",
+    "trail_stride_2": "./poems/mashi/assets/rebuild/trail_stride_2.webp",
+    "trail_stride_3": "./poems/mashi/assets/rebuild/trail_stride_3.webp"
+  },
+  "voices": {
+    "马诗。李贺。": "./poems/mashi/voice/title.mp3",
+    "大漠沙如雪": "./poems/mashi/voice/line1.mp3",
+    "燕山月似钩": "./poems/mashi/voice/line2.mp3",
+    "何当金络脑": "./poems/mashi/voice/line3.mp3",
+    "快走踏清秋": "./poems/mashi/voice/line4.mp3",
+    "大漠沙如雪。夜色里，月光照亮大片大漠，沙地白得像雪。": "./poems/mashi/voice/act1.mp3",
+    "燕山月似钩。燕山上空的弯月，像一把弯弯的吴钩。吴钩是古代带弧形刀刃的兵器，让人想到边塞和战场。": "./poems/mashi/voice/act2.mp3",
+    "何当金络脑。骏马什么时候才能戴上金饰的笼头，让人骑着它去驰骋？李贺借骏马写自己，盼着有人赏识，能施展本领。": "./poems/mashi/voice/act3.mp3",
+    "快走踏清秋。骏马多想迎着秋风在沙地上飞奔。李贺借马说出自己的志向，盼着有一天能施展才干、建功立业。": "./poems/mashi/voice/act4.mp3",
+    "夜色里，月光照亮大片大漠，沙地白得像雪。脚下仍然是细细的沙。": "./poems/mashi/voice/tour1.mp3",
+    "吴钩是古代的一种弯刀。诗人把月牙比作吴钩，月色里便有了边塞征战的气息。": "./poems/mashi/voice/tour2.mp3",
+    "金络脑是带金饰的马笼头。骏马等着被选中，李贺也盼着得到机会，施展自己的本领。": "./poems/mashi/voice/tour3.mp3",
+    "马在清秋的大漠上跑得飞快。李贺借它说自己的愿望，盼能得到机会，到广阔的天地里施展本领。": "./poems/mashi/voice/tour4.mp3"
+  }
+}

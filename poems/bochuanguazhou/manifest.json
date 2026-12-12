@@ -1,0 +1,39 @@
+{
+  "id": "bochuanguazhou",
+  "title": "泊船瓜洲",
+  "author": "王安石",
+  "seal": "王",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "bwide_distance": "./poems/bochuanguazhou/assets/rebuild/bwide_distance.webp",
+    "bwide_terrain": "./poems/bochuanguazhou/assets/rebuild/bwide_terrain.webp",
+    "bwide_near": "./poems/bochuanguazhou/assets/rebuild/bwide_near.webp",
+    "bnight_distance": "./poems/bochuanguazhou/assets/rebuild/bnight_distance.webp",
+    "bnight_terrain": "./poems/bochuanguazhou/assets/rebuild/bnight_terrain.webp",
+    "bnight_near": "./poems/bochuanguazhou/assets/rebuild/bnight_near.webp",
+    "bfar_distance": "./poems/bochuanguazhou/assets/rebuild/bfar_distance.webp",
+    "bfar_terrain": "./poems/bochuanguazhou/assets/rebuild/bfar_terrain.webp",
+    "bfar_near": "./poems/bochuanguazhou/assets/rebuild/bfar_near.webp",
+    "bgreen_distance": "./poems/bochuanguazhou/assets/rebuild/bgreen_distance.webp",
+    "bgreen_terrain": "./poems/bochuanguazhou/assets/rebuild/bgreen_terrain.webp",
+    "bgreen_near": "./poems/bochuanguazhou/assets/rebuild/bgreen_near.webp",
+    "b_boat": "./poems/bochuanguazhou/assets/rebuild/b_boat.webp",
+    "b_wang": "./poems/bochuanguazhou/assets/rebuild/b_wang.webp"
+  },
+  "voices": {
+    "泊船瓜洲。王安石。": "./poems/bochuanguazhou/voice/title.mp3",
+    "京口瓜洲一水间": "./poems/bochuanguazhou/voice/line1.mp3",
+    "钟山只隔数重山": "./poems/bochuanguazhou/voice/line2.mp3",
+    "春风又绿江南岸": "./poems/bochuanguazhou/voice/line3.mp3",
+    "明月何时照我还": "./poems/bochuanguazhou/voice/line4.mp3",
+    "京口瓜洲一水间。船停在长江北岸的瓜洲，隔着一条江，对岸就是南岸的京口。": "./poems/bochuanguazhou/voice/act1.mp3",
+    "钟山只隔数重山。再往南边望去，一重重青山伸向远方，诗人想着山那头的钟山。": "./poems/bochuanguazhou/voice/act2.mp3",
+    "春风又绿江南岸。看江对面的南岸，春风一来，草木又长出了新绿。": "./poems/bochuanguazhou/voice/act3.mp3",
+    "明月何时照我还。夜里，诗人站在瓜洲的船头，望着月下的江南，盼着有一天能回家。": "./poems/bochuanguazhou/voice/act4.mp3",
+    "这条江把瓜洲和京口隔开。船靠北岸停稳，对岸的京口在江南。": "./poems/bochuanguazhou/voice/tour1.mp3",
+    "数重山就是一层又一层的山。钟山在对岸的方向，诗人想到的是那边的家。": "./poems/bochuanguazhou/voice/tour2.mp3",
+    "从水面往上看，泛绿的是对岸的江南。又字还写出春风每年来、草木年年绿。": "./poems/bochuanguazhou/voice/tour3.mp3",
+    "船仍停在瓜洲，诗人站在船头朝江南远望。还在这里读环，意思是回去。": "./poems/bochuanguazhou/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "youyuanbuzhi",
+  "title": "游园不值",
+  "author": "叶绍翁",
+  "seal": "叶",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "ygarden_distance": "./poems/youyuanbuzhi/assets/rebuild/ygarden_distance.webp",
+    "ygarden_terrain": "./poems/youyuanbuzhi/assets/rebuild/ygarden_terrain.webp",
+    "ygarden_near": "./poems/youyuanbuzhi/assets/rebuild/ygarden_near.webp",
+    "ywall_distance": "./poems/youyuanbuzhi/assets/rebuild/ywall_distance.webp",
+    "ywall_terrain": "./poems/youyuanbuzhi/assets/rebuild/ywall_terrain.webp",
+    "ywall_near": "./poems/youyuanbuzhi/assets/rebuild/ywall_near.webp",
+    "ypath_distance": "./poems/youyuanbuzhi/assets/rebuild/ypath_distance.webp",
+    "ypath_terrain": "./poems/youyuanbuzhi/assets/rebuild/ypath_terrain.webp",
+    "ypath_near": "./poems/youyuanbuzhi/assets/rebuild/ypath_near.webp",
+    "y_knock": "./poems/youyuanbuzhi/assets/rebuild/y_knock.webp",
+    "y_turn": "./poems/youyuanbuzhi/assets/rebuild/y_turn.webp",
+    "y_wait": "./poems/youyuanbuzhi/assets/rebuild/y_wait.webp"
+  },
+  "voices": {
+    "游园不值。叶绍翁。": "./poems/youyuanbuzhi/voice/title.mp3",
+    "应怜屐齿印苍苔": "./poems/youyuanbuzhi/voice/line1.mp3",
+    "小扣柴扉久不开": "./poems/youyuanbuzhi/voice/line2.mp3",
+    "春色满园关不住": "./poems/youyuanbuzhi/voice/line3.mp3",
+    "一枝红杏出墙来": "./poems/youyuanbuzhi/voice/line4.mp3",
+    "应怜屐齿印苍苔。诗人来到园门前，猜想园主大概爱惜青苔，怕客人的木屐踩出印子。": "./poems/youyuanbuzhi/voice/act1.mp3",
+    "小扣柴扉久不开。他轻轻敲了柴门，等了好一会儿，门还是没开。": "./poems/youyuanbuzhi/voice/act2.mp3",
+    "春色满园关不住。诗人正要转身离开，抬头看见墙里旺盛的春色。": "./poems/youyuanbuzhi/voice/act3.mp3",
+    "一枝红杏出墙来。一枝红杏从墙里长过墙头。门虽然关着，满园春色却藏不住。": "./poems/youyuanbuzhi/voice/act4.mp3",
+    "应是大概，怜是爱惜。诗人猜，园主或许怕木屐下面的齿踩坏了青苔。": "./poems/youyuanbuzhi/voice/tour1.mp3",
+    "柴扉就是用木枝做的门。他只是轻轻敲，站在门外等了一阵。": "./poems/youyuanbuzhi/voice/tour2.mp3",
+    "他仍在墙外的小路上。顺着他的目光向上看，春色先从墙头露出来。": "./poems/youyuanbuzhi/voice/tour3.mp3",
+    "沿着杏枝向里看。杏枝连着园里扎在泥土中的杏树，枝上开着红花，越过墙头让外面的人看见。": "./poems/youyuanbuzhi/voice/tour4.mp3"
+  }
+}

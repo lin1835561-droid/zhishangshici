@@ -1,0 +1,35 @@
+{
+  "id": "jiangshangyuzhe",
+  "title": "江上渔者",
+  "author": "范仲淹",
+  "seal": "范",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "jmeal_distance": "./poems/jiangshangyuzhe/assets/rebuild/jmeal_distance.webp",
+    "jmeal_terrain": "./poems/jiangshangyuzhe/assets/rebuild/jmeal_terrain.webp",
+    "jmeal_near": "./poems/jiangshangyuzhe/assets/rebuild/jmeal_near.webp",
+    "jstreet_distance": "./poems/jiangshangyuzhe/assets/rebuild/jstreet_distance.webp",
+    "jstreet_terrain": "./poems/jiangshangyuzhe/assets/rebuild/jstreet_terrain.webp",
+    "jstreet_near": "./poems/jiangshangyuzhe/assets/rebuild/jstreet_near.webp",
+    "jstorm_distance": "./poems/jiangshangyuzhe/assets/rebuild/jstorm_distance.webp",
+    "jstorm_terrain": "./poems/jiangshangyuzhe/assets/rebuild/jstorm_terrain.webp",
+    "jstorm_near": "./poems/jiangshangyuzhe/assets/rebuild/jstorm_near.webp",
+    "j_skiff": "./poems/jiangshangyuzhe/assets/rebuild/j_skiff.webp"
+  },
+  "voices": {
+    "江上渔者。范仲淹。": "./poems/jiangshangyuzhe/voice/title.mp3",
+    "江上往来人": "./poems/jiangshangyuzhe/voice/line1.mp3",
+    "但爱鲈鱼美": "./poems/jiangshangyuzhe/voice/line2.mp3",
+    "君看一叶舟": "./poems/jiangshangyuzhe/voice/line3.mp3",
+    "出没风波里": "./poems/jiangshangyuzhe/voice/line4.mp3",
+    "江上往来人。沿江街上来往的人很多，酒楼朝着江开窗。": "./poems/jiangshangyuzhe/voice/act1.mp3",
+    "但爱鲈鱼美。酒楼里的客人坐在桌边尝鲈鱼，觉得味道鲜美。": "./poems/jiangshangyuzhe/voice/act2.mp3",
+    "君看一叶舟。请往江上看，那么大的江面上只有一只小小的渔船。": "./poems/jiangshangyuzhe/voice/act3.mp3",
+    "出没风波里。浪头一来，小船被挡住了，下一刻又从浪里露出来。端上桌的鱼，是渔人冒险捕来的。": "./poems/jiangshangyuzhe/voice/act4.mp3",
+    "先看岸上来往的人，脚下是石路。顺着街看见酒楼，再看窗外那条江。": "./poems/jiangshangyuzhe/voice/tour1.mp3",
+    "鲈鱼在桌上，食客在酒楼内坐着。就这一口鲜，渔人要在风浪里费不少力气。": "./poems/jiangshangyuzhe/voice/tour2.mp3",
+    "一叶舟把小船比成漂在江上的一片叶子。大江看起来越宽，小船就显得越小。": "./poems/jiangshangyuzhe/voice/tour3.mp3",
+    "盯住船下沿。近处浪头把小船和渔人遮住，浪低下去后，船又露出来。诗人把吃鱼和捕鱼摆在一起，叫人看到渔人的辛苦。": "./poems/jiangshangyuzhe/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "zaochunchengshuibuzhangshibayuanwai",
+  "title": "早春呈水部张十八员外",
+  "author": "韩愈",
+  "seal": "韩",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/zaochunchengshuibuzhangshibayuanwai/assets/base.webp",
+    "mid": "./poems/zaochunchengshuibuzhangshibayuanwai/assets/mid.webp",
+    "umbrella": "./poems/zaochunchengshuibuzhangshibayuanwai/assets/umbrella.webp",
+    "grass": "./poems/zaochunchengshuibuzhangshibayuanwai/assets/grass.webp",
+    "paving": "./poems/zaochunchengshuibuzhangshibayuanwai/assets/paving.webp",
+    "welcome": "./poems/zaochunchengshuibuzhangshibayuanwai/assets/welcome.webp",
+    "haze": "./poems/zaochunchengshuibuzhangshibayuanwai/assets/haze.webp"
+  },
+  "voices": {
+    "早春呈水部张十八员外。韩愈。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/title.mp3",
+    "天街小雨润如酥": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/line1.mp3",
+    "草色遥看近却无": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/line2.mp3",
+    "最是一年春好处": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/line3.mp3",
+    "绝胜烟柳满皇都": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/line4.mp3",
+    "天街小雨润如酥。京城大街上飘着小雨，石板像有一层润润的光。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/act1.mp3",
+    "草色遥看近却无。远看草地，好像有一层浅绿。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/act2.mp3",
+    "最是一年春好处。诗人喜欢的就是这刚刚出现的一点春意。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/act3.mp3",
+    "绝胜烟柳满皇都。满城柳树长盛也美，诗人更喜欢早春的细雨和若有若无的新草色。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/act4.mp3",
+    "京城大街上飘着小雨，石板像有一层润润的光。酥用来形容细雨的温润。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/tour1.mp3",
+    "远看草地，好像有一层浅绿。走近才看清，是几茎刚长出来的嫩芽，稀稀落落。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/tour2.mp3",
+    "诗人喜欢的就是这刚刚出现的一点春意。小雨、浅草，都带着万物将长的新鲜。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/tour3.mp3",
+    "浅春胜过满城绿。满城柳树长盛也美，诗人更喜欢早春的细雨和若有若无的新草色。": "./poems/zaochunchengshuibuzhangshibayuanwai/voice/tour4.mp3"
+  }
+}

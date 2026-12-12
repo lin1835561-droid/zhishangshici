@@ -1,0 +1,43 @@
+{
+  "id": "huanxisha_qingquansi",
+  "title": "浣溪沙（游蕲水清泉寺）",
+  "author": "苏轼",
+  "seal": "苏",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "qout_distance": "./poems/huanxisha_qingquansi/assets/rebuild/qout_distance.webp",
+    "qout_terrain": "./poems/huanxisha_qingquansi/assets/rebuild/qout_terrain.webp",
+    "qout_near": "./poems/huanxisha_qingquansi/assets/rebuild/qout_near.webp",
+    "qrain_distance": "./poems/huanxisha_qingquansi/assets/rebuild/qrain_distance.webp",
+    "qrain_terrain": "./poems/huanxisha_qingquansi/assets/rebuild/qrain_terrain.webp",
+    "qrain_near": "./poems/huanxisha_qingquansi/assets/rebuild/qrain_near.webp",
+    "qlan_distance": "./poems/huanxisha_qingquansi/assets/rebuild/qlan_distance.webp",
+    "qlan_terrain": "./poems/huanxisha_qingquansi/assets/rebuild/qlan_terrain.webp",
+    "qlan_near": "./poems/huanxisha_qingquansi/assets/rebuild/qlan_near.webp",
+    "q_sushi": "./poems/huanxisha_qingquansi/assets/rebuild/q_sushi.webp",
+    "q_cuckoo": "./poems/huanxisha_qingquansi/assets/rebuild/q_cuckoo.webp"
+  },
+  "voices": {
+    "浣溪沙（游蕲水清泉寺）。苏轼。": "./poems/huanxisha_qingquansi/voice/title.mp3",
+    "游蕲水清泉寺": "./poems/huanxisha_qingquansi/voice/line1.mp3",
+    "寺临兰溪": "./poems/huanxisha_qingquansi/voice/line2.mp3",
+    "溪水西流": "./poems/huanxisha_qingquansi/voice/line3.mp3",
+    "山下兰芽短浸溪": "./poems/huanxisha_qingquansi/voice/line4.mp3",
+    "松间沙路净无泥": "./poems/huanxisha_qingquansi/voice/line5.mp3",
+    "萧萧暮雨子规啼": "./poems/huanxisha_qingquansi/voice/line6.mp3",
+    "谁道人生无再少": "./poems/huanxisha_qingquansi/voice/line7.mp3",
+    "门前流水尚能西": "./poems/huanxisha_qingquansi/voice/line8.mp3",
+    "休将白发唱黄鸡": "./poems/huanxisha_qingquansi/voice/line9.mp3",
+    "苏轼游蕲水清泉寺。寺旁就是兰溪。看水从右边东面的浅滩来，沿溪流向左边的西面。": "./poems/huanxisha_qingquansi/voice/act1.mp3",
+    "山下兰芽短浸溪。短短的兰芽长在浅溪石缝里，清水在细叶旁流过。": "./poems/huanxisha_qingquansi/voice/act2.mp3",
+    "松间沙路净无泥，萧萧暮雨子规啼。傍晚细雨落进松林，沙路依旧干净，林间传来杜鹃的叫声。": "./poems/huanxisha_qingquansi/voice/act3.mp3",
+    "谁道人生无再少？门前流水尚能西！苏轼站在岸上看，眼前的溪水还能向西流。": "./poems/huanxisha_qingquansi/voice/act4.mp3",
+    "休将白发唱黄鸡。苏轼看到西流的溪水，想到人上了年纪也可以有年轻时的精神。": "./poems/huanxisha_qingquansi/voice/act5.mp3",
+    "从清泉寺门前找溪流。东边的水过了浅石滩，顺着溪道向西流。": "./poems/huanxisha_qingquansi/voice/tour1.mp3",
+    "浸是泡在水里。看着水绕过兰芽，兰芽的根就在浅水下的石缝。": "./poems/huanxisha_qingquansi/voice/tour2.mp3",
+    "松林里铺的是沙路，雨后依旧洁净。子规就是杜鹃，傍晚松间传来它的声音。": "./poems/huanxisha_qingquansi/voice/tour3.mp3",
+    "苏轼立在干的石岸，向西流方向看。常见的是水向东流，偏在这里遇上西流，他由此想到人也可重新振作。": "./poems/huanxisha_qingquansi/voice/tour4.mp3",
+    "白发说的是年纪渐长。苏轼劝人别因为年华走了就只剩叹息，有白发也可以过得有精神。": "./poems/huanxisha_qingquansi/voice/tour5.mp3"
+  }
+}

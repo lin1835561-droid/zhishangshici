@@ -1,0 +1,35 @@
+{
+  "id": "zhushi",
+  "title": "竹石",
+  "author": "郑燮",
+  "seal": "郑",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "zwide_distance": "./poems/zhushi/assets/rebuild/zwide_distance.webp",
+    "zwide_terrain": "./poems/zhushi/assets/rebuild/zwide_terrain.webp",
+    "zwide_near": "./poems/zhushi/assets/rebuild/zwide_near.webp",
+    "zclose_distance": "./poems/zhushi/assets/rebuild/zclose_distance.webp",
+    "zclose_terrain": "./poems/zhushi/assets/rebuild/zclose_terrain.webp",
+    "zclose_near": "./poems/zhushi/assets/rebuild/zclose_near.webp",
+    "zstorm_distance": "./poems/zhushi/assets/rebuild/zstorm_distance.webp",
+    "zstorm_terrain": "./poems/zhushi/assets/rebuild/zstorm_terrain.webp",
+    "zstorm_near": "./poems/zhushi/assets/rebuild/zstorm_near.webp",
+    "z_bamboo": "./poems/zhushi/assets/rebuild/z_bamboo.webp"
+  },
+  "voices": {
+    "竹石。郑燮。": "./poems/zhushi/voice/title.mp3",
+    "咬定青山不放松": "./poems/zhushi/voice/line1.mp3",
+    "立根原在破岩中": "./poems/zhushi/voice/line2.mp3",
+    "千磨万击还坚劲": "./poems/zhushi/voice/line3.mp3",
+    "任尔东西南北风": "./poems/zhushi/voice/line4.mp3",
+    "咬定青山不放松。青山的陡壁上，一丛竹子从石头当中挺起来，稳稳站住。": "./poems/zhushi/voice/act1.mp3",
+    "立根原在破岩中。靠近看，竹竿从裂开的石缝里长出来，根深藏在缝隙里。": "./poems/zhushi/voice/act2.mp3",
+    "千磨万击还坚劲。大风带着雨打来，竹竿弯了一下。风过去，它又挺了起来。": "./poems/zhushi/voice/act3.mp3",
+    "任尔东西南北风。风从不同方向吹来，竹子依然扎在岩缝里。郑燮借竹子写人经得起磨难的骨气。": "./poems/zhushi/voice/act4.mp3",
+    "先看山势，再找崖上站稳的竹子。咬定写的就是它扎得牢，像咬住青山一样。": "./poems/zhushi/voice/tour1.mp3",
+    "破岩是裂开的岩石。眼睛沿竹竿往下看，竹子的根是在石头缝里。": "./poems/zhushi/voice/tour2.mp3",
+    "风过了，枝干回到原来的位置。千磨万击写的是一再受磨难，竹子还是坚韧有劲。": "./poems/zhushi/voice/tour3.mp3",
+    "风的方向换了，竹竿的弯曲也跟着换，根底依旧稳着。诗人用竹立志，写人遇到压力也不放弃自己的坚持。": "./poems/zhushi/voice/tour4.mp3"
+  }
+}

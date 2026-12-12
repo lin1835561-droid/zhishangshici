@@ -1,0 +1,33 @@
+{
+  "id": "songyuanershianxi",
+  "title": "送元二使安西",
+  "author": "王维",
+  "seal": "维",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "yangguan_ridge": "./poems/songyuanershianxi/assets/yangguan_ridge.webp",
+    "yangguan": "./poems/songyuanershianxi/assets/yangguan.webp",
+    "base": "./poems/songyuanershianxi/assets/base.webp",
+    "mid": "./poems/songyuanershianxi/assets/mid.webp",
+    "toast": "./poems/songyuanershianxi/assets/toast.webp",
+    "stay": "./poems/songyuanershianxi/assets/stay.webp",
+    "rider": "./poems/songyuanershianxi/assets/rider.webp",
+    "mist": "./poems/songyuanershianxi/assets/mist.webp"
+  },
+  "voices": {
+    "送元二使安西。王维。": "./poems/songyuanershianxi/voice/title.mp3",
+    "渭城朝雨浥轻尘": "./poems/songyuanershianxi/voice/line1.mp3",
+    "客舍青青柳色新": "./poems/songyuanershianxi/voice/line2.mp3",
+    "劝君更尽一杯酒": "./poems/songyuanershianxi/voice/line3.mp3",
+    "西出阳关无故人": "./poems/songyuanershianxi/voice/line4.mp3",
+    "渭城朝雨浥轻尘。渭城下了早雨，细雨润湿轻尘，路面透着清亮的湿光。": "./poems/songyuanershianxi/voice/act1.mp3",
+    "客舍青青柳色新。旅店墙外，柳叶被雨洗得青绿。": "./poems/songyuanershianxi/voice/act2.mp3",
+    "劝君更尽一杯酒。王维捧杯劝朋友再喝一杯。": "./poems/songyuanershianxi/voice/act3.mp3",
+    "西出阳关无故人。友人向西渐远，王维留在原地目送。": "./poems/songyuanershianxi/voice/act4.mp3",
+    "朝雨洗路尘。渭城下了早雨，细雨润湿轻尘，路面透着清亮的湿光。": "./poems/songyuanershianxi/voice/tour1.mp3",
+    "旅店墙外，柳叶被雨洗得青绿。友人将从这间客舍启程。": "./poems/songyuanershianxi/voice/tour2.mp3",
+    "王维捧杯劝朋友再喝一杯。临别时还能多留一会儿，多说一句。": "./poems/songyuanershianxi/voice/tour3.mp3",
+    "友人向西渐远，王维留在原地目送。出了阳关，旅途中就很难再碰见老朋友了。": "./poems/songyuanershianxi/voice/tour4.mp3"
+  }
+}

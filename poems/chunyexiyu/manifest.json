@@ -1,0 +1,35 @@
+{
+  "id": "chunyexiyu",
+  "title": "春夜喜雨",
+  "author": "杜甫",
+  "seal": "杜",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "pdawn_distance": "./poems/chunyexiyu/assets/rebuild/pdawn_distance.webp",
+    "pdawn_terrain": "./poems/chunyexiyu/assets/rebuild/pdawn_terrain.webp",
+    "pdawn_near": "./poems/chunyexiyu/assets/rebuild/pdawn_near.webp",
+    "pnight_distance": "./poems/chunyexiyu/assets/rebuild/pnight_distance.webp",
+    "pnight_terrain": "./poems/chunyexiyu/assets/rebuild/pnight_terrain.webp",
+    "pnight_near": "./poems/chunyexiyu/assets/rebuild/pnight_near.webp"
+  },
+  "voices": {
+    "春夜喜雨。杜甫。": "./poems/chunyexiyu/voice/title.mp3",
+    "好雨知时节": "./poems/chunyexiyu/voice/line1.mp3",
+    "当春乃发生": "./poems/chunyexiyu/voice/line2.mp3",
+    "随风潜入夜": "./poems/chunyexiyu/voice/line3.mp3",
+    "润物细无声": "./poems/chunyexiyu/voice/line4.mp3",
+    "野径云俱黑": "./poems/chunyexiyu/voice/line5.mp3",
+    "江船火独明": "./poems/chunyexiyu/voice/line6.mp3",
+    "晓看红湿处": "./poems/chunyexiyu/voice/line7.mp3",
+    "花重锦官城": "./poems/chunyexiyu/voice/line8.mp3",
+    "好雨知时节，当春乃发生。春天庄稼和花木需要水，雨就在这个时候来了。": "./poems/chunyexiyu/voice/act1.mp3",
+    "随风潜入夜，润物细无声。雨跟着风在夜里轻轻落下，把叶子和泥土润湿。": "./poems/chunyexiyu/voice/act2.mp3",
+    "野径云俱黑，江船火独明。云把郊外小路盖得黑沉沉，江里只有一只船的灯火亮着。": "./poems/chunyexiyu/voice/act3.mp3",
+    "晓看红湿处，花重锦官城。天亮走到成都城里，看见红花还挂着水，湿重的花枝向下压。": "./poems/chunyexiyu/voice/act4.mp3",
+    "这是春雨刚开始落下的夜晚。土和叶都是活的，雨水慢慢润进去。": "./poems/chunyexiyu/voice/tour1.mp3",
+    "看夜色下细雨落在哪里。雨沿着正在生长的枝叶和田园落，轻轻的几乎听不到。": "./poems/chunyexiyu/voice/tour2.mp3",
+    "从黑沉沉的田野看向江面，留意远处船上的一点灯火。": "./poems/chunyexiyu/voice/tour3.mp3",
+    "天亮了，目光换到城里。清早的红花带着一夜的雨水，连着它们原来长着的树枝和泥土。": "./poems/chunyexiyu/voice/tour4.mp3"
+  }
+}

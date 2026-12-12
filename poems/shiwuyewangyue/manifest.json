@@ -1,0 +1,32 @@
+{
+  "id": "shiwuyewangyue",
+  "title": "十五夜望月",
+  "author": "王建",
+  "seal": "王",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/shiwuyewangyue/assets/base.webp",
+    "mid": "./poems/shiwuyewangyue/assets/mid.webp",
+    "crow": "./poems/shiwuyewangyue/assets/crow.webp",
+    "wing": "./poems/shiwuyewangyue/assets/wing.webp",
+    "moon": "./poems/shiwuyewangyue/assets/moon.webp",
+    "watchers": "./poems/shiwuyewangyue/assets/watchers.webp",
+    "dew": "./poems/shiwuyewangyue/assets/dew.webp"
+  },
+  "voices": {
+    "十五夜望月。王建。": "./poems/shiwuyewangyue/voice/title.mp3",
+    "中庭地白树栖鸦": "./poems/shiwuyewangyue/voice/line1.mp3",
+    "冷露无声湿桂花": "./poems/shiwuyewangyue/voice/line2.mp3",
+    "今夜月明人尽望": "./poems/shiwuyewangyue/voice/line3.mp3",
+    "不知秋思落谁家": "./poems/shiwuyewangyue/voice/line4.mp3",
+    "中庭地白树栖鸦。月光洒在院子里，地面看上去一片白。": "./poems/shiwuyewangyue/voice/act1.mp3",
+    "冷露无声湿桂花。冷冷的秋露悄悄结在桂花上，把细小的花瓣润湿了。": "./poems/shiwuyewangyue/voice/act2.mp3",
+    "今夜月明人尽望。中秋夜，这一家在看明月，附近别的人家也在抬头。": "./poems/shiwuyewangyue/voice/act3.mp3",
+    "不知秋思落谁家。望月时，心里会想起远方的人。": "./poems/shiwuyewangyue/voice/act4.mp3",
+    "月光洒在院子里，地面看上去一片白。枝上的乌鸦已经安静歇下。": "./poems/shiwuyewangyue/voice/tour1.mp3",
+    "冷露湿桂花。冷冷的秋露悄悄结在桂花上，把细小的花瓣润湿了。": "./poems/shiwuyewangyue/voice/tour2.mp3",
+    "中秋夜，这一家在看明月，附近别的人家也在抬头。同一轮月亮，照着相隔很远的人。": "./poems/shiwuyewangyue/voice/tour3.mp3",
+    "望月时，心里会想起远方的人。诗人把这种心事写成像月光一样，轻轻落到某处。": "./poems/shiwuyewangyue/voice/tour4.mp3"
+  }
+}

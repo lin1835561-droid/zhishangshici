@@ -1,0 +1,40 @@
+{
+  "id": "tiaotiaoqianniuxing",
+  "title": "迢迢牵牛星",
+  "author": "佚名",
+  "seal": "汉",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/tiaotiaoqianniuxing/assets/base.webp",
+    "mid": "./poems/tiaotiaoqianniuxing/assets/mid.webp",
+    "loom": "./poems/tiaotiaoqianniuxing/assets/loom.webp",
+    "weep": "./poems/tiaotiaoqianniuxing/assets/weep.webp",
+    "herder": "./poems/tiaotiaoqianniuxing/assets/herder.webp",
+    "weaver": "./poems/tiaotiaoqianniuxing/assets/weaver.webp",
+    "shuttle": "./poems/tiaotiaoqianniuxing/assets/shuttle.webp"
+  },
+  "voices": {
+    "迢迢牵牛星。佚名。": "./poems/tiaotiaoqianniuxing/voice/title.mp3",
+    "迢迢牵牛星": "./poems/tiaotiaoqianniuxing/voice/line1.mp3",
+    "皎皎河汉女": "./poems/tiaotiaoqianniuxing/voice/line2.mp3",
+    "纤纤擢素手": "./poems/tiaotiaoqianniuxing/voice/line3.mp3",
+    "札札弄机杼": "./poems/tiaotiaoqianniuxing/voice/line4.mp3",
+    "终日不成章": "./poems/tiaotiaoqianniuxing/voice/line5.mp3",
+    "泣涕零如雨": "./poems/tiaotiaoqianniuxing/voice/line6.mp3",
+    "河汉清且浅": "./poems/tiaotiaoqianniuxing/voice/line7.mp3",
+    "相去复几许": "./poems/tiaotiaoqianniuxing/voice/line8.mp3",
+    "盈盈一水间": "./poems/tiaotiaoqianniuxing/voice/line9.mp3",
+    "脉脉不得语": "./poems/tiaotiaoqianniuxing/voice/line10.mp3",
+    "迢迢牵牛星，皎皎河汉女。牵牛星远远亮着，织女星在银河另一侧，皎洁明亮。": "./poems/tiaotiaoqianniuxing/voice/act1.mp3",
+    "纤纤擢素手，札札弄机杼。织女伸出白净的双手织布，梭子在木机间来来回回，发出札札声。": "./poems/tiaotiaoqianniuxing/voice/act2.mp3",
+    "终日不成章，泣涕零如雨。她一天都没能织成一匹布，停下来落泪。": "./poems/tiaotiaoqianniuxing/voice/act3.mp3",
+    "河汉清且浅，相去复几许。银河水清而浅，两岸看起来相隔不远。": "./poems/tiaotiaoqianniuxing/voice/act4.mp3",
+    "盈盈一水间，脉脉不得语。他们隔着一道盈盈的水，含情相望，想开口，却不能在一起说话。": "./poems/tiaotiaoqianniuxing/voice/act5.mp3",
+    "牵牛星远远亮着，织女星在银河另一侧，皎洁明亮。诗把星星写成传说里的两个人。": "./poems/tiaotiaoqianniuxing/voice/tour1.mp3",
+    "织女拨机梭。织女伸出白净的双手织布，梭子在木机间来来回回，发出札札声。": "./poems/tiaotiaoqianniuxing/voice/tour2.mp3",
+    "她一天都没能织成一匹布，停下来落泪。因为望着对岸的牵牛，心里实在想念。": "./poems/tiaotiaoqianniuxing/voice/tour3.mp3",
+    "银河水清而浅，两岸看起来相隔不远。偏偏这点水就阻住了两个人。": "./poems/tiaotiaoqianniuxing/voice/tour4.mp3",
+    "隔水说不出话。他们隔着一道盈盈的水，含情相望，想开口，却不能在一起说话。": "./poems/tiaotiaoqianniuxing/voice/tour5.mp3"
+  }
+}

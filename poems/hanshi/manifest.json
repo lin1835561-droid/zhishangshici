@@ -1,0 +1,31 @@
+{
+  "id": "hanshi",
+  "title": "寒食",
+  "author": "韩翃",
+  "seal": "翃",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "fpalace_distance": "./poems/hanshi/assets/rebuild/fpalace_distance.webp",
+    "fpalace_terrain": "./poems/hanshi/assets/rebuild/fpalace_terrain.webp",
+    "fpalace_near": "./poems/hanshi/assets/rebuild/fpalace_near.webp",
+    "fday_distance": "./poems/hanshi/assets/rebuild/fday_distance.webp",
+    "fday_terrain": "./poems/hanshi/assets/rebuild/fday_terrain.webp",
+    "fday_near": "./poems/hanshi/assets/rebuild/fday_near.webp"
+  },
+  "voices": {
+    "寒食。韩翃。": "./poems/hanshi/voice/title.mp3",
+    "春城无处不飞花": "./poems/hanshi/voice/line1.mp3",
+    "寒食东风御柳斜": "./poems/hanshi/voice/line2.mp3",
+    "日暮汉宫传蜡烛": "./poems/hanshi/voice/line3.mp3",
+    "轻烟散入五侯家": "./poems/hanshi/voice/line4.mp3",
+    "春城无处不飞花。寒食时的长安已经是春天，城里处处有花，花瓣随风落下。": "./poems/hanshi/voice/act1.mp3",
+    "寒食东风御柳斜。东风吹过宫墙下的柳树，细细的柳条向一边轻轻斜过去。": "./poems/hanshi/voice/act2.mp3",
+    "日暮汉宫传蜡烛。天晚了，宫里的人举着点燃的蜡烛，把火送出宫门。": "./poems/hanshi/voice/act3.mp3",
+    "轻烟散入五侯家。一点点烛烟向几户受恩宠的权贵家飘去。借着宫中送火，诗写出了谁能先得到火。": "./poems/hanshi/voice/act4.mp3",
+    "白天先看宫城外。风吹动枝头，花瓣才从花上飘出去。": "./poems/hanshi/voice/tour1.mp3",
+    "御柳是御用园地里的柳树。沿着柳丝往上看，它们都连着扎在地上的树。": "./poems/hanshi/voice/tour2.mp3",
+    "天色已经暗下来。留意宫人手里一根根有白蜡烛身的火烛，随队伍送往府门。": "./poems/hanshi/voice/tour3.mp3",
+    "寒食有禁火的风俗。诗中借汉宫写唐宫，先能得到宫里送火的是受宠的几家。": "./poems/hanshi/voice/tour4.mp3"
+  }
+}

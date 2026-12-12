@@ -1,0 +1,37 @@
+{
+  "id": "caiwei",
+  "title": "采薇（节选）",
+  "author": "佚名",
+  "seal": "先",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/caiwei/assets/base.webp",
+    "mid": "./poems/caiwei/assets/mid.webp",
+    "depart": "./poems/caiwei/assets/depart.webp",
+    "return": "./poems/caiwei/assets/return.webp",
+    "hungry": "./poems/caiwei/assets/hungry.webp",
+    "mourn": "./poems/caiwei/assets/mourn.webp",
+    "snow": "./poems/caiwei/assets/snow.webp",
+    "winter": "./poems/caiwei/assets/winter.webp"
+  },
+  "voices": {
+    "采薇（节选）。佚名。": "./poems/caiwei/voice/title.mp3",
+    "昔我往矣": "./poems/caiwei/voice/line1.mp3",
+    "杨柳依依": "./poems/caiwei/voice/line2.mp3",
+    "今我来思": "./poems/caiwei/voice/line3.mp3",
+    "雨雪霏霏": "./poems/caiwei/voice/line4.mp3",
+    "行道迟迟": "./poems/caiwei/voice/line5.mp3",
+    "载渴载饥": "./poems/caiwei/voice/line6.mp3",
+    "我心伤悲": "./poems/caiwei/voice/line7.mp3",
+    "莫知我哀": "./poems/caiwei/voice/line8.mp3",
+    "昔我往矣，杨柳依依。那年离开家乡时，还是春天，路旁杨柳轻轻垂着。": "./poems/caiwei/voice/act1.mp3",
+    "今我来思，雨雪霏霏。如今走上回乡的路，眼前已是飘雪的冬景。": "./poems/caiwei/voice/act2.mp3",
+    "行道迟迟，载渴载饥。雪路难走，他又饿又渴，只好拖着腿慢慢向前。": "./poems/caiwei/voice/act3.mp3",
+    "我心伤悲，莫知我哀！他停下低头，周围没有人能懂他的悲伤。": "./poems/caiwei/voice/act4.mp3",
+    "那年离开家乡时，还是春天，路旁杨柳轻轻垂着。征人背上行装远行。": "./poems/caiwei/voice/tour1.mp3",
+    "如今走上回乡的路，眼前已是飘雪的冬景。同一条路，季节和心情都变了。": "./poems/caiwei/voice/tour2.mp3",
+    "雪路难走，他又饿又渴，只好拖着腿慢慢向前。载渴载饥说的是又渴又饿。": "./poems/caiwei/voice/tour3.mp3",
+    "他停下低头，周围没有人能懂他的悲伤。诗把久别和归途的苦都留在这一刻。": "./poems/caiwei/voice/tour4.mp3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "qingpingyue_chunguihechu",
+  "title": "清平乐（春归何处）",
+  "author": "黄庭坚",
+  "seal": "庭",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/qingpingyue_chunguihechu/assets/base.webp",
+    "mid": "./poems/qingpingyue_chunguihechu/assets/mid.webp",
+    "seek": "./poems/qingpingyue_chunguihechu/assets/seek.webp",
+    "call": "./poems/qingpingyue_chunguihechu/assets/call.webp",
+    "ask": "./poems/qingpingyue_chunguihechu/assets/ask.webp",
+    "oriole": "./poems/qingpingyue_chunguihechu/assets/oriole.webp"
+  },
+  "voices": {
+    "清平乐（春归何处）。黄庭坚。": "./poems/qingpingyue_chunguihechu/voice/title.mp3",
+    "春归何处": "./poems/qingpingyue_chunguihechu/voice/line1.mp3",
+    "寂寞无行路": "./poems/qingpingyue_chunguihechu/voice/line2.mp3",
+    "若有人知春去处": "./poems/qingpingyue_chunguihechu/voice/line3.mp3",
+    "唤取归来同住": "./poems/qingpingyue_chunguihechu/voice/line4.mp3",
+    "春无踪迹谁知": "./poems/qingpingyue_chunguihechu/voice/line5.mp3",
+    "除非问取黄鹂": "./poems/qingpingyue_chunguihechu/voice/line6.mp3",
+    "百啭无人能解": "./poems/qingpingyue_chunguihechu/voice/line7.mp3",
+    "因风飞过蔷薇": "./poems/qingpingyue_chunguihechu/voice/line8.mp3",
+    "春归何处？寂寞无行路。春日花事将尽，词人在园里左右找，路上空空，没有春的去向。": "./poems/qingpingyue_chunguihechu/voice/act1.mp3",
+    "若有人知春去处，唤取归来同住。他仿佛想托人把春叫回来，留在身边。": "./poems/qingpingyue_chunguihechu/voice/act2.mp3",
+    "春无踪迹谁知？除非问取黄鹂。既然找不见，只得问枝上的黄鹂。": "./poems/qingpingyue_chunguihechu/voice/act3.mp3",
+    "百啭无人能解，因风飞过蔷薇。黄鹂婉转地叫了好一阵，谁也听不懂。它顺着风飞过蔷薇花丛，词人还是没问到春天去了哪里。": "./poems/qingpingyue_chunguihechu/voice/act4.mp3",
+    "园中找不到春。春日花事将尽，词人在园里左右找，路上空空，没有春的去向。": "./poems/qingpingyue_chunguihechu/voice/tour1.mp3",
+    "他仿佛想托人把春叫回来，留在身边。空园里没有应答。": "./poems/qingpingyue_chunguihechu/voice/tour2.mp3",
+    "既然找不见，只得问枝上的黄鹂。词人像和一只懂春的鸟说话。": "./poems/qingpingyue_chunguihechu/voice/tour3.mp3",
+    "黄鹂唱得婉转，人却听不懂。风一来，它就顺风飞过蔷薇。鸟飞走了，春天的去向仍没有答案。": "./poems/qingpingyue_chunguihechu/voice/tour4.mp3"
+  }
+}

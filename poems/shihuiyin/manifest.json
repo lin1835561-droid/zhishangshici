@@ -1,0 +1,34 @@
+{
+  "id": "shihuiyin",
+  "title": "石灰吟",
+  "author": "于谦",
+  "seal": "于",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "scaffold": "./poems/shihuiyin/assets/scaffold.webp",
+    "base": "./poems/shihuiyin/assets/base.webp",
+    "mid": "./poems/shihuiyin/assets/mid.webp",
+    "mason": "./poems/shihuiyin/assets/mason.webp",
+    "rock": "./poems/shihuiyin/assets/rock.webp",
+    "chips": "./poems/shihuiyin/assets/chips.webp",
+    "brush": "./poems/shihuiyin/assets/brush.webp",
+    "bucket": "./poems/shihuiyin/assets/bucket.webp",
+    "kiln_bed": "./poems/shihuiyin/assets/rebuild/kiln_bed.webp"
+  },
+  "voices": {
+    "石灰吟。于谦。": "./poems/shihuiyin/voice/title.mp3",
+    "千锤万凿出深山": "./poems/shihuiyin/voice/line1.mp3",
+    "烈火焚烧若等闲": "./poems/shihuiyin/voice/line2.mp3",
+    "粉骨碎身浑不怕": "./poems/shihuiyin/voice/line3.mp3",
+    "要留清白在人间": "./poems/shihuiyin/voice/line4.mp3",
+    "千锤万凿出深山。石匠在山里一锤锤凿，石屑落下，一块石灰石从山岩中被采出。": "./poems/shihuiyin/voice/act1.mp3",
+    "烈火焚烧若等闲。石灰石被送进窑里，烈火包住了它。": "./poems/shihuiyin/voice/act2.mp3",
+    "粉骨碎身浑不怕。坚硬的石头经煅烧、遇水变化，碎成细粉。": "./poems/shihuiyin/voice/act3.mp3",
+    "要留清白在人间。石灰经过锤打和烈火，仍留下洁白。于谦借石灰说自己的志向，哪怕受尽磨难，也要做一个清白正直的人。": "./poems/shihuiyin/voice/act4.mp3",
+    "深山凿石。石匠在山里一锤锤凿，石屑落下，一块石灰石从山岩中被采出。": "./poems/shihuiyin/voice/tour1.mp3",
+    "石灰石被送进窑里，烈火包住了它。诗人把石头写成面对烈火也从容的样子。": "./poems/shihuiyin/voice/tour2.mp3",
+    "坚硬的石头经煅烧、遇水变化，碎成细粉。诗里的石灰把这番折磨视作平常。": "./poems/shihuiyin/voice/tour3.mp3",
+    "刷在墙上的石灰是洁白的。于谦借这种洁白说自己的心愿，即使付出很大的代价，也要守住清白和正直。": "./poems/shihuiyin/voice/tour4.mp3"
+  }
+}

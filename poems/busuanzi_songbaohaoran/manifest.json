@@ -1,0 +1,39 @@
+{
+  "id": "busuanzi_songbaohaoran",
+  "title": "卜算子·送鲍浩然之浙东",
+  "author": "王观",
+  "seal": "观",
+  "grade": "六年级下",
+  "gradeNum": 6,
+  "assets": {
+    "base": "./poems/busuanzi_songbaohaoran/assets/base.webp",
+    "mid": "./poems/busuanzi_songbaohaoran/assets/mid.webp",
+    "friends": "./poems/busuanzi_songbaohaoran/assets/friends.webp",
+    "traveler": "./poems/busuanzi_songbaohaoran/assets/traveler.webp",
+    "sail": "./poems/busuanzi_songbaohaoran/assets/sail.webp",
+    "petal": "./poems/busuanzi_songbaohaoran/assets/petal.webp",
+    "farewell": "./poems/busuanzi_songbaohaoran/assets/farewell.webp",
+    "jiangnan": "./poems/busuanzi_songbaohaoran/assets/jiangnan.webp"
+  },
+  "voices": {
+    "卜算子·送鲍浩然之浙东。王观。": "./poems/busuanzi_songbaohaoran/voice/title.mp3",
+    "水是眼波横": "./poems/busuanzi_songbaohaoran/voice/line1.mp3",
+    "山是眉峰聚": "./poems/busuanzi_songbaohaoran/voice/line2.mp3",
+    "欲问行人去那边": "./poems/busuanzi_songbaohaoran/voice/line3.mp3",
+    "眉眼盈盈处": "./poems/busuanzi_songbaohaoran/voice/line4.mp3",
+    "才始送春归": "./poems/busuanzi_songbaohaoran/voice/line5.mp3",
+    "又送君归去": "./poems/busuanzi_songbaohaoran/voice/line6.mp3",
+    "若到江南赶上春": "./poems/busuanzi_songbaohaoran/voice/line7.mp3",
+    "千万和春住": "./poems/busuanzi_songbaohaoran/voice/line8.mp3",
+    "水是眼波横。江水的光从眼前柔柔横过。": "./poems/busuanzi_songbaohaoran/voice/act1.mp3",
+    "山是眉峰聚。远处两边山峰拢在一起，像微微聚起的眉。": "./poems/busuanzi_songbaohaoran/voice/act2.mp3",
+    "欲问行人去那边？眉眼盈盈处。送行的人问，朋友要到哪里？他去的浙东，就在这样眉目秀丽的山水之间。": "./poems/busuanzi_songbaohaoran/voice/act3.mp3",
+    "才始送春归，又送君归去。刚送走春天，又送朋友启程。": "./poems/busuanzi_songbaohaoran/voice/act4.mp3",
+    "若到江南赶上春，千万和春住。若到江南还赶得上春天，愿你和这份好春光多相处些时候。": "./poems/busuanzi_songbaohaoran/voice/act5.mp3",
+    "江水的光从眼前柔柔横过。词人说那流动的光，像人的眼波。": "./poems/busuanzi_songbaohaoran/voice/tour1.mp3",
+    "远处两边山峰拢在一起，像微微聚起的眉。看到的仍是江南的山形。": "./poems/busuanzi_songbaohaoran/voice/tour2.mp3",
+    "朋友要往山水间去。送行的人问，朋友要到哪里？他去的浙东，就在这样眉目秀丽的山水之间。": "./poems/busuanzi_songbaohaoran/voice/tour3.mp3",
+    "刚送走春天，又送朋友启程。花瓣向远处飘去，朋友也慢慢离开岸边。": "./poems/busuanzi_songbaohaoran/voice/tour4.mp3",
+    "若到江南还赶得上春天，愿你和这份好春光多相处些时候。这是词人心里的祝愿。": "./poems/busuanzi_songbaohaoran/voice/tour5.mp3"
+  }
+}
